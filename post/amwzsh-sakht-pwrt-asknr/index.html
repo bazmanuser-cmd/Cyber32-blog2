@@ -1,0 +1,908 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"><html lang="fa" dir="rtl"><head>
+<meta content="ffsAW-52aIN7SHkWC_o1EYmQJ1g" name="alexaVerifyID">
+<meta name="google-site-verification" content="5NEc8NYek0N0XYjI6gjF91NmZ_enIR1iEZYLMx-AdV4">
+<meta content="هک و امنیت"><meta content="هک"><meta content="سی شارپ">
+<meta content="پایتون"><meta content="ترفند"><meta content="وی بی">
+<meta content="نرم افزارهای هک"><meta content="امنیت"><meta content="هک چت روم">
+<meta content="آموزش هک"><meta content="هک ساده"><meta content="نفوذ">
+<meta content="آی پی"><meta content="کد نویسی"><meta content="ویروس">
+<meta name="description" content="آموزش هک و امنیت به زبان ساده و رایگان ، آموزش برنامه نویسی به زبان ساده و رایگان">
+</head><body>
+<link href="../assets/9.gif" alt="Virus 32" rel="SHORTCUT ICON">
+	<script>
+	  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+	  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+	  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+	  ga('create', 'UA-82501833-1', 'auto');
+	  ga('send', 'pageview', {'dimension1': 'zdOk7ojtd5I'});
+	</script>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-S6ECWNV881"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	  gtag('config', 'G-S6ECWNV881');
+	</script>
+	<meta name="keywords" content="Create port scan,Virus32,آموزش ساخت پورت اسکنر با پایتون,ساخت پورت اسکنر,ویروس32,پورت اسکن,پورت اسکنر">
+	<meta name="description" content="توی این پست از وب میخوایم بپردازیم به آموزش ساخت پورت اسکنر با استفاده از زبان برنامه نویسی پایتون ، یکی از اصلی ترین چیزایی که ما وقتی میخوایم به سیستم کسی نفوذ کنیم داشتن پورت و آی پی ...">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<link rel="service" class="preferred" type="application/atomsvc+xml" href="https://virus32.blog.ir/api/atom">
+	<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://virus32.blog.ir/api/wlwmanifest.xml">
+	<link rel="EditURI" type="application/rsd+xml" href="https://virus32.blog.ir/api">
+	<meta name="robots" content="index, follow">
+	<title>آموزش ساخت پورت اسکنر :: V i R u s  Ʒ²</title>
+	<link rel="alternate" type="application/rss+xml" href="/rss/">
+	<link rel="canonical" type="text/html" href="http://virus32.blog.ir/post/amwzsh-sakht-pwrt-asknr">
+	<meta name="date" content="2017-12-23T17:12:48">
+	<meta name="last-modified" content="2017-12-23T17:12:48">
+	<meta http-equiv="last-modified" content="2017-12-23T17:12:48">
+	<link rel="top" href="/">
+	<meta name="generator" content="blog.ir">
+	<script>
+		var constant = {
+			stats: [['VIEW_STAT_POSTS_COUNT', ' مجموع مطالب', '557'], ['VIEW_STAT_COMMENTS_COUNT', ' مجموع نظرات', '16007'], ['VIEW_STAT_BLOG_LIFE_TIME', ' عمر سایت', '3986 روز'], ['VIEW_STAT_FOLLWER_COUNT', 'تعداد دنبال\u200cکنندگان', '148']],
+			LOGIN_LINK:"https://bayan.ir/service/blog/",
+			REGISTER_LINK: "https://bayan.ir/register/"
+		};
+	</script>
+	<script src="//blog.ir/media/script/blog.min.js?FY8fDg" charset="utf-8"></script>	<script>(function(){
+    window._rb={id:'bl!zdOk7ojtd5I', vi:'09c90b5dd8436356897b4b268d094515', dh:'b9e8463c3840ac195e319e243f4d776a', fp: 'repf=6&reph=Xl1rYELTJpcNyZYIwcwJbw==&repc=display_stat&rept=1746405191'};
+    var s=document.createElement('script'),
+        h=document.getElementsByTagName('script')[0];
+    s.async="async";
+    s.src='//radar.bayan.ir/rb.js?v=e2';
+    h.parentNode.insertBefore(s,h);
+}())</script>
+<noscript><img src="//radar.bayan.ir/bl!zdOk7ojtd5I/rb.gif?nos&vi=09c90b5dd8436356897b4b268d094515&dh=b9e8463c3840ac195e319e243f4d776a&refx=" alt="" title="a" border="0"></noscript>
+	<script async src="//blog.ir/media/script/ckeditor/4.12.1/ckeditor.js?OAw7P3"></script>
+	<link href="//blog.ir/media/css/sharedrtl-blogs.css?fv2HUu" rel="stylesheet" type="text/css">
+	<link href="/static/h_HznCFEg7Q/4028383785/style.css" rel="stylesheet" type="text/css">
+<div class="g-plusone"></div>
+<div id="print"><div class="title"><h3>V i R u s  Ʒ²</h3><span>هک و امنیت                                                                                                </span></div></div>
+<div class="header">
+<div class="title">
+<h1><a href="/" name="up">V i R u s  Ʒ²</a></h1>
+<div class="desc"><h2>هک و امنیت                                                                                                </h2></div>
+</div>
+</div>
+<div class="main_menu">
+<div class="cnt">
+<ul>
+<li class=""><a href="/">خانه</a><div class="pipe"></div></li>
+<li class=""><a href="/page/Virus32">درباره من</a><div class="pipe"></div></li>
+<li class=""><a href="/page/contact">تماس با ما</a><div class="pipe"></div></li>
+<li class=""><a href="/page/password-48220e6f">رمز مطالب</a><div class="pipe"></div></li>
+</ul>
+</div>
+</div>
+<div id="wrp">
+<div class="box1">
+<div class="bx_left">
+<div class="mod_left_blank">
+<div class="cnt">
+<div class="blogImage">
+<img alt="Virus 32" height="247" src="../assets/Virus32-web-av.png" width="330">
+</div>
+<div class="blog_description">
+<h4>💢 دوستانم بی دفاع و دشمنانم بی جواب نخواهند ماند 💢</h4>
+</div><div id="srchBx" class="search-box">
+    <form action="https://www.google.com/search" method="GET" target="_blank">
+        <div class="search-wrapper">
+            <input class="text" name="q" placeholder="جستجو ..." type="text">
+        </div>
+        <input type="hidden" name="q" value="site:virus32.blog.ir">
+        <input class="submit" type="submit" value="">
+    </form></div><script>updateSearchBoxTheme('srchBx')</script>
+</div>
+</div>
+
+<div class="mod_left">
+<div class="title"><b32>موضوعات</b32></div>
+<div class="cnt">
+<ul class="cats">
+<li class="">
+<a href="/category/trfnd/">ترفند </a><span class="count"> (۸۱)</span>
+<ul class="subcats">
+
+<li class="">
+<a href="/category/trfnd/systm/">سیستم </a><span class="count"> (۲۹)</span>
+</li>
+<li class="">
+<a href="/category/trfnd/ayntrnt/">اینترنت </a><span class="count"> (۲۴)</span>
+</li>
+<li class="">
+<a href="/category/trfnd/gwshy/">گوشی </a><span class="count"> (۱۰)</span>
+</li>
+<li class="">
+<a href="/category/trfnd/cht-rwm-b9c40ed9/">چت روم </a><span class="count"> (۴)</span>
+</li>
+<li class="">
+<a href="/category/trfnd/rf-khtaha-5923718e/">رفع خطاها </a><span class="count"> (۸)</span>
+</li>
+<li class="">
+<a href="/category/trfnd/yahw/">یاهو </a><span class="count"> (۲)</span>
+</li>
+<li class="">
+<a href="/category/trfnd/mtfrqh/">متفرقه </a><span class="count"> (۵)</span>
+</li>
+</ul>
+</li>
+<li class="">
+<a href="/category/hk/">هک </a><span class="count"> (۸۵)</span>
+<ul class="subcats">
+
+<li class="">
+<a href="/category/hk/lynwks/">لینوکس </a><span class="count"> (۱۳)</span>
+</li>
+<li class="">
+<a href="/category/hk/wyndwz/">ویندوز </a><span class="count"> (۸)</span>
+</li>
+<li class="">
+<a href="/category/hk/sayt/">سایت </a><span class="count"> (۱۷)</span>
+</li>
+<li class="">
+<a href="/category/hk/shbkh/">شبکه </a><span class="count"> (۱۳)</span>
+</li>
+<li class="">
+<a href="/category/hk/krk/">کرک </a><span class="count"> (۱۱)</span>
+</li>
+<li class="">
+<a href="/category/hk/gwshy/">گوشی </a><span class="count"> (۴)</span>
+</li>
+<li class="">
+<a href="/category/hk/SQL/">SQL </a><span class="count"> (۵)</span>
+</li>
+<li class="">
+<a href="/category/hk/astlahat/">اصطلاحات </a><span class="count"> (۱۴)</span>
+</li>
+</ul>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/">برنامه نویسی </a><span class="count"> (۲۲۵)</span>
+<ul class="subcats">
+
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/sy-sharp/">سی شارپ </a><span class="count"> (۸۲)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/paytwn/">پایتون </a><span class="count"> (۷۱)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/wyzhwal-bysyk/">ویژوآل بیسیک </a><span class="count"> (۱۵)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/sy/">سی ++ </a><span class="count"> (۱۶)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/html/">html </a><span class="count"> (۱۵)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/jawa-askrypt/">جاوا اسکریپت </a><span class="count"> (۷)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/php/">php </a><span class="count"> (۶)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/CSS/">CSS </a><span class="count"> (۴)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/mwlty-mdya/">مولتی مدیا </a><span class="count"> (۲)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/asmbly/">اسمبلی </a><span class="count"> (۳)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/astlahat/">اصطلاحات </a><span class="count"> (۳)</span>
+</li>
+</ul>
+</li>
+<li class="">
+<a href="/category/trahy/">طراحی </a><span class="count"> (۸)</span>
+<ul class="subcats">
+
+<li class="">
+<a href="/category/trahy/ftwshap/">فتوشاپ </a><span class="count"> (۷)</span>
+</li>
+<li class="">
+<a href="/category/trahy/aksl/">اکسل </a><span class="count"> (۱)</span>
+</li>
+</ul>
+</li>
+<li class="">
+<a href="/category/tkh-kdhay-sadh/">تکه کدهای ساده </a><span class="count"> (۳۵)</span>
+<ul class="subcats">
+
+<li class="">
+<a href="/category/tkh-kdhay-sadh/karbrdy/">کاربردی </a><span class="count"> (۲۱)</span>
+</li>
+<li class="">
+<a href="/category/tkh-kdhay-sadh/mkhrb/">مخرب </a><span class="count"> (۱۴)</span>
+</li>
+</ul>
+</li>
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/">نرم افزار </a><span class="count"> (۷۴)</span>
+<ul class="subcats">
+
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/nrm-afzarhay-hk/">نرم افزارهای هک </a><span class="count"> (۱۳)</span>
+</li>
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/nrm-afzarhay-kar-brdy/">نرم افزارهای کار بردی </a><span class="count"> (۹)</span>
+</li>
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/afzwnh-hay-fayrfaks/">افزونه های فایرفاکس </a><span class="count"> (۱۰)</span>
+</li>
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/wyrws/">ویروس </a><span class="count"> (۴)</span>
+</li>
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/karbrdy-hay-mn/">کاربردی های من </a><span class="count"> (۷)</span>
+</li>
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/andrwyd/">اندروید </a><span class="count"> (۴)</span>
+</li>
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/sfhat-dyfys/">صفحات دیفیس </a><span class="count"> (۲۸)</span>
+</li>
+</ul>
+</li>
+<li class="">
+<a href="/category/amynt/">امینت </a><span class="count"> (۱۴)</span>
+</li>
+<li class="">
+<a href="/category/ktab/">کتاب </a><span class="count"> (۲۰)</span>
+</li>
+<li class="">
+<a href="/category/dygr/">دیگر </a><span class="count"> (۱۵)</span>
+</li>
+</ul>
+</div>
+</div>
+	<div id="stat_summary_div" style="display:none;">
+<div class="mod_left">
+<div class="title">آمار</div>
+<div class="cnt stat">
+<div class="row"><div class="StatTitle"><span id="lang_VIEW_STAT_TOTAL"></span></div><div class="Value"><span id="value_VIEW_STAT_TOTAL"></span></div></div>
+<div class="row"><div class="StatTitle"><span id="lang_HIT_STAT_TOTAL"></span></div><div class="Value"><span id="value_HIT_STAT_TOTAL"></span></div></div>
+<div class="row"><div class="StatTitle"><span id="lang_VIEW_STAT_POSTS_COUNT"></span></div><div class="Value"><span id="value_VIEW_STAT_POSTS_COUNT"></span></div></div>
+<div class="row"><div class="StatTitle"><span id="lang_VIEW_STAT_COMMENTS_COUNT"></span></div><div class="Value"><span id="value_VIEW_STAT_COMMENTS_COUNT"></span></div></div>
+<div class="row"><div class="StatTitle"><span id="lang_VIEW_STAT_FOLLWER_COUNT"></span></div><div class="Value"><span id="value_VIEW_STAT_FOLLWER_COUNT"></span></div></div>
+<div class="row"><div class="StatTitle"><span id="lang_VIEW_STAT_BLOG_LIFE_TIME"></span></div><div class="Value"><span id="value_VIEW_STAT_BLOG_LIFE_TIME"></span></div></div>
+</div>
+</div></div>
+ --&gt;
+<div class="mod_left">
+<div class="title">آخرین مطالب</div>
+<div class="cnt">
+<div class="list_view">
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/nfwdh-bh-shbkh-wayrls">نفوذ به شبکه وایرلس</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/rsanh-antqal">رسانه انتقال</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/UAC-Python">UAC Python</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/nfwdh-bh-dwrbyn-mdarbsth">نفوذ به دوربین مداربسته</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/askn-dwrbyn-mdarbsth">اسکن دوربین مداربسته</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/dhkhyrh-ks-dr-dytabys-ba-sy-sharp">ذخیره عکس در دیتابیس با سی شارپ</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/chndyn-ktab-bray-yadgyry-mhndsy-m-kws">چندین کتاب برای یادگیری مهندسی معکوس</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/fayl-hta-chyst">فایل hta چیست؟</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/bdst-awrdn-msyr-prwss-ha-dr-sy-sharp">بدست آوردن مسیر پروسس ها در سی شارپ</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/shyshh-ay-krdn-wb-ba-css">شیشه ای کردن وب با css</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="mod_left">
+<div class="title">پربیننده ترین مطالب</div>
+<div class="cnt">
+<div class="list_view">
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/jdyd-tryn-dwrk-hay-gwgl-hkyng">جدید ترین دورک های گوگل هکینگ</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/wqty-hk-shdym-chh-knym">وقتی هک شدیم چه کنیم؟</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/sakht-yk-wyrws">ساخت یک ویروس</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/bdst-awrdn-rmz-fayl-hay-fshrdh-shdh-rar">بدست آوردن رمز فایل های فشرده شده RAR</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/request">پرسش و پاسخ</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/prwksy-w-nhwh-bdst-awrdn-an">پروکسی و نحوه بدست آوردن آن</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/krk-akant-aynstagram">کرک اکانت اینستاگرام</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/amwzsh-tswyry-sakht-kylagr-1">آموزش تصویری ساخت کیلاگر 1</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/amwzsh-sakht-sfhh-dyfys">آموزش ساخت صفحه دیفیس</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/wd-krdn-ay-py-bdwn-brnamh-khas">عوض کردن آی پی بدون برنامه خاص</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="mod_left">
+<div class="title">محبوب ترین مطالب</div>
+<div class="cnt">
+<div class="list_view">
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/psry-hst-hnwz">پسری هست هنوز</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/request2">پرسش و پاسخ</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/systm-shma-mrd-ast-ya-zn">سیستم شما مرد است یا زن؟</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/request">پرسش و پاسخ</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/danlwd-fayl-bdwn-thbt-nam">دانلود فایل بدون ثبت نام</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/jlwgyry-az-trwjan">جلوگیری از تروجان</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/afzaysh-sr-t-ayntrnt-ta-dw-brabr">افزایش سرعت اینترنت تا دو برابر</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/hsh-kylr">هش کیلر</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/amwzsh-tswyry-sakht-kylagr-1">آموزش تصویری ساخت کیلاگر 1</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/kd-hay-karbrdy-ba-sy-plas-plas">کد های کاربردی با سی پلاس پلاس + آپدیت شد</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<div class="mod_left">
+<div class="title">آخرین نظرات</div>
+<div class="cnt">
+<div class="list_view">
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۶ دی ۰۳، ۲۰:۳۰ - فرزانه</div>
+<a href="/post/kar-ba-frm-ha-dr-sy-sharp#comment-4ZQ9kLRylZg" target="new">یک سوال بدون اینکه فرمی رو باز یا ...</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۳ دی ۰۳، ۱۸:۱۷ - 0</div>
+<a href="/post/bdst-awrdn-rmz-fayl-hay-fshrdh-shdh-rar#comment-5dIyuV72FGM" target="new">سلام. چجوری میشه همین الگوریتم و ...</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۷ دی ۰۳، ۱۰:۲۷ - ...........</div>
+<a href="/post/bdst-awrdn-ay-py-pablyk-ba-kht-frman#comment-o_g_zstnfHc" target="new">میخوام ادرس یکیو پیدا کنم</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۶ ارديبهشت ۰۳، ۱۷:۵۰ - BADPA</div>
+<a href="/page/password-48220e6f#comment-xk5-Tunzd0Y" target="new">لطفا رمز بدید.</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۵ ارديبهشت ۰۳، ۱۰:۱۳ - محمدحسـ ـین</div>
+<a href="/post/askn-dwrbyn-mdarbsth#comment-C-5qHhyB_Jk" target="new">چرا نرم افزاره برای من باز نمیشه؟ ویندوز 8.1</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۴ ارديبهشت ۰۳، ۲۳:۱۶ - محمدحسـ ـین</div>
+<a href="/page/password-48220e6f#comment-_xDrtBgVnDY" target="new">mim.non@vatanmail.ir</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۳ ارديبهشت ۰۳، ۱۳:۰۵ - oprimow</div>
+<a href="/page/password-48220e6f#comment-Qcx8jPpNcR0" target="new">سلام رفیق، خواهش میکنم رمز رو ...</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۲ ارديبهشت ۰۳، ۰۸:۴۵ - Fatemeh</div>
+<a href="/post/prwksy-w-nhwh-bdst-awrdn-an#comment-sSuj-9kE_9Y" target="new">سلام .من دو روزه برام نه پروکسی ...</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۸ ارديبهشت ۰۳، ۲۰:۲۵ - coder_py2448</div>
+<a href="/post/UAC#comment-dC3PLcdgLY8" target="new">الان مثلا tag html گزاشتی تو نام ...</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="bx_center">
+<div class="mod_center">
+<div class="post_break"></div>
+<div class="post">
+<div class="title align"><h3><a href="/post/amwzsh-sakht-pwrt-asknr">آموزش ساخت پورت اسکنر</a></h3>
+<div class="post_info"><ul>
+<li class="date"></li>
+<li class="author">MR_C0D3R  ‌</li>
+</ul></div>
+<div class="clear"></div>
+</div>
+<div class="body align"><div class="cnt">
+<p style="text-align: center;"><span style="font-size: large;">توی این پست از <a href="https://virus32.blog.ir" target="_blank">وب</a> میخوایم بپردازیم به آموزش ساخت پورت اسکنر با استفاده از <a href="http://virus32.blog.ir/category/brnamh-nwysy-205ca895/paytwn/" target="_blank">زبان برنامه نویسی پایتون</a> ، یکی از اصلی ترین چیزایی که ما وقتی میخوایم به سیستم کسی نفوذ کنیم داشتن پورت و آی پی اونه ، پس توی این پست یاد میگیریم که چطور یه پورت اسکنر برای خودمون بسازیم و در حوضه ی هک و امنیت ازش استفاده کنیم البته گفتنیه برنامه های زیاد و قدرتمندی در این زمینه وجود داره همچنین برنامه ای که ما میسازیم سرعت اسکنش پایینه و طول میکشه تا پورت های یک آی پی رو اسکن کنه ولی خودتون میتونین با پست های آموزشی بعد سرعت اونو بالا ببرین </span></p>
+<p style="text-align: center;"></p>
+<p style="text-align: center;"></p>
+<p style="text-align: center;"><span style="font-size: large;">خب برای ساخت این برنامه پایتون خودتون رو استارت کنین پروژه جدید بسازین و اونو ذخیره کنین ، خب حالا برین تو قسمت کد نویسی و کد های زیر رو داخلش کپی کنین تا خط به خط در مورد اون ها توضیح بدم</span></p>
+<pre><span style="color: #ff0000; font-size: large;"><br>from socket import *<br><br>import os<br><br>targetserver = raw_input('Enter ip for scan : ')<br><br>targetIP = gethostbyname(targetserver)<br><br>print 'Ready to scan : ', targetIP<br><br>for i in range(1, 100):<br><br>  s = socket(AF_INET, SOCK_STREAM)<br><br>  result = s.connect_ex((targetIP, i))<br><br>  if(result == 0):<br><br>        print 'Port %d: OPEN' % (i,)<br><br>        s.close()<br></span></pre>
+<p style="text-align: center;"><span style="font-size: large;">خب توی خط <span style="color: #339966;">1</span> و <span style="color: #339966;">2</span> کتابخونه های مورد نیاز رو وارد برنامه کردیم ، توی خط <span style="color: #339966;">3</span> یک متغیر با نام <span style="color: #ff0000;">targetserver</span> درست کردیم و برابرش کردیم با ورودی که از کاربر میگیریم ، تو خط <span style="color: #339966;">4</span> یه متغیر با اسم <span style="color: #ff0000;">targetIP</span> درست کردیم و برابرش کردیم با <span style="color: #ff0000;">gethostbyname</span> اون آی پی که توی متغیر <span style="color: #ff0000;">targetserver</span> ریختیم ، توی خط <span style="color: #339966;">5</span> یک رشته رو به کاربر نشون میدیم که جلوی اون <span style="color: #ff0000;">targetIP</span> قرار داره ، <span style="color: #ff0000;">targetIP</span> ما هم میشه همون <span style="color: #ff0000;">targetserver</span> که از <span style="color: #ff0000;">gethostbyname</span> گذروندیم ، خب تو خط بعد یه حلقه درست کردیم و گفتیم که پورت های شماره <span style="color: #339966;">1</span> تا <span style="color: #339966;">100</span> رو برای ما اسکن کنه که ما میتونیم <span style="color: #339966;">100</span> رو به عدد دیگه ای هم تغییر بدیم ، بعد در خط بعدش اومدیم برای حلقمون کد نوشتیم و بعد از تعریف متغیر <span style="color: #ff0000;">s</span> اونو برابر  کردیم با <span style="color: #ff0000;">AF_INET</span> که داخل سوکت قرار داره ، حالا <span style="color: #ff0000;">AF_INET</span> چی هست ؟ از <span style="color: #ff0000;">AF_INET</span> برای فراخوانی پورت ها تو سطح <span style="color: #ff0000;">Tcp</span> استفاده میشه ، در خط بعدی یک متغیر با اسم <span style="color: #ff0000;">result</span> درست کردیم و برابر کردیم با اتصال به متغیر <span style="color: #ff0000;">s</span> که توی خط قبلی با استفاده از اون پورت های تو سطح شبکه رو خوندیم و داخل پرانتز هم میگیم آی پی ما که از کاربر گرفتیم و <span style="color: #ff0000;">i</span> که توی حلقمون تعریف کردیم تا پورت های  <span style="color: #339966;">1</span> تا <span style="color: #339966;">100</span> رو برای ما اسکن کنه ، خب تو خط بعدی گفتیم اگر متغیر <span style="color: #ff0000;">result</span> برابر با صفر شد توی خط بعدی <span style="color: #ff0000;">print</span> کن ، حالا چرا <span style="color: #339966;">0</span> چرا <span style="color: #339966;">1</span> یا ... نه ؟ چون توی سوکت نویسی <span style="color: #339966;">0</span> به معنای باز و <span style="color: #339966;">1</span> به معنای بسته بودن هستش ، و در خط آخر هم که متغیر <span style="background-color: #ffffff; color: #ff0000;">s</span> رو بستیمش .</span></p>
+<p style="text-align: center;"><span style="font-size: large;">برای استفاده از برنامه هم کافیه با استفاده از <a href="http://virus32.blog.ir/post/bdst-awrdn-ay-py-pablyk-ba-kht-frman" target="_blank">این پست</a> به آی پی پابلیک خودتون دست پیدا کنید .</span></p>
+<p style="text-align: center;"><span style="font-size: large;">خب یه <span style="font-size: large; color: #ff9900;">نکته</span> هم در آخر عرض کنم و اون هم اینکه فاصله ها توی پایتون خیلی مهمن و در صورتی که میخواین دستی وارد کنین به فاصله ها دقت کنین تا برنامه ارور نده حتی یک حرف هم اگه تو جاهای حساسش اینور و اونور شه برنامه ارور میده .</span></p>
+<p style="text-align: center;"><span style="font-size: large;"><span style="color: #ff0000;">موفق</span> <span style="color: #333399;">باشید</span> </span></p>
+</div></div>
+<div class="post_detail">
+<div class="cnt">
+<div class="det_left">
+<ul>
+<li>
+<span class="rate-box ">
+<span class="rate-button-box rate-up ">
+<a class="rate-button" href="/process/rate_post/-kbJ9g4Sx-M/2" rel="nofollow" title="موافق">
+<span class="rate-counter">۷</span> ♥
+</a>
+</span>
+</span>
+</li>
+<li><span class="date"></span></li>
+</ul>
+</div>
+<div class="det_right">
+<ul>
+<div title="تعداد نمایش"><span>۱۸۸۵ نمایش</span></div>
+</ul>
+</div>
+<div class="clear"></div>
+<span class="keywords_post">
+<span class="first"><a href="/tag/create-port-scan"><h3>Create port scan</h3></a></span>
+<span><a href="/tag/Virus32"><h3>Virus32</h3></a></span>
+<span><a href="/tag/amwzsh-sakht-pwrt-asknr-ba-paytwn"><h3>آموزش ساخت پورت اسکنر با پایتون</h3></a></span>
+<span><a href="/tag/sakht-pwrt-asknr"><h3>ساخت پورت اسکنر</h3></a></span>
+<span><a href="/tag/wyrws32"><h3>ویروس32</h3></a></span>
+<span><a href="/tag/pwrt-askn"><h3>پورت اسکن</h3></a></span>
+<span><a href="/tag/pwrt-asknr"><h3>پورت اسکنر</h3></a></span>
+</span>
+</div>
+</div></div>
+<a name="comments"></a>
+<div class="align">
+<div class="messages">
+<div class="cnt">
+<h2>نظر<a class="comment_count" href="/post/amwzsh-sakht-pwrt-asknr#comments"> (۶)</a></h2>
+</div>
+</div>
+</div>
+<a name="comment-B0bEk20Qaqw"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/amwzsh-sakht-pwrt-asknr#comment-B0bEk20Qaqw">۲۳ دی ۹۶ ، ۲۲:۲۳</a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="../assets/guest.png?1" width="58"></li>
+<li class="txt">میکروب ۳۲</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">عالی بود</span>
+</div></div>
+</div>
+<div class="cmt_break"></div>
+<a name="comment-Oc9TQIkonBY"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/amwzsh-sakht-pwrt-asknr#comment-Oc9TQIkonBY">۲۷ دی ۹۶ ، ۱۳:۱۰</a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="../assets/guest.png?1" width="58"></li>
+<li class="txt">اصغر یه چشم</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">دمت گرم همینجوری ادامه بده خیلی جالب بود <br>خیلی خوبه که پستاتون بصورت پروژه محوره</span>
+</div></div>
+</div>
+<div class="align">
+<div class="cmt_reply color3">
+<div class="avatar"><img alt="Virus32" height="25" src="//id.bayan.ir/bayan/profile/avatar/njvg5Hpw4WaC_kSS0dZYY2ZKBqo%3D/" width="25"> MR_C0D3R  ‌ :</div>
+عجب اسمی ، نظر لطفته xD<br>
+</div>
+</div>
+<div class="cmt_break"></div>
+<a name="comment-vDWXE3WlrT8"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/amwzsh-sakht-pwrt-asknr#comment-vDWXE3WlrT8">۰۸ فروردين ۹۷ ، ۱۳:۳۸</a></li>
+<li><a class="website" href="//electronic2.blog.ir/" rel="nofollow" target="_blank" title="//electronic2.blog.ir/"></a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="//id.bayan.ir/bayan/profile/avatar/b%27x-7GtkYjsKYOy6ILYeWphrie_n0%3D%27/" width="58"></li>
+<li class="txt">علیرضا آهنی</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">میشه با پایتون برنامه ای نوشت که آی پی رو نشون بده؟؟(آی پی همین سیستمی که پایتون روش اجرا میشه؟؟)</span>
+</div></div>
+</div>
+<div class="align">
+<div class="cmt_reply color3">
+<div class="avatar"><img alt="Virus32" height="25" src="//id.bayan.ir/bayan/profile/avatar/njvg5Hpw4WaC_kSS0dZYY2ZKBqo%3D/" width="25"> MR_C0D3R  ‌ :</div>
+خوب متوجه نشدم سوالت رو ولی آموزش <a href="http://virus32.blog.ir/post/bdst-awrdn-ay-py-mk-ba-paytwn" target="_blank">بدست آوردن آی پیه لوکال</a> رو تو پایتون قبلا گفتم ، اگه منظورت آی پی پابلیک هست بگو آموزششو بنویسم ، اونم کلا تو سه خط کده :))<br>
+</div>
+</div>
+<div class="cmt_break"></div>
+<a name="comment-wEel8GS8A-w"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/amwzsh-sakht-pwrt-asknr#comment-wEel8GS8A-w">۰۸ فروردين ۹۷ ، ۱۳:۵۳</a></li>
+<li><a class="website" href="//electronic2.blog.ir/" rel="nofollow" target="_blank" title="//electronic2.blog.ir/"></a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="//id.bayan.ir/bayan/profile/avatar/b%27x-7GtkYjsKYOy6ILYeWphrie_n0%3D%27/" width="58"></li>
+<li class="txt">علیرضا آهنی</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">آهان همون لینکی که گفتی درست بود.</span>
+</div></div>
+</div>
+<div class="align">
+<div class="cmt_reply color3">
+<div class="avatar"><img alt="Virus32" height="25" src="//id.bayan.ir/bayan/profile/avatar/njvg5Hpw4WaC_kSS0dZYY2ZKBqo%3D/" width="25"> MR_C0D3R  ‌ :</div>
+👍👍👍
+</div>
+</div>
+<div class="cmt_break"></div>
+<a name="comment-ZakJQo-9-qg"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/amwzsh-sakht-pwrt-asknr#comment-ZakJQo-9-qg">۲۱ آذر ۹۷ ، ۱۹:۲۷</a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="../assets/guest.png?1" width="58"></li>
+<li class="txt">Mozahem32</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">اخ‌اخ اینم ساختشو با سی شارپ میگفتی اصلن دیگه از شرمندگی گریه میکردم :(==<br>😢💜</span>
+</div></div>
+</div>
+<div class="align">
+<div class="cmt_reply color3">
+<div class="avatar"><img alt="Virus32" height="25" src="//id.bayan.ir/bayan/profile/avatar/b%27UnolLcQ_uh7wxcOYIpjz0dggueQ%3D%27/" width="25"> Virus 32 :</div>
+<div>داری سی شارپ یاد میگیری؟ :)</div><div><pre>private void ScanPort(IPAddress address, int port)<br>{<br>    using (TcpClient client = new TcpClient())<br>    {<br>        try<br>        {<br>            client.Connect(address, port);<br>            txtDisplay.AppendText("Port: " + nudFrom.Value.ToString() + <br>                " is open." + Environment.NewLine);<br>        }<br>        catch (SocketException)<br>        {<br>            txtDisplay.AppendText("Port: " + nudFrom.Value.ToString() +<br>                " is closed." + Environment.NewLine);<br>        }<br>    }<br>}<br></pre>شروع کن گیر کردی بپرس <br></div><div>هستیم پیشت :)<br></div>
+</div>
+</div>
+<div class="cmt_break"></div>
+<a name="comment-MP3f3O_16f8"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/amwzsh-sakht-pwrt-asknr#comment-MP3f3O_16f8">۲۵ آذر ۹۷ ، ۱۲:۴۲</a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="../assets/guest.png?1" width="58"></li>
+<li class="txt">Mozahem32</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">سلام ویروس جان<br>این کدی که گفتی، کتابخونه using System.Net و <br>using System.Net.Sockets رو هم اضافه کردم ولی به nudFrom.Value.ToString ارور میده!<br>شرمنده، میشه خواهش کنم راهنماییم کنی؟!؟<br>چند تا اشیا توو فرم بزارم؟<br>بازم مرسی ، فدات :)</span>
+</div></div>
+</div>
+<div class="align">
+<div class="cmt_reply color3">
+<div class="avatar"><img alt="Virus32" height="25" src="//id.bayan.ir/bayan/profile/avatar/b%27UnolLcQ_uh7wxcOYIpjz0dggueQ%3D%27/" width="25"> Virus 32 :</div>
+<div>سلام عزیز</div><div><pre>txtDisplay = textBox1<br>nudFrom = numericUpDown1</pre>شاید من باید اینجوری مینوشتم :)<br></div>
+</div>
+</div>
+<div class="cmt_break"></div>
+<a name="send_comment"></a>
+<div class="commentForm">
+<div class="align">
+<div class="comment_add_form">
+
+
+
+
+	<div class="item_success"><div class="icon"></div>ارسال نظر آزاد است، اما اگر قبلا در <a href="http://id.bayan.ir/">بیان</a> <a href="https://bayan.ir/register/?service=blog&next=https%3A%2F%2Fvirus32.blog.ir%2Fpost%2F%25D8%25A2%25D9%2585%25D9%2588%25D8%25B2%25D8%25B4-%25D8%25B3%25D8%25A7%25D8%25AE%25D8%25AA-%25D9%25BE%25D9%2588%25D8%25B1%25D8%25AA-%25D8%25A7%25D8%25B3%25DA%25A9%25D9%2586%25D8%25B1" target="_blank" rel="nofollow">ثبت نام</a> کرده اید می توانید ابتدا <a href="https://bayan.ir/service/blog/?service=blog&next=https%3A%2F%2Fvirus32.blog.ir%2Fpost%2F%25D8%25A2%25D9%2585%25D9%2588%25D8%25B2%25D8%25B4-%25D8%25B3%25D8%25A7%25D8%25AE%25D8%25AA-%25D9%25BE%25D9%2588%25D8%25B1%25D8%25AA-%25D8%25A7%25D8%25B3%25DA%25A9%25D9%2586%25D8%25B1" rel="nofollow">وارد شوید</a>.</div>
+	
+	<form class="bComForm" id="bComFormElem" action="/process/comment_add/-kbJ9g4Sx-M" method="post">
+	<div class="anon-hide "><div class="in">
+		<div class="formField2">
+			<label>نام *</label>
+			<div class="fldcontent">
+			
+				<div class="inputFix">
+					<input type="text" class="text" name="fullname" 
+						value="">
+				</div>
+			
+
+			</div>
+		</div>
+		<div class="formField2">
+			<label>پست الکترونيک</label>
+			<div class="fldcontent">
+				<div class="inputFix">
+					<input type="text" class="text ltr" name="email" value="">
+				</div>
+			
+
+			</div>
+		</div>
+		<div class="formField2">
+			<label>سایت یا وبلاگ</label>
+			<div class="fldcontent">
+				
+					<div class="inputFix">
+					<input type="text" class="text ltr" name="website" value="">
+					</div>
+				
+
+			</div>
+		</div>
+	</div></div>
+	<div class="formField2">
+		<label>پیام *</label>
+		<div class="fldcontent">
+				<textarea name="comment" id="commenthtmlbox" cols="60" rows="8"></textarea>
+				<input type="hidden" id="commentWithEditor" name="settings_WITH_EDITOR" value="">
+				<div class="smalltip" id="commentEditTagsDesc">شما میتوانید از این تگهای html استفاده کنید:   <div class="ltr">&lt;b&gt; یا &lt;strong&gt;، &lt;em&gt; یا &lt;i&gt;، &lt;u&gt;، &lt;strike&gt; یا &lt;s&gt;، &lt;sup&gt;، &lt;sub&gt;،  &lt;blockquote&gt;، &lt;code&gt;، &lt;pre&gt;، &lt;hr&gt;، &lt;br&gt;، &lt;p&gt;، &lt;a href="" title=""&gt;، &lt;span style=""&gt;، &lt;div align=""&gt;</div></div>
+			<input type="hidden" id="commentJsEnabled" name="settings_WITH_JS" value="">
+			<input type="hidden" id="commentJsError" name="commentJsError" value="">
+			
+
+		</div>
+	</div>
+		
+	
+	<div class="formField2">
+		<label>کد امنیتی *</label>
+		<input type="hidden" id="cap_code_7490159" name="captcha_code" value="1746405191-922ed7e7f460eafa79eab2b511eeb54a">
+		<div class="fldcontent">
+			<input type="text" class="text ltr" name="captcha_key" id="captchaInput" style="width:60px;">
+			<a href="#" onclick="renew_captcha(7490159);event.preventDefault()">
+				<img class="renew" src="../assets/cleardot.gif" alt="تجدید" title="تجدید"></a>
+			<img id="cap_img_7490159" src="/process/captcha/1746405191-922ed7e7f460eafa79eab2b511eeb54a" alt="کد امنیتی" title="کد امنیتی">
+			<span id="captchaDesc" class="smalltip" style="visibility:hidden">ارقام فارسی و انگلیسی پذیرفته می‌شوند</span>
+			
+
+		</div>
+	</div>
+
+		<div class="formField2 anon-hide">
+			<div class="fldcontent">
+				<input id="frm_hide_mail" type="checkbox" name="hide_mail" value="0" >
+				<input type="hidden" name="hide_mail" value="1">
+				<label for="frm_hide_mail">پست الکترونیک برای عموم قابل مشاهده باشد</label>
+				<a href="#" class="smalltip" id="frmHideMailSpam" style="display:none">اخطار!</a>
+			</div>
+		</div>
+	<div class="formField2">
+		<input type="submit" id="bComSub" class="sendbutton hasCheckbox" value="ارسال">
+	</div>
+	<div style="clear:both"></div>
+	</form>
+
+</div>
+</div>
+</div>
+</div>
+<div style="clear:both;"></div>
+</div>
+</div>
+</div>
+<a name="Down"></a>
+</body></html>

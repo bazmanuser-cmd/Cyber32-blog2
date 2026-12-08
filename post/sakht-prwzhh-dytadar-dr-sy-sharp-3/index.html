@@ -1,0 +1,1046 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd"><html lang="fa" dir="rtl"><head>
+<meta content="ffsAW-52aIN7SHkWC_o1EYmQJ1g" name="alexaVerifyID">
+<meta name="google-site-verification" content="5NEc8NYek0N0XYjI6gjF91NmZ_enIR1iEZYLMx-AdV4">
+<meta content="هک و امنیت"><meta content="هک"><meta content="سی شارپ">
+<meta content="پایتون"><meta content="ترفند"><meta content="وی بی">
+<meta content="نرم افزارهای هک"><meta content="امنیت"><meta content="هک چت روم">
+<meta content="آموزش هک"><meta content="هک ساده"><meta content="نفوذ">
+<meta content="آی پی"><meta content="کد نویسی"><meta content="ویروس">
+<meta name="description" content="آموزش هک و امنیت به زبان ساده و رایگان ، آموزش برنامه نویسی به زبان ساده و رایگان">
+</head><body>
+<link href="../assets/9.gif" alt="Virus 32" rel="SHORTCUT ICON">
+	<script>
+	  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+	  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+	  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+	  ga('create', 'UA-82501833-1', 'auto');
+	  ga('send', 'pageview', {'dimension1': 'zdOk7ojtd5I'});
+	</script>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-S6ECWNV881"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	  gtag('config', 'G-S6ECWNV881');
+	</script>
+	<meta name="keywords" content="Virus32,آموزش برنامه نویسی به زبان ساده,آموزش ساخت ویروس,آموزش ساخت کی لاگر,مشکلات سی شارپ,نرم افزار های کاربردی,هک و امنیت,ویروس نویسی,ویروس نویسی به زبان سی شارپ,ویروس32">
+	<meta name="description" content="تو پست های قبلی یاد گرفتیم 
+ بانک اطلاعاتی درست کنیم 
+ پروژه سی شارپ رو آغاز کنیم و بانک رو بهش اضافه کنیم 
+ در این پست میریم سراغ کد نویسی ابتدا بهتره یه نکته کوچولو گوشه ذهنتون بزارم برای ...">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<link rel="service" class="preferred" type="application/atomsvc+xml" href="https://virus32.blog.ir/api/atom">
+	<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://virus32.blog.ir/api/wlwmanifest.xml">
+	<link rel="EditURI" type="application/rsd+xml" href="https://virus32.blog.ir/api">
+	<meta name="robots" content="index, follow">
+	<title>ساخت پروژه دیتادار در سی شارپ 3 :: V i R u s  Ʒ²</title>
+	<link rel="alternate" type="application/rss+xml" href="/rss/">
+	<link rel="canonical" type="text/html" href="http://virus32.blog.ir/post/sakht-prwzhh-dytadar-dr-sy-sharp-3">
+	<meta name="date" content="2016-12-03T20:33:42">
+	<meta name="last-modified" content="2016-12-03T20:33:42">
+	<meta http-equiv="last-modified" content="2016-12-03T20:33:42">
+	<link rel="top" href="/">
+	<meta name="generator" content="blog.ir">
+	<script>
+		var constant = {
+			stats: [['VIEW_STAT_POSTS_COUNT', ' مجموع مطالب', '557'], ['VIEW_STAT_COMMENTS_COUNT', ' مجموع نظرات', '15841'], ['VIEW_STAT_BLOG_LIFE_TIME', ' عمر سایت', '3355 روز'], ['VIEW_STAT_FOLLWER_COUNT', 'تعداد دنبال\u200cکنندگان', '146']],
+			LOGIN_LINK:"https://bayan.ir/service/blog/",
+			REGISTER_LINK: "https://bayan.ir/register/"
+		};
+	</script>
+	<script src="//blog.ir/media/script/blog.min.js?FY8fDg" charset="utf-8"></script>	<script>(function(){
+    window._rb={id:'bl!zdOk7ojtd5I', vi:'d3161041dd389667675fe784ef2604d7', dh:'b9e8463c3840ac195e319e243f4d776a', fp: 'repf=6&reph=-FnsX5AoSxvyC-DinMbOHQ==&repc=display_stat&rept=1691924587'};
+    var s=document.createElement('script'),
+        h=document.getElementsByTagName('script')[0];
+    s.async="async";
+    s.src='//radar.bayan.ir/rb.js?v=e2';
+    h.parentNode.insertBefore(s,h);
+}())</script>
+<noscript><img src="//radar.bayan.ir/bl!zdOk7ojtd5I/rb.gif?nos&vi=d3161041dd389667675fe784ef2604d7&dh=b9e8463c3840ac195e319e243f4d776a&refx=" alt="" title="a" border="0"></noscript>
+	<script async src="//blog.ir/media/script/ckeditor/4.12.1/ckeditor.js?OAw7P3"></script>
+	<link href="//blog.ir/media/css/sharedrtl-blogs.css?fv2HUu" rel="stylesheet" type="text/css">
+	<link href="/static/h_HznCFEg7Q/4028383785/style.css" rel="stylesheet" type="text/css">
+<div class="g-plusone"></div>
+<div id="print"><div class="title"><h3>V i R u s  Ʒ²</h3><span>هک و امنیت                                                                                                </span></div></div>
+<div class="header">
+<div class="title">
+<h1><a href="/" name="up">V i R u s  Ʒ²</a></h1>
+<div class="desc"><h2>هک و امنیت                                                                                                </h2></div>
+</div>
+</div>
+<div class="main_menu">
+<div class="cnt">
+<ul>
+<li class=""><a href="/">خانه</a><div class="pipe"></div></li>
+<li class=""><a href="/page/Virus32">درباره من</a><div class="pipe"></div></li>
+<li class=""><a href="/page/contact">تماس با ما</a><div class="pipe"></div></li>
+<li class=""><a href="/page/password-48220e6f">رمز مطالب</a><div class="pipe"></div></li>
+</ul>
+</div>
+</div>
+<div id="wrp">
+<div class="box1">
+<div class="bx_left">
+<div class="mod_left_blank">
+<div class="cnt">
+<div class="blogImage">
+<img alt="Virus 32" height="247" src="../assets/Virus32-web-av.png" width="330">
+</div>
+<div class="blog_description">
+<h4>💢 دوستانم بی دفاع و دشمنانم بی جواب نخواهند ماند 💢</h4>
+</div><div id="srchBx" class="search-box">
+    <form action="https://www.google.com/search" method="GET" target="_blank">
+        <div class="search-wrapper">
+            <input class="text" name="q" placeholder="جستجو ..." type="text">
+        </div>
+        <input type="hidden" name="q" value="site:virus32.blog.ir">
+        <input class="submit" type="submit" value="">
+    </form></div><script>updateSearchBoxTheme('srchBx')</script>
+</div>
+</div>
+
+<div class="mod_left">
+<div class="title"><b32>موضوعات</b32></div>
+<div class="cnt">
+<ul class="cats">
+<li class="">
+<a href="/category/trfnd/">ترفند </a><span class="count"> (۸۱)</span>
+<ul class="subcats">
+
+<li class="">
+<a href="/category/trfnd/systm/">سیستم </a><span class="count"> (۲۹)</span>
+</li>
+<li class="">
+<a href="/category/trfnd/ayntrnt/">اینترنت </a><span class="count"> (۲۴)</span>
+</li>
+<li class="">
+<a href="/category/trfnd/gwshy/">گوشی </a><span class="count"> (۱۰)</span>
+</li>
+<li class="">
+<a href="/category/trfnd/cht-rwm-b9c40ed9/">چت روم </a><span class="count"> (۴)</span>
+</li>
+<li class="">
+<a href="/category/trfnd/rf-khtaha-5923718e/">رفع خطاها </a><span class="count"> (۸)</span>
+</li>
+<li class="">
+<a href="/category/trfnd/yahw/">یاهو </a><span class="count"> (۲)</span>
+</li>
+<li class="">
+<a href="/category/trfnd/mtfrqh/">متفرقه </a><span class="count"> (۵)</span>
+</li>
+</ul>
+</li>
+<li class="">
+<a href="/category/hk/">هک </a><span class="count"> (۸۵)</span>
+<ul class="subcats">
+
+<li class="">
+<a href="/category/hk/lynwks/">لینوکس </a><span class="count"> (۱۳)</span>
+</li>
+<li class="">
+<a href="/category/hk/wyndwz/">ویندوز </a><span class="count"> (۸)</span>
+</li>
+<li class="">
+<a href="/category/hk/sayt/">سایت </a><span class="count"> (۱۷)</span>
+</li>
+<li class="">
+<a href="/category/hk/shbkh/">شبکه </a><span class="count"> (۱۳)</span>
+</li>
+<li class="">
+<a href="/category/hk/krk/">کرک </a><span class="count"> (۱۱)</span>
+</li>
+<li class="">
+<a href="/category/hk/gwshy/">گوشی </a><span class="count"> (۴)</span>
+</li>
+<li class="">
+<a href="/category/hk/SQL/">SQL </a><span class="count"> (۵)</span>
+</li>
+<li class="">
+<a href="/category/hk/astlahat/">اصطلاحات </a><span class="count"> (۱۴)</span>
+</li>
+</ul>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/">برنامه نویسی </a><span class="count"> (۲۲۵)</span>
+<ul class="subcats">
+
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/sy-sharp/">سی شارپ </a><span class="count"> (۸۲)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/paytwn/">پایتون </a><span class="count"> (۷۱)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/wyzhwal-bysyk/">ویژوآل بیسیک </a><span class="count"> (۱۵)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/sy/">سی ++ </a><span class="count"> (۱۶)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/html/">html </a><span class="count"> (۱۵)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/jawa-askrypt/">جاوا اسکریپت </a><span class="count"> (۷)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/php/">php </a><span class="count"> (۶)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/CSS/">CSS </a><span class="count"> (۴)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/mwlty-mdya/">مولتی مدیا </a><span class="count"> (۲)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/asmbly/">اسمبلی </a><span class="count"> (۳)</span>
+</li>
+<li class="">
+<a href="/category/brnamh-nwysy-205ca895/astlahat/">اصطلاحات </a><span class="count"> (۳)</span>
+</li>
+</ul>
+</li>
+<li class="">
+<a href="/category/trahy/">طراحی </a><span class="count"> (۸)</span>
+<ul class="subcats">
+
+<li class="">
+<a href="/category/trahy/ftwshap/">فتوشاپ </a><span class="count"> (۷)</span>
+</li>
+<li class="">
+<a href="/category/trahy/aksl/">اکسل </a><span class="count"> (۱)</span>
+</li>
+</ul>
+</li>
+<li class="">
+<a href="/category/tkh-kdhay-sadh/">تکه کدهای ساده </a><span class="count"> (۳۵)</span>
+<ul class="subcats">
+
+<li class="">
+<a href="/category/tkh-kdhay-sadh/karbrdy/">کاربردی </a><span class="count"> (۲۱)</span>
+</li>
+<li class="">
+<a href="/category/tkh-kdhay-sadh/mkhrb/">مخرب </a><span class="count"> (۱۴)</span>
+</li>
+</ul>
+</li>
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/">نرم افزار </a><span class="count"> (۷۴)</span>
+<ul class="subcats">
+
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/nrm-afzarhay-hk/">نرم افزارهای هک </a><span class="count"> (۱۳)</span>
+</li>
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/nrm-afzarhay-kar-brdy/">نرم افزارهای کار بردی </a><span class="count"> (۹)</span>
+</li>
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/afzwnh-hay-fayrfaks/">افزونه های فایرفاکس </a><span class="count"> (۱۰)</span>
+</li>
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/wyrws/">ویروس </a><span class="count"> (۴)</span>
+</li>
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/karbrdy-hay-mn/">کاربردی های من </a><span class="count"> (۷)</span>
+</li>
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/andrwyd/">اندروید </a><span class="count"> (۴)</span>
+</li>
+<li class="">
+<a href="/category/nrm-afzar-613d29bb/sfhat-dyfys/">صفحات دیفیس </a><span class="count"> (۲۸)</span>
+</li>
+</ul>
+</li>
+<li class="">
+<a href="/category/amynt/">امینت </a><span class="count"> (۱۴)</span>
+</li>
+<li class="">
+<a href="/category/ktab/">کتاب </a><span class="count"> (۲۰)</span>
+</li>
+<li class="">
+<a href="/category/dygr/">دیگر </a><span class="count"> (۱۵)</span>
+</li>
+</ul>
+</div>
+</div>
+	<div id="stat_summary_div" style="display:none;">
+<div class="mod_left">
+<div class="title">آمار</div>
+<div class="cnt stat">
+<div class="row"><div class="StatTitle"><span id="lang_VIEW_STAT_TOTAL"></span></div><div class="Value"><span id="value_VIEW_STAT_TOTAL"></span></div></div>
+<div class="row"><div class="StatTitle"><span id="lang_HIT_STAT_TOTAL"></span></div><div class="Value"><span id="value_HIT_STAT_TOTAL"></span></div></div>
+<div class="row"><div class="StatTitle"><span id="lang_VIEW_STAT_POSTS_COUNT"></span></div><div class="Value"><span id="value_VIEW_STAT_POSTS_COUNT"></span></div></div>
+<div class="row"><div class="StatTitle"><span id="lang_VIEW_STAT_COMMENTS_COUNT"></span></div><div class="Value"><span id="value_VIEW_STAT_COMMENTS_COUNT"></span></div></div>
+<div class="row"><div class="StatTitle"><span id="lang_VIEW_STAT_FOLLWER_COUNT"></span></div><div class="Value"><span id="value_VIEW_STAT_FOLLWER_COUNT"></span></div></div>
+<div class="row"><div class="StatTitle"><span id="lang_VIEW_STAT_BLOG_LIFE_TIME"></span></div><div class="Value"><span id="value_VIEW_STAT_BLOG_LIFE_TIME"></span></div></div>
+</div>
+</div></div>
+ --&gt;
+<div class="mod_left">
+<div class="title">آخرین مطالب</div>
+<div class="cnt">
+<div class="list_view">
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/nfwdh-bh-shbkh-wayrls">نفوذ به شبکه وایرلس</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/rsanh-antqal">رسانه انتقال</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/UAC-Python">UAC Python</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/nfwdh-bh-dwrbyn-mdarbsth">نفوذ به دوربین مداربسته</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/askn-dwrbyn-mdarbsth">اسکن دوربین مداربسته</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/dhkhyrh-ks-dr-dytabys-ba-sy-sharp">ذخیره عکس در دیتابیس با سی شارپ</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/chndyn-ktab-bray-yadgyry-mhndsy-m-kws">چندین کتاب برای یادگیری مهندسی معکوس</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/fayl-hta-chyst">فایل hta چیست؟</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/bdst-awrdn-msyr-prwss-ha-dr-sy-sharp">بدست آوردن مسیر پروسس ها در سی شارپ</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/shyshh-ay-krdn-wb-ba-css">شیشه ای کردن وب با css</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="mod_left">
+<div class="title">پربیننده ترین مطالب</div>
+<div class="cnt">
+<div class="list_view">
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/jdyd-tryn-dwrk-hay-gwgl-hkyng">جدید ترین دورک های گوگل هکینگ</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/wqty-hk-shdym-chh-knym">وقتی هک شدیم چه کنیم؟</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/bdst-awrdn-rmz-fayl-hay-fshrdh-shdh-rar">بدست آوردن رمز فایل های فشرده شده RAR</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/sakht-yk-wyrws">ساخت یک ویروس</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/request">پرسش و پاسخ</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/krk-akant-aynstagram">کرک اکانت اینستاگرام</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/amwzsh-tswyry-sakht-kylagr-1">آموزش تصویری ساخت کیلاگر 1</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/amwzsh-sakht-sfhh-dyfys">آموزش ساخت صفحه دیفیس</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/wd-krdn-ay-py-bdwn-brnamh-khas">عوض کردن آی پی بدون برنامه خاص</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/prwksy-w-nhwh-bdst-awrdn-an">پروکسی و نحوه بدست آوردن آن</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="mod_left">
+<div class="title">محبوب ترین مطالب</div>
+<div class="cnt">
+<div class="list_view">
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/psry-hst-hnwz">پسری هست هنوز</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/request2">پرسش و پاسخ</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/systm-shma-mrd-ast-ya-zn">سیستم شما مرد است یا زن؟</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/request">پرسش و پاسخ</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/danlwd-fayl-bdwn-thbt-nam">دانلود فایل بدون ثبت نام</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/jlwgyry-az-trwjan">جلوگیری از تروجان</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/afzaysh-sr-t-ayntrnt-ta-dw-brabr">افزایش سرعت اینترنت تا دو برابر</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/hsh-kylr">هش کیلر</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/amwzsh-tswyry-sakht-kylagr-1">آموزش تصویری ساخت کیلاگر 1</a>
+</li>
+</ul>
+</div>
+<div class="cnt ">
+<ul>
+<li>
+<div class="date"></div>
+<a href="/post/sakht-fyk-pyj-ba-qablyt-arsal-lag-bh-tlgram">ساخت فیک پیج با قابلیت ارسال لاگ به تلگرام</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<div class="mod_left">
+<div class="title">آخرین نظرات</div>
+<div class="cnt">
+<div class="list_view">
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۲۰ ارديبهشت ۰۲، ۲۲:۲۹ - M</div>
+<a href="/page/password-48220e6f#comment-PxyQB4aCHFM" target="new">سلام رمز لطفا</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۶ ارديبهشت ۰۲، ۱۴:۰۸ - Daniel</div>
+<a href="/page/password-48220e6f#comment-nsZX5IPEm9k" target="new">Ramzzzz</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۴ ارديبهشت ۰۲، ۲۳:۰۲ - ممد</div>
+<a href="/page/Virus32#comment-4xwZIw540fA" target="new">موفق باشی عزیزم</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۴ ارديبهشت ۰۲، ۲۲:۵۰ - ممد</div>
+<a href="/page/password-48220e6f#comment-Mh9N_5kVCjc" target="new">سلام لطفا رمزو بده</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۴ ارديبهشت ۰۲، ۱۵:۳۴ - علیرضام</div>
+<a href="/page/password-48220e6f#comment--lKeZJEIzSM" target="new">رمز :)) ممنون</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۴ ارديبهشت ۰۲، ۱۴:۱۱ - Zahra</div>
+<a href="/page/password-48220e6f#comment-AoJcwyxxems" target="new">رمز مطالب رو لطفا ارسال کنید</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۴ ارديبهشت ۰۲، ۱۱:۵۸ - VK</div>
+<a href="/page/password-48220e6f#comment-4mG8VY7zpWM" target="new">پسورد رو ایمیل می کنین ؟ یا لینک ...</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۳ ارديبهشت ۰۲، ۲۳:۰۵ - mahdi</div>
+<a href="/page/password-48220e6f#comment-dV4EKWHWIKM" target="new">سلام مرسی</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۳ ارديبهشت ۰۲، ۲۳:۰۵ - mahdi</div>
+<a href="/page/password-48220e6f#comment-rBQ8GFHK7W8" target="new">سلام مرسی</a>
+</li>
+</ul>
+</div>
+<div class="cnt max">
+<ul>
+<li>
+<div class="date">۱۱ ارديبهشت ۰۲، ۱۳:۴۸ - Nima</div>
+<a href="/page/password-48220e6f#comment-m1aqK48_tqw" target="new">سلام چطوری رمز فایل ها رو به دست بیاریم</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="bx_center">
+<div class="mod_center">
+<div class="post_break"></div>
+<div class="post">
+<div class="title align"><h3><a href="/post/sakht-prwzhh-dytadar-dr-sy-sharp-3">ساخت پروژه دیتادار در سی شارپ 3</a></h3>
+<div class="post_info"><ul>
+<li class="date"></li>
+<li class="author">Virus 32</li>
+</ul></div>
+<div class="clear"></div>
+</div>
+<div class="body align"><div class="cnt">
+<p align="center"><font size="4">تو پست های قبلی یاد گرفتیم</font></p>
+<p align="center"><font size="4"><a target="_blank" href="http://virus32.blog.ir/post/sakht-prwzhh-dytadar-dr-sy-sharp-1">بانک اطلاعاتی</a> درست کنیم</font></p>
+<p align="center"><font size="4"><a target="_blank" href="http://virus32.blog.ir/post/sakht-prwzhh-dytadar-dr-sy-sharp-2">پروژه سی شارپ</a> رو آغاز کنیم و بانک رو بهش اضافه کنیم</font></p>
+<p align="center"><font size="4">در این پست میریم سراغ کد نویسی<br>ابتدا بهتره یه نکته کوچولو گوشه ذهنتون بزارم برای آینده<br>من بیشتر وقتی برنامه های دیتادار طراحی میکنم کدها رو تو یه صفحه دیگه مینویسم<br>بعد تو هر صفحه ای که لازمم شد اول صفحه ی کدهارو فراخوانی میکنم و به کمک اون ، کلاس مورد نظرم رو فراخوانی میکنم<br>این باعث میشه هم سرعت کار بره بالا هم اشتباه کمتری داشته باشیم<br>هم اینکه .... ولش کن .... کلا اونطوری بهتره</font></p>
+<p align="center"><font size="4">ولی اینجا چون برنامه خیلی کوچولو هسسش (<font color="green">همش یک فورمه</font>)<br>کدها رو همینجا مینویسم و دیگه اصل اشتراک گذاری و فراخوانی رو زیر پام له میکنم :|</font></p>
+<p align="center"><font color="red" size="4">حالا بریم سر اصل مطلب</font><font size="4">: <br>کلا وقتی میگیم برنامه دیتا داره<br>اولین فکری که باید سرمون بیاد اتصال (<font color="green">باکلاسا میگن کانکت شدن</font>) به بانک اطلاعاتی باید باشه<br>برای اینکار ابتدا باید کتابخونه اش رو به برنامه معرفی کنیم<br>دوبار روی صفحه فورم کلیک کنید تا برین قسمت کدها<br>اون بالا قسمت <font color="red">Using </font>ها کد زیر رو باید به برنامه اضافه کنیم تا نوع دیتا رو بهش معرفی کرده باشیم</font></p>
+<pre align="center"><font color="blue" size="4">using System.Data.OleDb;<br></font></pre>
+<p align="center"><font size="4">چون من در این پست از بانک اکسس استفاده کردم</font></p>
+<p align="center"><font size="4">(<font color="green">برای ساده تر بودن آموزش</font>)</font></p>
+<p align="center"><font size="4">پس باید دیتا مون رو <font color="red">OleDb </font>معرفی کنیم</font></p>
+<p align="center"><font size="4">البته در بیشتر موارد <font color="red">Sql </font>خواهد بود</font></p>
+<p align="center"><font size="4">کدهارو فعلا زیاد موشکافی نمیکنم (<font color="green">زیاد توضیح نمیدم</font>) ولی اگه علاقه داشتین سوال کنین موی رگاشو هم میشکافم براتون<br>حالا برای نوشتن کد اتصال یا همون کانکت بعد از تکه کد زیر</font></p>
+<pre align="center"><font color="blue" size="4">public partial class Form1 : Form<br>    {<br></font></pre>
+<p align="center"><font size="4">کدهای زیر رو اضافه میکنم</font></p>
+<pre align="center"><font color="blue" size="4">public OleDbConnection con = new OleDbConnection("provider=microsoft.jet.oledb.4.0; data source=Virus32.mdb ;");<br>        public OleDbCommand com = new OleDbCommand();</font><font size="4"><br></font></pre>
+<p align="center"><font size="4">که در کل به شکل زیر باید بشه<br></font></p>
+<p align="center"><font size="4"><a href="../assets/013-db.png" target="_blank"><img src="../assets/013-db.png" height="240" width="535"></a></font></p>
+<p align="center"><font size="4">خوب کد اتصال رو نوشتیم حالا مرحله به مرحله کارهایی که باید انجام بدیم رو تکمیل میکنیم<br>این باید همیشه یادمون باشه که برای برنامه هایی مثل این <br></font></p>
+<p align="center"><font size="4">که به کمکش قراره اطلاعاتی رو توی بانکی ثبت کنیم <br></font></p>
+<p align="center"><font size="4">باید برای هر ثبت (<a target="_blank" href="http://virus32.blog.ir/"><font color="red">رکورد</font></a>) باید یک <b>آی دی</b> داشته باشیم<br>چون ما بعدا به کمک این<b> آی دی</b> ها میتونیم ثبت شده هامون رو <b>ویرایش </b>و <b>حذف </b>کنیم<br>خوب پس اولین کاری که باید انجام بدیم نوشتن یه کد برای تعیین آی دی هستش<br><font color="red">آی دی ها هرگز نباید تکراری باشن</font><br>چون اگه تکراری باشه موقع حذف کردن تمام ثبت هایی که آی دی مشابه دارن حذف خواهند شد<br>کدهای زیادی برای ایجاد آی دی وجود داره<br>هرکس به سلیقه ی خودش یه کدی مینویسه</font></p>
+<p align="center"><font color="green" size="4">اگه از این کد راضی نبودین کدهای زیادی هست که میتونم باهاتون در میون بزارم</font><font size="4"><br></font></p>
+<p align="center"><font size="4">در کل برای نوشتنش بهتره کدهارو تو یه کلاس قرار بدیم<br>پس قبلش این کلاس رو میسازیم<br>من در اینجا اسم این کلاس رو <font color="red">idset </font>تعیین کردم <br>به شکل زیر :<br></font></p>
+<pre><font color="blue" size="4">private void <font color="red">idset</font>()<br>        {<br>        }<br></font></pre>
+<p align="center"><font size="4">میبینید که کلاسمو به شکل خصوصی یا <font color="red">private </font>درست کردم</font></p>
+<p align="center"><font size="4">میتونیم عمومی یا <font color="red">Public </font>هم درست کنیم</font></p>
+<p align="center"><font size="4">ولی من به شخصه هنگام برنامه نویسی زیاد با عمومی کردن کدهام رابطه خوبی ندارم :)</font></p>
+<p align="center"><font size="4"> کلا همه کارا و کدهایی که مینویسم <font color="red">50 </font>درصد سلیقه ای هسسش<br>حالا کدهای آی دی ساز رو بین <font color="red">{}</font> ها مینویسم</font></p>
+<pre align="center"><font color="blue" size="4">try<br>{<br>   double a;<br>   a = double.Parse(dataGridView1.RowCount.ToString());<br>   textBox4.Text = a.ToString();<br>   if (textBox4.Text != "" &amp;&amp; textBox4.Text != "0")<br>   {<br>    virus:<br>         OleDbConnection con = new OleDbConnection("provider=microsoft.jet.oledb.4.0; data source=Virus32.mdb ;");<br>         con.Open();<br>         OleDbCommand com1 = new OleDbCommand("select * from test where id=@c ", con);<br>         com1.Parameters.Clear();<br>         com1.Parameters.AddWithValue("@c", Convert.ToInt32(textBox4.Text));<br>         OleDbDataReader r = com1.ExecuteReader();<br>         if (r.Read() == true)<br>         {<br>            a = a + 1;<br>            textBox4.Text = a.ToString();<br>            goto virus;<br>         }<br>            else<br>         {<br>            textBox4.Text = a.ToString();<br>         }<br>         r.Close();<br>         con.Close();<br>   }<br>      else<br>   {<br>      textBox4.Text = "1";<br>   }<br>}<br>catch<br>{<br>MessageBox.Show("<font color="red">آی دی تعیین نشد</font>");<br>}<br></font></pre>
+<p align="center"><font size="4">در کل به شکل زیر درمیاد :)</font></p>
+<p align="center"><font size="4"><a href="../assets/014-db.png" target="_blank"><img src="../assets/014-db.png" height="386" width="531"></a></font></p>
+<p align="center"><font size="4"><font color="red"><span style="background-color: black;">توضیح کد :</span></font><br></font></p>
+<p align="center"><font size="4">اینجا ابتدا تعداد رکوردها یا ثبت شده هارو میگیریم<br>خوب مسلما تعداد یک عدد هسسش<br>این عدد اگه صفر یا خالی <b>نبود</b><br>تو بانک قسمت <b>آی دی</b> رو تست میکنیم اگه اون عدد تو قسمت آی دی قبلا ثبت شده <b>بود </b>یکی بهش اضافه میکنیم و دوباره برمیگردیم به قسمت تست آی دی که تو بانک وجود داره یا نه<br>این چرخه ادامه پیدا میکنه تا وقتی که اون شماره یا آی دی توی بانک وجود نداشته باشه که در این صورت اون عدد رو به عنوان آی دی انتخاب مکینیم<br>اگه هیچ رکورد یا ثبتی وجود نداشته باشه<br>آی دی رو یک انتخاب میکنیم<br></font></p>
+<p align="center"><font size="4"><br></font></p>
+<p align="center"><font size="4">حالا برمیگردیم به فورم (<font color="green">قسمت طراحی</font>) روی فورم دوبار کلیک کنید تا به قسمت فورم لود بریم<br>اونجا این مجموعه رو فراخوانی میکنیم تا هنگام اجرای برنامه سریع آی دی در نظر گرفته بشه</font></p>
+<p align="center"><font size="4">به شکل زیر دقت کنید!!!</font></p>
+<p align="center"><font size="4"><a href="../assets/015-db.png" target="_blank"><img src="../assets/015-db.png" height="117" width="428"></a></font></p>
+<p align="center"><font size="4">یه تست بگیریم ببینیم کار میکنه یا نه</font></p>
+<p align="center"><a href="../assets/016-db.png" target="_blank"><img src="../assets/016-db.png" height="31" width="70"></a></p>
+<p align="center"><font color="green">تو هر قدم بهتره یه تست بگیریم</font><br></p>
+<p align="center"><font size="4"><a href="../assets/017-db.png" target="_blank"><img src="../assets/017-db.png" height="310" width="502"></a></font></p>
+<p align="center"><font size="4">چون هیچ ثبتی نداشتیم سیستم آی دی رو یک درنظر میگیره</font></p>
+<p align="center"><font size="4">این پست رو اینجا به آخر میرسونم <br></font></p>
+<p align="center"><font size="4">قسمت های بعدی هم بمونه برای پست های بعدی</font></p>
+<p align="center"><font size="4">انگار برنامه نویسی هنوزم زیاد ترفدار نداره ;)</font></p>
+<p align="center"><br></p>
+<p align="center"><font color="green">ایرانی </font><font color="silver">همیشه </font><font color="red">سرافراز</font><br></p>
+</div></div>
+<div class="post_detail">
+<div class="cnt">
+<div class="det_left">
+<ul>
+<li>
+<span class="rate-box ">
+<span class="rate-button-box rate-up ">
+<a class="rate-button" href="/process/rate_post/EFoxEJ3P3Kw/2" rel="nofollow" title="موافق">
+<span class="rate-counter">۶</span> ♥
+</a>
+</span>
+</span>
+</li>
+<li><span class="date"></span></li>
+</ul>
+</div>
+<div class="det_right">
+<ul>
+<div title="تعداد نمایش"><span>۲۴۴۴ نمایش</span></div>
+</ul>
+</div>
+<div class="clear"></div>
+<span class="keywords_post">
+<span class="first"><a href="/tag/Virus32"><h3>Virus32</h3></a></span>
+<span><a href="/tag/amwzsh-brnamh-nwysy-bh-zban-sadh"><h3>آموزش برنامه نویسی به زبان ساده</h3></a></span>
+<span><a href="/tag/amwzsh-sakht-wyrws"><h3>آموزش ساخت ویروس</h3></a></span>
+<span><a href="/tag/amwzsh-sakht-ky-lagr"><h3>آموزش ساخت کی لاگر</h3></a></span>
+<span><a href="/tag/mshklat-sy-sharp"><h3>مشکلات سی شارپ</h3></a></span>
+<span><a href="/tag/nrm-afzar-hay-karbrdy"><h3>نرم افزار های کاربردی</h3></a></span>
+<span><a href="/tag/hk-w-amnyt"><h3>هک و امنیت</h3></a></span>
+<span><a href="/tag/wyrws-nwysy"><h3>ویروس نویسی</h3></a></span>
+<span><a href="/tag/wyrws-nwysy-bh-zban-sy-sharp"><h3>ویروس نویسی به زبان سی شارپ</h3></a></span>
+<span><a href="/tag/wyrws32"><h3>ویروس32</h3></a></span>
+</span>
+</div>
+</div></div>
+<a name="comments"></a>
+<div class="align">
+<div class="messages">
+<div class="cnt">
+<h2>نظر<a class="comment_count" href="/post/sakht-prwzhh-dytadar-dr-sy-sharp-3#comments"> (۱۰)</a></h2>
+</div>
+</div>
+</div>
+<a name="comment-kVuCLTNC294"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/sakht-prwzhh-dytadar-dr-sy-sharp-3#comment-kVuCLTNC294">۱۴ آذر ۹۵ ، ۲۳:۰۶</a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="../assets/guest.png?1" width="58"></li>
+<li class="txt">Behrouz</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">سلام. میشه لطفا اموزش کپی کردن یه پوشه توی سی شارپ رو هم بذارین؟ از یه جا به یه جای دیگه کپی شه. مثلا از یه درایو به درایو دیگه. و اگه اموزش کمپرس کردنش رو هم بذارین عالی میشه. ممنون.</span>
+</div></div>
+</div>
+<div class="align">
+<div class="cmt_reply color3">
+<div class="avatar"><img alt="Virus32" height="25" src="//id.bayan.ir/bayan/profile/avatar/b%27UnolLcQ_uh7wxcOYIpjz0dggueQ%3D%27/" width="25"> Virus 32 :</div>
+سلام عزیز<br><a target="_blank" href="http://virus32.blog.ir/post/kpy-krdn-yk-pwshh-ba-tmam-mhtwyat-c">این پست</a> رو برای شما نوشتم :)<br>
+</div>
+</div>
+<div class="cmt_break"></div>
+<a name="comment-1eAvvQgo9A4"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/sakht-prwzhh-dytadar-dr-sy-sharp-3#comment-1eAvvQgo9A4">۱۶ آذر ۹۵ ، ۲۰:۰۹</a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="../assets/guest.png?1" width="58"></li>
+<li class="txt">Behrouz</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">دمت گرم دادا. عالی بود. سرزنده باشید همیشه که بلاگو زود به زود اپدیت کنید. دمتون گرم.</span>
+</div></div>
+</div>
+<div class="align">
+<div class="cmt_reply color3">
+<div class="avatar"><img alt="Virus32" height="25" src="//id.bayan.ir/bayan/profile/avatar/b%27UnolLcQ_uh7wxcOYIpjz0dggueQ%3D%27/" width="25"> Virus 32 :</div>
+;)
+</div>
+</div>
+<div class="cmt_break"></div>
+<a name="comment-HCzN2iyYR4w"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/sakht-prwzhh-dytadar-dr-sy-sharp-3#comment-HCzN2iyYR4w">۰۳ فروردين ۹۶ ، ۰۲:۳۰</a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="../assets/guest.png?1" width="58"></li>
+<li class="txt">mehdi-72</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">سلام داداش خسته نباشی اینو کی ادامشو میزاری</span>
+</div></div>
+</div>
+<div class="align">
+<div class="cmt_reply color3">
+<div class="avatar"><img alt="Virus32" height="25" src="//id.bayan.ir/bayan/profile/avatar/b%27g0h6qTn5sFWDWLTt-f7vjvnOgoQ%3D%27/" width="25"> Dark Killer :</div>
+سلام عزیزم <br>به زودی :)<br>
+</div>
+</div>
+<div class="cmt_break"></div>
+<a name="comment-ECPptmi_WI8"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/sakht-prwzhh-dytadar-dr-sy-sharp-3#comment-ECPptmi_WI8">۰۸ فروردين ۹۶ ، ۲۱:۴۱</a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="../assets/guest.png?1" width="58"></li>
+<li class="txt">جواد</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">سلام<br>دمت گرم.<br>آقا برنامه نویسی طرفدار داره ادامه بده وسط کار ول نکن<br>هر چقدر میتونی تو سی شارپ آموزش بزار دمت گرم<br>سال نو شد و خبری ازت نیست ویروس جان <br></span>
+</div></div>
+</div>
+<div class="align">
+<div class="cmt_reply color3">
+<div class="avatar"><img alt="Virus32" height="25" src="//id.bayan.ir/bayan/profile/avatar/b%27v5nZamnpH5axnPDKfagJPESr3hs%3D%27/" width="25"> DęЯǞqΦЦlǞ .. :</div>
+سلام عزیز سال  9 شما هم مبارک<br>باشه حتما...<br>ویروس یکم گرفتاره بزودی شروع میکنیم...<br>
+</div>
+</div>
+<div class="cmt_break"></div>
+<a name="comment-gttbC7V1SzA"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/sakht-prwzhh-dytadar-dr-sy-sharp-3#comment-gttbC7V1SzA">۲۱ فروردين ۹۶ ، ۲۱:۴۷</a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="../assets/guest.png?1" width="58"></li>
+<li class="txt">mehdi-72</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">سلام داداش ویروس گل خوبی داداش قرار بود بعد عید شروع کنی به نوشتن پست جدید البته ببخش دخالت میکنم (ادامه پروژه دیتا دار رو کی مینویسی) موفق باشی..</span>
+</div></div>
+</div>
+<div class="align">
+<div class="cmt_reply color3">
+<div class="avatar"><img alt="Virus32" height="25" src="//id.bayan.ir/bayan/profile/avatar/b%27UnolLcQ_uh7wxcOYIpjz0dggueQ%3D%27/" width="25"> Virus 32 :</div>
+<div>سلام <br></div><div>به زودی<br></div>
+</div>
+</div>
+<div class="cmt_break"></div>
+<a name="comment-LUQBUDufo8s"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/sakht-prwzhh-dytadar-dr-sy-sharp-3#comment-LUQBUDufo8s">۲۳ فروردين ۹۶ ، ۰۰:۲۷</a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="../assets/guest.png?1" width="58"></li>
+<li class="txt">Liberty.S</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">داداش مثل همیشه عالی . . .<br>قسمتای بعدی شو هر چی زودتر بزار<br>پستای کیلاگرنویسی رو هم بیشتر بزارید<br>واقعا دمتون گرم<br></span>
+</div></div>
+</div>
+<div class="cmt_break"></div>
+<a name="comment-P9n9Cu_cWHc"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/sakht-prwzhh-dytadar-dr-sy-sharp-3#comment-P9n9Cu_cWHc">۲۸ فروردين ۹۶ ، ۱۶:۵۹</a></li>
+<li><a class="email" href="mailto:mxmahdi1380@gmail.com" title="mxmahdi1380@gmail.com"></a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="../assets/guest.png?1" width="58"></li>
+<li class="txt">Mahdi</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">سلام<br>اموزش خوبی بود مرسی<br>لطفا ادامش رو م بزار زود تر<br>تشکر<br>ای دی تلگرام داری بزار بهت  پیام بدم</span>
+</div></div>
+</div>
+<div class="align">
+<div class="cmt_reply color3">
+<div class="avatar"><img alt="Virus32" height="25" src="//id.bayan.ir/bayan/profile/avatar/b%27UnolLcQ_uh7wxcOYIpjz0dggueQ%3D%27/" width="25"> Virus 32 :</div>
+سلام<br>برنامه نویسی کاربردی زیاد طرفدار نداشت یکم وقفه ایجاد کردم<br>طی چند روز آینده ادامه شو قرار میدم :)<br>
+</div>
+</div>
+<div class="cmt_break"></div>
+<a name="comment--9xn83FCc70"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/sakht-prwzhh-dytadar-dr-sy-sharp-3#comment--9xn83FCc70">۲۹ تیر ۹۶ ، ۱۷:۱۲</a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="../assets/guest.png?1" width="58"></li>
+<li class="txt">liberty.SS</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">بازهم سلام داداش<br>داداش با اجازت یه سوال <br>چطوری تو سی شارپ کاری کنیم که حتی وقتی فرممون رو (که شامل یه تکست باکس هست) رو پنهان کردیم ،  بازهم کاراکتر هایی که وارد می کنیم ، تو تکست باکس ذحیره شن ؟؟؟<br>نمی دونم تونستم سوالمو مفهوم بیان کنم یا نه ؟<br></span>
+</div></div>
+</div>
+<div class="align">
+<div class="cmt_reply color3">
+<div class="avatar"><img alt="Virus32" height="25" src="//id.bayan.ir/bayan/profile/avatar/b%27UnolLcQ_uh7wxcOYIpjz0dggueQ%3D%27/" width="25"> Virus 32 :</div>
+<div><font size="3">سلام</font></div><div><font size="3">بله سوالت رو خوب متوجه شدم</font></div><div><font size="3">این سوال خیلی های دیگه هم هست</font></div><div><font size="3">ولی اون یه کار رو نمیتونم فعلا توضیح بدم چون اساس اصلیه ویروس نویسی و خراب کاری همینه</font></div><div><font size="3">تاریخچه ی برنامه نویسی رو بخونین خودتون متوجه میشین</font></div><div><font size="3">در اصل در برنامه نویسی قرار نبوده شی ای دیده بشه  <br></font></div><div><font size="3">همه چیز مخفی بود</font></div><div><font size="3">با یه سری کدهای اضافه دستور دیده شدن و انجام عملیات در ظاهر رو به برنامه دادن</font></div><div><font size="3">ما باید بدونیم که کدوم کدها و در کدوم قسمت این دستور داده میشه</font></div><div><font size="3">باید اون دستورات رو پاک و یا دستکاری کنیم تا برنامه بدون وابسته بودن به ظاهر اشیا کارش رو انجام بده :)<br></font></div>
+</div>
+</div>
+<div class="cmt_break"></div>
+<a name="comment-_HYQfN6vh9E"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/sakht-prwzhh-dytadar-dr-sy-sharp-3#comment-_HYQfN6vh9E">۱۸ مهر ۹۶ ، ۱۴:۴۹</a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="//id.bayan.ir/bayan/profile/avatar/b%278SJ-eETpjlsiygPmUABWY7tDyE8%3D%27/" width="58"></li>
+<li class="txt">Terminator 32</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">سلام <br>ویروسی چند تا سوال<br>اول این ک کد ها رو دقیقا کجای کد های پیشفرض پیست کنیم ؟<br>دوم اینکه تک تک کد ها رو میخوام معنی هاشون رو بدونم <br>ب طور کلی بخوام بگم<br>میخوام الفبای سی شارپ رو یاد بگیرم <br>چون این طوری میشه اماده خوری و کپی پیست و کد همه چیز هم مثل اینا اماده نیست ک بخوای از ی جا برداری و مثلا تو پروژه ب کار ببری<br>پس پلیز راهنمایی و کمک کن</span>
+</div></div>
+</div>
+<div class="align">
+<div class="cmt_reply color3">
+<div class="avatar"><img alt="Virus32" height="25" src="//id.bayan.ir/bayan/profile/avatar/b%27UnolLcQ_uh7wxcOYIpjz0dggueQ%3D%27/" width="25"> Virus 32 :</div>
+سلام<div>تو پروژه تو بنویس در حین تکمیل کردن پروژه کدها رو هم یاد بگیر</div><div>هر خط یا هر دستوری که خواستی رو بهم بگو برات موشکافی کنم</div><div>روش کار من چه درست چه غلط این شکلیه</div><div>اینطوری به نظرم کارآموز خسته نمیشه و ذوق و شوق یاد گیریش بیشتر میشه</div><div>این روشو از زندگی یاد گرفتم اول امتحان میگیره بعد یاد میده D:</div>
+</div>
+</div>
+<div class="cmt_break"></div>
+<a name="comment-Hs8Op9zplpI"></a>
+<div class="post_comments align">
+<div class="cmt_details">
+<div class="dets_left">
+<li class="cmt_date"><a href="/post/sakht-prwzhh-dytadar-dr-sy-sharp-3#comment-Hs8Op9zplpI">۲۳ آبان ۹۶ ، ۱۴:۳۸</a></li>
+</div>
+<div class="dets_right">
+<li class="avatar"><img alt="Virus32" height="63" src="../assets/guest.png?1" width="58"></li>
+<li class="txt">یار قدیمی یاهو :|</li>
+</div>
+</div>
+<div class="body_cmt"><div class="cnt">
+<span class="cnt_l">جون هرکی دوسداری ادامه بده پروژه دارم باید انجام بدم خیلی خوب توضیح دادی ادامشم بگو <br>یاهو هم ک دیگ ج نمیدی سوال بپرسم :(<br>حداقل ی راه ارتباطی بزار :(</span>
+</div></div>
+</div>
+<div class="align">
+<div class="cmt_reply color3">
+<div class="avatar"><img alt="Virus32" height="25" src="//id.bayan.ir/bayan/profile/avatar/b%27UnolLcQ_uh7wxcOYIpjz0dggueQ%3D%27/" width="25"> Virus 32 :</div>
+آی دی تلگرامتو کامنت کن<br>
+</div>
+</div>
+<div class="cmt_break"></div>
+<a name="send_comment"></a>
+<div class="commentForm">
+<div class="align">
+<div class="comment_add_form">
+
+
+
+
+	<div class="item_success"><div class="icon"></div>ارسال نظر آزاد است، اما اگر قبلا در <a href="http://id.bayan.ir/">بیان</a> <a href="https://bayan.ir/register/?service=blog&next=https%3A%2F%2Fvirus32.blog.ir%2Fpost%2F%25D8%25B3%25D8%25A7%25D8%25AE%25D8%25AA-%25D9%25BE%25D8%25B1%25D9%2588%25DA%2598%25D9%2587-%25D8%25AF%25DB%258C%25D8%25AA%25D8%25A7%25D8%25AF%25D8%25A7%25D8%25B1-%25D8%25AF%25D8%25B1-%25D8%25B3%25DB%258C-%25D8%25B4%25D8%25A7%25D8%25B1%25D9%25BE-3" target="_blank" rel="nofollow">ثبت نام</a> کرده اید می توانید ابتدا <a href="https://bayan.ir/service/blog/?service=blog&next=https%3A%2F%2Fvirus32.blog.ir%2Fpost%2F%25D8%25B3%25D8%25A7%25D8%25AE%25D8%25AA-%25D9%25BE%25D8%25B1%25D9%2588%25DA%2598%25D9%2587-%25D8%25AF%25DB%258C%25D8%25AA%25D8%25A7%25D8%25AF%25D8%25A7%25D8%25B1-%25D8%25AF%25D8%25B1-%25D8%25B3%25DB%258C-%25D8%25B4%25D8%25A7%25D8%25B1%25D9%25BE-3" rel="nofollow">وارد شوید</a>.</div>
+	
+	<form class="bComForm" id="bComFormElem" action="/process/comment_add/EFoxEJ3P3Kw" method="post">
+	<div class="anon-hide "><div class="in">
+		<div class="formField2">
+			<label>نام *</label>
+			<div class="fldcontent">
+			
+				<div class="inputFix">
+					<input type="text" class="text" name="fullname" 
+						value="">
+				</div>
+			
+
+			</div>
+		</div>
+		<div class="formField2">
+			<label>پست الکترونيک</label>
+			<div class="fldcontent">
+				<div class="inputFix">
+					<input type="text" class="text ltr" name="email" value="">
+				</div>
+			
+
+			</div>
+		</div>
+		<div class="formField2">
+			<label>سایت یا وبلاگ</label>
+			<div class="fldcontent">
+				
+					<div class="inputFix">
+					<input type="text" class="text ltr" name="website" value="">
+					</div>
+				
+
+			</div>
+		</div>
+	</div></div>
+	<div class="formField2">
+		<label>پیام *</label>
+		<div class="fldcontent">
+				<textarea name="comment" id="commenthtmlbox" cols="60" rows="8"></textarea>
+				<input type="hidden" id="commentWithEditor" name="settings_WITH_EDITOR" value="">
+				<div class="smalltip" id="commentEditTagsDesc">شما میتوانید از این تگهای html استفاده کنید:   <div class="ltr">&lt;b&gt; یا &lt;strong&gt;، &lt;em&gt; یا &lt;i&gt;، &lt;u&gt;، &lt;strike&gt; یا &lt;s&gt;، &lt;sup&gt;، &lt;sub&gt;،  &lt;blockquote&gt;، &lt;code&gt;، &lt;pre&gt;، &lt;hr&gt;، &lt;br&gt;، &lt;p&gt;، &lt;a href="" title=""&gt;، &lt;span style=""&gt;، &lt;div align=""&gt;</div></div>
+			<input type="hidden" id="commentJsEnabled" name="settings_WITH_JS" value="">
+			<input type="hidden" id="commentJsError" name="commentJsError" value="">
+			
+
+		</div>
+	</div>
+		
+	
+	<div class="formField2">
+		<label>کد امنیتی *</label>
+		<input type="hidden" id="cap_code_5725875" name="captcha_code" value="1691924588-94e948c41870beb598e5d9232ff18119">
+		<div class="fldcontent">
+			<input type="text" class="text ltr" name="captcha_key" id="captchaInput" style="width:60px;">
+			<a href="#" onclick="renew_captcha(5725875);event.preventDefault()">
+				<img class="renew" src="../assets/cleardot.gif" alt="تجدید" title="تجدید"></a>
+			<img id="cap_img_5725875" src="/process/captcha/1691924588-94e948c41870beb598e5d9232ff18119" alt="کد امنیتی" title="کد امنیتی">
+			<span id="captchaDesc" class="smalltip" style="visibility:hidden">ارقام فارسی و انگلیسی پذیرفته می‌شوند</span>
+			
+
+		</div>
+	</div>
+
+		<div class="formField2 anon-hide">
+			<div class="fldcontent">
+				<input id="frm_hide_mail" type="checkbox" name="hide_mail" value="0" >
+				<input type="hidden" name="hide_mail" value="1">
+				<label for="frm_hide_mail">پست الکترونیک برای عموم قابل مشاهده باشد</label>
+				<a href="#" class="smalltip" id="frmHideMailSpam" style="display:none">اخطار!</a>
+			</div>
+		</div>
+	<div class="formField2">
+		<input type="submit" id="bComSub" class="sendbutton hasCheckbox" value="ارسال">
+	</div>
+	<div style="clear:both"></div>
+	</form>
+
+</div>
+</div>
+</div>
+</div>
+<div style="clear:both;"></div>
+</div>
+</div>
+</div>
+<a name="Down"></a>
+</body></html>
