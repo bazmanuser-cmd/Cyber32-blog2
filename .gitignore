@@ -1,0 +1,19 @@
+# Termux / Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Wayback cache
+.cdx.json
+.downloaded.txt
+.url_cache*
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# Backup files
+*.tar.gz
+*.zip

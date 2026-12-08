@@ -1,0 +1,2417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/media/css/sitemap/sitemap.xsl?SuCpKm"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+		xmlns:blog="http://schemas.bayan.ir/2012/blog"
+		xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/">http://virus32.blog.ir/</loc>
+		<lastmod blog:lastmod="۲۸ مرداد ۱۴۰۲، ۱۱:۲۱:۰۱">2023-08-19T07:51:01+00:00</lastmod>
+		<changefreq>weekly</changefreq>
+		<priority>1.0</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نفوذ-به-شبکه-وایرلس">http://virus32.blog.ir/post/%D9%86%D9%81%D9%88%D8%B0-%D8%A8%D9%87-%D8%B4%D8%A8%DA%A9%D9%87-%D9%88%D8%A7%DB%8C%D8%B1%D9%84%D8%B3</loc>
+		<lastmod blog:lastmod="۱۳ مرداد ۱۴۰۰، ۰۲:۱۷:۴۰">2021-08-03T21:47:40+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.45</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/رسانه-انتقال">http://virus32.blog.ir/post/%D8%B1%D8%B3%D8%A7%D9%86%D9%87-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84</loc>
+		<lastmod blog:lastmod="۹ مرداد ۱۴۰۰، ۱۸:۲۲:۵۹">2021-07-31T13:52:59+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.36</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/UAC-Python">http://virus32.blog.ir/post/UAC-Python</loc>
+		<lastmod blog:lastmod="۲۵ تیر ۱۴۰۰، ۱۷:۰۲:۰۲">2021-07-16T12:32:02+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.37</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نفوذ-به-دوربین-مداربسته">http://virus32.blog.ir/post/%D9%86%D9%81%D9%88%D8%B0-%D8%A8%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%A8%D8%B3%D8%AA%D9%87</loc>
+		<lastmod blog:lastmod="۱۳ تیر ۱۴۰۰، ۲۳:۳۴:۱۷">2021-07-04T19:04:17+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.45</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اسکن-دوربین-مداربسته">http://virus32.blog.ir/post/%D8%A7%D8%B3%DA%A9%D9%86-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%D8%A8%D8%B3%D8%AA%D9%87</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۴۰۰، ۲۱:۱۲:۴۰">2021-06-29T16:42:40+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ذخیره-عکس-در-دیتابیس-با-سی-شارپ">http://virus32.blog.ir/post/%D8%B0%D8%AE%DB%8C%D8%B1%D9%87-%D8%B9%DA%A9%D8%B3-%D8%AF%D8%B1-%D8%AF%DB%8C%D8%AA%D8%A7%D8%A8%DB%8C%D8%B3-%D8%A8%D8%A7-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۲۹ خرداد ۱۴۰۰، ۰۹:۴۹:۵۹">2021-06-19T05:19:59+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/چندین-کتاب-برای-یادگیری-مهندسی-معکوس">http://virus32.blog.ir/post/%DA%86%D9%86%D8%AF%DB%8C%D9%86-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%8C%D8%A7%D8%AF%DA%AF%DB%8C%D8%B1%DB%8C-%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C-%D9%85%D8%B9%DA%A9%D9%88%D8%B3</loc>
+		<lastmod blog:lastmod="۱ شهریور ۱۴۰۰، ۰۹:۰۹:۳۷">2021-08-23T04:39:37+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.36</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/فایل-hta-چیست">http://virus32.blog.ir/post/%D9%81%D8%A7%DB%8C%D9%84-hta-%DA%86%DB%8C%D8%B3%D8%AA</loc>
+		<lastmod blog:lastmod="۳۰ خرداد ۱۴۰۰، ۲۱:۵۰:۴۰">2021-06-20T17:20:40+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/بدست-آوردن-مسیر-پروسس-ها-در-سی-شارپ">http://virus32.blog.ir/post/%D8%A8%D8%AF%D8%B3%D8%AA-%D8%A2%D9%88%D8%B1%D8%AF%D9%86-%D9%85%D8%B3%DB%8C%D8%B1-%D9%BE%D8%B1%D9%88%D8%B3%D8%B3-%D9%87%D8%A7-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۱۴ تیر ۱۴۰۰، ۱۰:۰۰:۱۴">2021-07-05T05:30:14+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/شیشه-ای-کردن-وب-با-css">http://virus32.blog.ir/post/%D8%B4%DB%8C%D8%B4%D9%87-%D8%A7%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86-%D9%88%D8%A8-%D8%A8%D8%A7-css</loc>
+		<lastmod blog:lastmod="۳ فروردين ۱۴۰۰، ۲۱:۲۲:۴۲">2021-03-23T16:52:42+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.36</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/Hooking-قسمت-اول">http://virus32.blog.ir/post/Hooking-%D9%82%D8%B3%D9%85%D8%AA-%D8%A7%D9%88%D9%84</loc>
+		<lastmod blog:lastmod="۲۰ تیر ۱۴۰۰، ۲۳:۴۱:۵۲">2021-07-11T19:11:52+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نفوذ-به-پنل-مدیریت-وب">http://virus32.blog.ir/post/%D9%86%D9%81%D9%88%D8%B0-%D8%A8%D9%87-%D9%BE%D9%86%D9%84-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D9%88%D8%A8</loc>
+		<lastmod blog:lastmod="۲۱ اسفند ۱۳۹۹، ۰۴:۳۵:۲۳">2021-03-11T01:05:23+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.36</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/شنود-تلفن-ثابت">http://virus32.blog.ir/post/%D8%B4%D9%86%D9%88%D8%AF-%D8%AA%D9%84%D9%81%D9%86-%D8%AB%D8%A7%D8%A8%D8%AA</loc>
+		<lastmod blog:lastmod="۲ اسفند ۱۳۹۹، ۲۳:۱۰:۴۱">2021-02-20T19:40:41+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-پیلود-مترپرتر-برای-اندروید">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D9%BE%DB%8C%D9%84%D9%88%D8%AF-%D9%85%D8%AA%D8%B1%D9%BE%D8%B1%D8%AA%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D9%86%D8%AF%D8%B1%D9%88%DB%8C%D8%AF</loc>
+		<lastmod blog:lastmod="۳۰ بهمن ۱۳۹۹، ۲۰:۲۰:۴۸">2021-02-18T16:50:48+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.44</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/حملات-آهسته-دی-داس">http://virus32.blog.ir/post/%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%A2%D9%87%D8%B3%D8%AA%D9%87-%D8%AF%DB%8C-%D8%AF%D8%A7%D8%B3</loc>
+		<lastmod blog:lastmod="۲۹ بهمن ۱۳۹۹، ۱۶:۳۲:۰۰">2021-02-17T13:02:00+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نفوذ-به-دوربین-با-کالی-لینوکس">http://virus32.blog.ir/post/%D9%86%D9%81%D9%88%D8%B0-%D8%A8%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D8%A8%D8%A7-%DA%A9%D8%A7%D9%84%DB%8C-%D9%84%DB%8C%D9%86%D9%88%DA%A9%D8%B3</loc>
+		<lastmod blog:lastmod="۲۸ بهمن ۱۳۹۹، ۰۰:۴۷:۵۸">2021-02-15T21:17:58+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اجرای-مخفی-کد-های-بات-C-VBS">http://virus32.blog.ir/post/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D9%85%D8%AE%D9%81%DB%8C-%DA%A9%D8%AF-%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D8%AA-C-VBS</loc>
+		<lastmod blog:lastmod="۲۴ بهمن ۱۳۹۹، ۲۳:۱۹:۵۰">2021-02-12T19:49:50+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/از-کار-انداختن-برنامه-ها-با-سی-شارپ">http://virus32.blog.ir/post/%D8%A7%D8%B2-%DA%A9%D8%A7%D8%B1-%D8%A7%D9%86%D8%AF%D8%A7%D8%AE%D8%AA%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7-%D8%A8%D8%A7-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۲۲ بهمن ۱۳۹۹، ۱۵:۲۰:۳۹">2021-02-10T11:50:39+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/جمع-آوری-اطلاعات-از-تارگت">http://virus32.blog.ir/post/%D8%AC%D9%85%D8%B9-%D8%A2%D9%88%D8%B1%DB%8C-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D8%B2-%D8%AA%D8%A7%D8%B1%DA%AF%D8%AA</loc>
+		<lastmod blog:lastmod="۲۱ بهمن ۱۳۹۹، ۰۰:۳۲:۳۳">2021-02-08T21:02:33+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.37</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/Api-Windows-With-Python">http://virus32.blog.ir/post/Api-Windows-With-Python</loc>
+		<lastmod blog:lastmod="۱۴ تیر ۱۴۰۰، ۰۹:۵۷:۴۷">2021-07-05T05:27:47+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/خروج-از-ریپورت-دایمی-تلگرام">http://virus32.blog.ir/post/%D8%AE%D8%B1%D9%88%D8%AC-%D8%A7%D8%B2-%D8%B1%DB%8C%D9%BE%D9%88%D8%B1%D8%AA-%D8%AF%D8%A7%DB%8C%D9%85%DB%8C-%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85</loc>
+		<lastmod blog:lastmod="۱۶ بهمن ۱۳۹۹، ۰۹:۴۲:۱۱">2021-02-04T06:12:11+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.48</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/سورس-رمزنگاری-aes-در-سی-پلاس-پلاس-با-api-ویندوز">http://virus32.blog.ir/post/%D8%B3%D9%88%D8%B1%D8%B3-%D8%B1%D9%85%D8%B2%D9%86%DA%AF%D8%A7%D8%B1%DB%8C-aes-%D8%AF%D8%B1-%D8%B3%DB%8C-%D9%BE%D9%84%D8%A7%D8%B3-%D9%BE%D9%84%D8%A7%D8%B3-%D8%A8%D8%A7-api-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2</loc>
+		<lastmod blog:lastmod="۱۲ بهمن ۱۳۹۹، ۱۱:۴۷:۲۶">2021-01-31T08:17:26+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/توصیه-ی-ویژه-ویروس-توتال">http://virus32.blog.ir/post/%D8%AA%D9%88%D8%B5%DB%8C%D9%87-%DB%8C-%D9%88%DB%8C%DA%98%D9%87-%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D8%AA%D9%88%D8%AA%D8%A7%D9%84</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۳۰:۱۱">2021-06-13T08:00:11+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کد-های-کاربردی-با-سی-پلاس-پلاس">http://virus32.blog.ir/post/%DA%A9%D8%AF-%D9%87%D8%A7%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C-%D8%A8%D8%A7-%D8%B3%DB%8C-%D9%BE%D9%84%D8%A7%D8%B3-%D9%BE%D9%84%D8%A7%D8%B3</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۳۰:۰۳">2021-06-13T08:00:03+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/uac-2-سی-شارپ">http://virus32.blog.ir/post/uac-2-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۳۰:۰۱">2021-06-13T08:00:01+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/روش-های-نفوذ-به-اکانت-اینستاگرام">http://virus32.blog.ir/post/%D8%B1%D9%88%D8%B4-%D9%87%D8%A7%DB%8C-%D9%86%D9%81%D9%88%D8%B0-%D8%A8%D9%87-%D8%A7%DA%A9%D8%A7%D9%86%D8%AA-%D8%A7%DB%8C%D9%86%D8%B3%D8%AA%D8%A7%DA%AF%D8%B1%D8%A7%D9%85</loc>
+		<lastmod blog:lastmod="۳۰ مهر ۱۳۹۹، ۱۷:۱۹:۲۸">2020-10-21T13:49:28+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.37</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/25-نکته-در-ساخت-باج-افزار">http://virus32.blog.ir/post/25-%D9%86%DA%A9%D8%AA%D9%87-%D8%AF%D8%B1-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%A8%D8%A7%D8%AC-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۲۹:۵۹">2021-06-13T07:59:59+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پینگ-گرفتن-در-سی-شارپ">http://virus32.blog.ir/post/%D9%BE%DB%8C%D9%86%DA%AF-%DA%AF%D8%B1%D9%81%D8%AA%D9%86-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۵ مهر ۱۳۹۹، ۱۳:۵۶:۲۸">2020-09-26T10:26:28+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کار-با-فایل-ها-در-اسمبلی">http://virus32.blog.ir/post/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%81%D8%A7%DB%8C%D9%84-%D9%87%D8%A7-%D8%AF%D8%B1-%D8%A7%D8%B3%D9%85%D8%A8%D9%84%DB%8C</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۲۸:۵۱">2021-06-13T07:58:51+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/UAC">http://virus32.blog.ir/post/UAC</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۲۸:۵۳">2021-06-13T07:58:53+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/رمزگزاری-AES-در-سی-شارپ">http://virus32.blog.ir/post/%D8%B1%D9%85%D8%B2%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-AES-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۲۸:۵۶">2021-06-13T07:58:56+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دیداس-با-ابزار-HAMMER">http://virus32.blog.ir/post/%D8%AF%DB%8C%D8%AF%D8%A7%D8%B3-%D8%A8%D8%A7-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-HAMMER</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۲۸:۵۸">2021-06-13T07:58:58+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ساخت-یو-اس-بی-قاتل">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B3%D8%A7%D8%AE%D8%AA-%DB%8C%D9%88-%D8%A7%D8%B3-%D8%A8%DB%8C-%D9%82%D8%A7%D8%AA%D9%84</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۲۹:۰۰">2021-06-13T07:59:00+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-پسورد-میکر-در-سی-شارپ">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D9%BE%D8%B3%D9%88%D8%B1%D8%AF-%D9%85%DB%8C%DA%A9%D8%B1-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۲۹:۰۳">2021-06-13T07:59:03+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-باج-افزار-با-پایتون-قسمت-چهارم">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D8%A8%D8%A7%D8%AC-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D9%82%D8%B3%D9%85%D8%AA-%DA%86%D9%87%D8%A7%D8%B1%D9%85</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۲۹:۰۶">2021-06-13T07:59:06+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/هش-فایل">http://virus32.blog.ir/post/%D9%87%D8%B4-%D9%81%D8%A7%DB%8C%D9%84</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۳۳:۳۱">2021-06-13T08:03:31+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/شل-C99">http://virus32.blog.ir/post/%D8%B4%D9%84-C99</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۳۳:۳۰">2021-06-13T08:03:30+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پیلود-برای-سیستم-عامل-ها">http://virus32.blog.ir/post/%D9%BE%DB%8C%D9%84%D9%88%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%B9%D8%A7%D9%85%D9%84-%D9%87%D8%A7</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۳۳:۳۲">2021-06-13T08:03:32+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/Paste-jacki">http://virus32.blog.ir/post/Paste-jacki</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۳۳:۳۱">2021-06-13T08:03:31+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پرینت-گرفتن-با-سی-شارپ">http://virus32.blog.ir/post/%D9%BE%D8%B1%DB%8C%D9%86%D8%AA-%DA%AF%D8%B1%D9%81%D8%AA%D9%86-%D8%A8%D8%A7-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۱۲ مرداد ۱۳۹۹، ۰۰:۵۱:۱۷">2020-08-01T20:21:17+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.36</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کار-با-لیبل-ها-در-سی-شارپ-ویندوز-فرم">http://virus32.blog.ir/post/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%84%DB%8C%D8%A8%D9%84-%D9%87%D8%A7-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2-%D9%81%D8%B1%D9%85</loc>
+		<lastmod blog:lastmod="۵ مرداد ۱۳۹۹، ۲۰:۳۶:۰۹">2020-07-26T16:06:09+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.37</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اصطلاحات-شغل-برنامه-نویسی">http://virus32.blog.ir/post/%D8%A7%D8%B5%D8%B7%D9%84%D8%A7%D8%AD%D8%A7%D8%AA-%D8%B4%D8%BA%D9%84-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C</loc>
+		<lastmod blog:lastmod="۳۰ تیر ۱۳۹۹، ۱۹:۰۳:۱۸">2020-07-20T14:33:18+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تایپ-خودکار-در-سی-شارپ-کنسولی">http://virus32.blog.ir/post/%D8%AA%D8%A7%DB%8C%D9%BE-%D8%AE%D9%88%D8%AF%DA%A9%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE-%DA%A9%D9%86%D8%B3%D9%88%D9%84%DB%8C</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۳۳:۳۱">2021-06-13T08:03:31+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/جعل-مک-ادرس">http://virus32.blog.ir/post/%D8%AC%D8%B9%D9%84-%D9%85%DA%A9-%D8%A7%D8%AF%D8%B1%D8%B3</loc>
+		<lastmod blog:lastmod="۲۸ تیر ۱۳۹۹، ۱۷:۴۹:۱۴">2020-07-18T13:19:14+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/رمز-گزاری-بیس-در-پایتون">http://virus32.blog.ir/post/%D8%B1%D9%85%D8%B2-%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A8%DB%8C%D8%B3-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۳۳:۳۲">2021-06-13T08:03:32+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/مقایسه-ی-سی-شارپ-و-پایتون">http://virus32.blog.ir/post/%D9%85%D9%82%D8%A7%DB%8C%D8%B3%D9%87-%DB%8C-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE-%D9%88-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۳۳:۳۳">2021-06-13T08:03:33+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آسیب-پذیری-BlueKeep">http://virus32.blog.ir/post/%D8%A2%D8%B3%DB%8C%D8%A8-%D9%BE%D8%B0%DB%8C%D8%B1%DB%8C-BlueKeep</loc>
+		<lastmod blog:lastmod="۲۵ تیر ۱۳۹۹، ۰۱:۱۵:۲۲">2020-07-14T20:45:22+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.36</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نفوذ-به-کالی-لینوکس">http://virus32.blog.ir/post/%D9%86%D9%81%D9%88%D8%B0-%D8%A8%D9%87-%DA%A9%D8%A7%D9%84%DB%8C-%D9%84%DB%8C%D9%86%D9%88%DA%A9%D8%B3</loc>
+		<lastmod blog:lastmod="۱۸ تیر ۱۳۹۹، ۱۸:۲۴:۳۲">2020-07-08T13:54:32+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/چندین-اصطلاخات-برنامه-نویسی">http://virus32.blog.ir/post/%DA%86%D9%86%D8%AF%DB%8C%D9%86-%D8%A7%D8%B5%D8%B7%D9%84%D8%A7%D8%AE%D8%A7%D8%AA-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۳۳:۳۷">2021-06-13T08:03:37+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تبدیل-رشته-یا-متغیر-به-دستور-در-پایتون">http://virus32.blog.ir/post/%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D8%B1%D8%B4%D8%AA%D9%87-%DB%8C%D8%A7-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1-%D8%A8%D9%87-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۳۳:۳۹">2021-06-13T08:03:39+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کار-با-ماشین-مجازی-در-پایتون">http://virus32.blog.ir/post/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۳۳:۴۰">2021-06-13T08:03:40+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-رابط-گرافیکی-در-پایتون-قسمت-ششم">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B1%D8%A7%D8%A8%D8%B7-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D9%82%D8%B3%D9%85%D8%AA-%D8%B4%D8%B4%D9%85</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۴۰۰، ۱۲:۳۳:۴۲">2021-06-13T08:03:42+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کار-با-رجیستری-در-سی-شارپ">http://virus32.blog.ir/post/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%B1%D8%AC%DB%8C%D8%B3%D8%AA%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۶ تیر ۱۳۹۹، ۱۲:۲۹:۳۵">2020-06-26T07:59:35+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کار-با-نقشه-گوگل-در-سی-شارپ">http://virus32.blog.ir/post/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%86%D9%82%D8%B4%D9%87-%DA%AF%D9%88%DA%AF%D9%84-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۲۷ خرداد ۱۳۹۹، ۱۴:۱۰:۵۷">2020-06-16T09:40:57+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کار-با-وبکم-در-سی-شارپ">http://virus32.blog.ir/post/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%88%D8%A8%DA%A9%D9%85-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۲۳ خرداد ۱۳۹۹، ۱۹:۴۸:۴۶">2020-06-12T15:18:46+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.37</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-پای-کیوت-قسمت-دوم">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%BE%D8%A7%DB%8C-%DA%A9%DB%8C%D9%88%D8%AA-%D9%82%D8%B3%D9%85%D8%AA-%D8%AF%D9%88%D9%85</loc>
+		<lastmod blog:lastmod="۲۲ خرداد ۱۳۹۹، ۱۷:۰۹:۱۴">2020-06-11T12:39:14+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-پای-کیوت-5-قسمت-اول">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%BE%D8%A7%DB%8C-%DA%A9%DB%8C%D9%88%D8%AA-5-%D9%82%D8%B3%D9%85%D8%AA-%D8%A7%D9%88%D9%84</loc>
+		<lastmod blog:lastmod="۲۰ خرداد ۱۳۹۹، ۱۹:۳۳:۱۷">2020-06-09T15:03:17+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/حمله-دیداس-با-سی-شارپ-گرافیکی">http://virus32.blog.ir/post/%D8%AD%D9%85%D9%84%D9%87-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B3-%D8%A8%D8%A7-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C</loc>
+		<lastmod blog:lastmod="۱۸ خرداد ۱۳۹۹، ۲۰:۲۸:۱۷">2020-06-07T15:58:17+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ساخت-دانلود-منیجر-با-پایتون">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-%D9%85%D9%86%DB%8C%D8%AC%D8%B1-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۱۶ خرداد ۱۳۹۹، ۰۰:۴۲:۲۴">2020-06-04T20:12:24+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.37</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/حمله-دیداس-با-سی-شارپ-کنسول">http://virus32.blog.ir/post/%D8%AD%D9%85%D9%84%D9%87-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B3-%D8%A8%D8%A7-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE-%DA%A9%D9%86%D8%B3%D9%88%D9%84</loc>
+		<lastmod blog:lastmod="۱۵ خرداد ۱۳۹۹، ۱۴:۳۴:۴۶">2020-06-04T10:04:46+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-برنامه-افزایش-بازدید-سایت-در-سی-شارپ">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A8%D8%A7%D8%B2%D8%AF%DB%8C%D8%AF-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۲۱ فروردين ۱۴۰۰، ۱۲:۴۷:۱۲">2021-04-10T08:17:12+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-دیفس-در-پایتون">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%DB%8C%D9%81%D8%B3-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۱۸ خرداد ۱۳۹۹، ۱۱:۲۵:۲۴">2020-06-07T06:55:24+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-ماتریکس-پیج-در-سی-شارپ">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D9%85%D8%A7%D8%AA%D8%B1%DB%8C%DA%A9%D8%B3-%D9%BE%DB%8C%D8%AC-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۱۳ خرداد ۱۳۹۹، ۱۵:۳۳:۳۱">2020-06-02T11:03:31+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-یک-کلید-در-ریجیستری">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%DB%8C%DA%A9-%DA%A9%D9%84%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%B1%DB%8C%D8%AC%DB%8C%D8%B3%D8%AA%D8%B1%DB%8C</loc>
+		<lastmod blog:lastmod="۱۳ خرداد ۱۳۹۹، ۱۲:۲۹:۰۷">2020-06-02T07:59:07+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کلیک-خودکار-ماوس-در-سی-شارپ">http://virus32.blog.ir/post/%DA%A9%D9%84%DB%8C%DA%A9-%D8%AE%D9%88%D8%AF%DA%A9%D8%A7%D8%B1-%D9%85%D8%A7%D9%88%D8%B3-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۱۳ خرداد ۱۳۹۹، ۱۲:۵۷:۳۷">2020-06-02T08:27:37+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ایجاد-ستون-ردیف-دیتاگرید-ویو-در-سی-شارپ">http://virus32.blog.ir/post/%D8%A7%DB%8C%D8%AC%D8%A7%D8%AF-%D8%B3%D8%AA%D9%88%D9%86-%D8%B1%D8%AF%DB%8C%D9%81-%D8%AF%DB%8C%D8%AA%D8%A7%DA%AF%D8%B1%DB%8C%D8%AF-%D9%88%DB%8C%D9%88-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۱۲ خرداد ۱۳۹۹، ۲۳:۳۵:۳۰">2020-06-01T19:05:30+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اکسپلویت-جدید-دسترسی-ادمین-در-پایتون">http://virus32.blog.ir/post/%D8%A7%DA%A9%D8%B3%D9%BE%D9%84%D9%88%DB%8C%D8%AA-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C-%D8%A7%D8%AF%D9%85%DB%8C%D9%86-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۳۰ خرداد ۱۳۹۹، ۱۰:۳۶:۲۹">2020-06-19T06:06:29+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پروژه-دفترچه-تلفن-در-سی-شارپ-3">http://virus32.blog.ir/post/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%AF%D9%81%D8%AA%D8%B1%DA%86%D9%87-%D8%AA%D9%84%D9%81%D9%86-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE-3</loc>
+		<lastmod blog:lastmod="۱۳ خرداد ۱۳۹۹، ۱۱:۴۴:۴۵">2020-06-02T07:14:45+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پروژه-دفترچه-تلفن-در-سی-شارپ-2">http://virus32.blog.ir/post/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%AF%D9%81%D8%AA%D8%B1%DA%86%D9%87-%D8%AA%D9%84%D9%81%D9%86-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE-2</loc>
+		<lastmod blog:lastmod="۱۱ خرداد ۱۳۹۹، ۲۲:۳۰:۵۲">2020-05-31T18:00:52+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اموزش-ساخت-صفحه-دیفیس-سیستم">http://virus32.blog.ir/post/%D8%A7%D9%85%D9%88%D8%B2%D8%B4-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%B5%D9%81%D8%AD%D9%87-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85</loc>
+		<lastmod blog:lastmod="۱۱ خرداد ۱۳۹۹، ۲۱:۴۵:۳۶">2020-05-31T17:15:36+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/سورس-اکسپلویت-اترنال-بلو-به-زبان-پایتون">http://virus32.blog.ir/post/%D8%B3%D9%88%D8%B1%D8%B3-%D8%A7%DA%A9%D8%B3%D9%BE%D9%84%D9%88%DB%8C%D8%AA-%D8%A7%D8%AA%D8%B1%D9%86%D8%A7%D9%84-%D8%A8%D9%84%D9%88-%D8%A8%D9%87-%D8%B2%D8%A8%D8%A7%D9%86-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۱۱ خرداد ۱۳۹۹، ۱۸:۲۷:۱۵">2020-05-31T13:57:15+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پروژه-دفترچه-تلفن-در-سی-شارپ-1">http://virus32.blog.ir/post/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%AF%D9%81%D8%AA%D8%B1%DA%86%D9%87-%D8%AA%D9%84%D9%81%D9%86-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE-1</loc>
+		<lastmod blog:lastmod="۱۱ خرداد ۱۳۹۹، ۲۲:۳۳:۱۹">2020-05-31T18:03:19+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پرینت-در-پایتون">http://virus32.blog.ir/post/%D9%BE%D8%B1%DB%8C%D9%86%D8%AA-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۱۱ خرداد ۱۳۹۹، ۰۸:۱۳:۴۸">2020-05-31T03:43:48+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/request3">http://virus32.blog.ir/post/request3</loc>
+		<lastmod blog:lastmod="۲۸ مرداد ۱۴۰۲، ۱۱:۲۱:۰۱">2023-08-19T07:51:01+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.59</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/هوییز-با-پایتون-3">http://virus32.blog.ir/post/%D9%87%D9%88%DB%8C%DB%8C%D8%B2-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-3</loc>
+		<lastmod blog:lastmod="۱۰ خرداد ۱۳۹۹، ۱۹:۵۰:۰۵">2020-05-30T15:20:05+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-باج-افزار-با-پایتون-قسمت-سوم">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D8%A8%D8%A7%D8%AC-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D9%82%D8%B3%D9%85%D8%AA-%D8%B3%D9%88%D9%85</loc>
+		<lastmod blog:lastmod="۹ خرداد ۱۳۹۹، ۰۷:۰۹:۵۵">2020-05-29T02:39:55+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ساخت-دفترچه-تلفن-پایتون-،-قسمت-3">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%D9%81%D8%AA%D8%B1%DA%86%D9%87-%D8%AA%D9%84%D9%81%D9%86-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D8%8C-%D9%82%D8%B3%D9%85%D8%AA-3</loc>
+		<lastmod blog:lastmod="۸ خرداد ۱۳۹۹، ۱۱:۴۵:۰۷">2020-05-28T07:15:07+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ابزار-های-فتوشاپ-کار-با-ابزار-های-متن-و-نمایش">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D9%87%D8%A7%DB%8C-%D9%81%D8%AA%D9%88%D8%B4%D8%A7%D9%BE-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D9%87%D8%A7%DB%8C-%D9%85%D8%AA%D9%86-%D9%88-%D9%86%D9%85%D8%A7%DB%8C%D8%B4</loc>
+		<lastmod blog:lastmod="۸ خرداد ۱۳۹۹، ۱۰:۵۰:۳۳">2020-05-28T06:20:33+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.31</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-باج-افزار-با-پایتون-قسمت-دوم">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D8%A8%D8%A7%D8%AC-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D9%82%D8%B3%D9%85%D8%AA-%D8%AF%D9%88%D9%85</loc>
+		<lastmod blog:lastmod="۳۰ ارديبهشت ۱۴۰۰، ۱۳:۱۵:۱۶">2021-05-20T08:45:16+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-باج-افزار-با-پایتون">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D8%A8%D8%A7%D8%AC-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۳۰ ارديبهشت ۱۴۰۰، ۱۳:۱۱:۳۷">2021-05-20T08:41:37+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.37</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-فتوشاپ-کار-با-ابزارهای-اثرگذار">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%81%D8%AA%D9%88%D8%B4%D8%A7%D9%BE-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%A7%D8%AB%D8%B1%DA%AF%D8%B0%D8%A7%D8%B1</loc>
+		<lastmod blog:lastmod="۴ خرداد ۱۳۹۹، ۱۶:۱۳:۱۸">2020-05-24T11:43:18+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.31</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-دفترچه-تلفن-پایتون-2">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%D9%81%D8%AA%D8%B1%DA%86%D9%87-%D8%AA%D9%84%D9%81%D9%86-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-2</loc>
+		<lastmod blog:lastmod="۳ خرداد ۱۳۹۹، ۱۵:۳۴:۰۸">2020-05-23T11:04:08+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ساخت-دفترچه-تلفن-در-پایتون">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%D9%81%D8%AA%D8%B1%DA%86%D9%87-%D8%AA%D9%84%D9%81%D9%86-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۲ خرداد ۱۳۹۹، ۱۴:۲۶:۳۰">2020-05-22T09:56:30+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.52</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ساخت-گیف-در-فتوشاپ">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B3%D8%A7%D8%AE%D8%AA-%DA%AF%DB%8C%D9%81-%D8%AF%D8%B1-%D9%81%D8%AA%D9%88%D8%B4%D8%A7%D9%BE</loc>
+		<lastmod blog:lastmod="۱ خرداد ۱۳۹۹، ۲۰:۲۲:۰۶">2020-05-21T15:52:06+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-فتوشاپ-کار-با-ابزار-های-برش-و-انتخاب">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%81%D8%AA%D9%88%D8%B4%D8%A7%D9%BE-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D9%87%D8%A7%DB%8C-%D8%A8%D8%B1%D8%B4-%D9%88-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8</loc>
+		<lastmod blog:lastmod="۸ خرداد ۱۳۹۹، ۱۰:۵۱:۲۳">2020-05-28T06:21:23+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-مرورگر-با-سی-شارپ">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1-%D8%A8%D8%A7-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۲۰ اسفند ۱۳۹۹، ۰۰:۰۵:۲۵">2021-03-09T20:35:25+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.37</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پورت-اسکنر-سی-شارپ-گرافیکی-2">http://virus32.blog.ir/post/%D9%BE%D9%88%D8%B1%D8%AA-%D8%A7%D8%B3%DA%A9%D9%86%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C-2</loc>
+		<lastmod blog:lastmod="۱۷ ارديبهشت ۱۳۹۹، ۱۴:۴۰:۰۷">2020-05-06T10:10:07+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پورت-اسکنر-سی-شارپ-گرافیکی-1">http://virus32.blog.ir/post/%D9%BE%D9%88%D8%B1%D8%AA-%D8%A7%D8%B3%DA%A9%D9%86%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C-1</loc>
+		<lastmod blog:lastmod="۱۷ ارديبهشت ۱۳۹۹، ۰۲:۱۳:۴۲">2020-05-05T21:43:42+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دیفیس-هک26">http://virus32.blog.ir/post/%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D9%87%DA%A926</loc>
+		<lastmod blog:lastmod="۱۵ ارديبهشت ۱۳۹۹، ۲۳:۵۷:۲۳">2020-05-04T19:27:23+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پورت-اسکنر-سی-شارپ-کنسول">http://virus32.blog.ir/post/%D9%BE%D9%88%D8%B1%D8%AA-%D8%A7%D8%B3%DA%A9%D9%86%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE-%DA%A9%D9%86%D8%B3%D9%88%D9%84</loc>
+		<lastmod blog:lastmod="۱۵ ارديبهشت ۱۳۹۹، ۱۳:۲۸:۲۵">2020-05-04T08:58:25+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پسورد-قوی-برای-امنیت-ویندوز-Syskey">http://virus32.blog.ir/post/%D9%BE%D8%B3%D9%88%D8%B1%D8%AF-%D9%82%D9%88%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2-Syskey</loc>
+		<lastmod blog:lastmod="۱۵ ارديبهشت ۱۳۹۹، ۱۳:۳۱:۴۵">2020-05-04T09:01:45+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.36</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دیفیس-تصویری-در-cmd">http://virus32.blog.ir/post/%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C-%D8%AF%D8%B1-cmd</loc>
+		<lastmod blog:lastmod="۳۰ ارديبهشت ۱۳۹۹، ۲۱:۴۷:۵۳">2020-05-19T17:17:53+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/CSS-به-زبان-ساده-قسمت-اول-مقدمات">http://virus32.blog.ir/post/CSS-%D8%A8%D9%87-%D8%B2%D8%A8%D8%A7%D9%86-%D8%B3%D8%A7%D8%AF%D9%87-%D9%82%D8%B3%D9%85%D8%AA-%D8%A7%D9%88%D9%84-%D9%85%D9%82%D8%AF%D9%85%D8%A7%D8%AA</loc>
+		<lastmod blog:lastmod="۱۵ مرداد ۱۴۰۰، ۰۲:۵۱:۲۳">2021-08-05T22:21:23+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دستورات-سی-ام-دی-قسمت-دوم">http://virus32.blog.ir/post/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D8%AA-%D8%B3%DB%8C-%D8%A7%D9%85-%D8%AF%DB%8C-%D9%82%D8%B3%D9%85%D8%AA-%D8%AF%D9%88%D9%85</loc>
+		<lastmod blog:lastmod="۲ خرداد ۱۴۰۰، ۱۷:۰۳:۵۹">2021-05-23T12:33:59+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.36</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دیفیس-هک25">http://virus32.blog.ir/post/%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D9%87%DA%A925</loc>
+		<lastmod blog:lastmod="۴ ارديبهشت ۱۳۹۹، ۲۲:۴۷:۲۰">2020-04-23T18:17:20+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ارسال-ایمیل-با-php">http://virus32.blog.ir/post/%D8%A7%D8%B1%D8%B3%D8%A7%D9%84-%D8%A7%DB%8C%D9%85%DB%8C%D9%84-%D8%A8%D8%A7-php</loc>
+		<lastmod blog:lastmod="۱۵ مرداد ۱۴۰۰، ۰۲:۵۶:۲۲">2021-08-05T22:26:22+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-رابط-گرافیکی-در-پایتون-قسمت-پنجم">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B1%D8%A7%D8%A8%D8%B7-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D9%82%D8%B3%D9%85%D8%AA-%D9%BE%D9%86%D8%AC%D9%85</loc>
+		<lastmod blog:lastmod="۴ ارديبهشت ۱۳۹۹، ۱۵:۳۳:۱۹">2020-04-23T11:03:19+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/رابط-های-گرافیکی-در-پایتون-قسمت-چهارم">http://virus32.blog.ir/post/%D8%B1%D8%A7%D8%A8%D8%B7-%D9%87%D8%A7%DB%8C-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D9%82%D8%B3%D9%85%D8%AA-%DA%86%D9%87%D8%A7%D8%B1%D9%85</loc>
+		<lastmod blog:lastmod="۲۷ فروردين ۱۳۹۹، ۰۲:۳۵:۱۸">2020-04-14T22:05:18+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-رابط-گرافیکی-در-پایتون-قسمت-سوم">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B1%D8%A7%D8%A8%D8%B7-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D9%82%D8%B3%D9%85%D8%AA-%D8%B3%D9%88%D9%85</loc>
+		<lastmod blog:lastmod="۲۴ فروردين ۱۳۹۹، ۲۲:۲۲:۳۷">2020-04-12T17:52:37+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/شمارشگر-معکوس">http://virus32.blog.ir/post/%D8%B4%D9%85%D8%A7%D8%B1%D8%B4%DA%AF%D8%B1-%D9%85%D8%B9%DA%A9%D9%88%D8%B3</loc>
+		<lastmod blog:lastmod="۲۳ فروردين ۱۳۹۹، ۱۰:۲۰:۴۳">2020-04-11T05:50:43+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/جلسه-دوم-آموزش-رابط-گرافیکی-در-پایتون">http://virus32.blog.ir/post/%D8%AC%D9%84%D8%B3%D9%87-%D8%AF%D9%88%D9%85-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B1%D8%A7%D8%A8%D8%B7-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۲۳ فروردين ۱۳۹۹، ۱۹:۲۹:۵۱">2020-04-11T14:59:51+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/هش-کیلر">http://virus32.blog.ir/post/%D9%87%D8%B4-%DA%A9%DB%8C%D9%84%D8%B1</loc>
+		<lastmod blog:lastmod="۲۲ فروردين ۱۳۹۹، ۱۶:۵۰:۱۵">2020-04-10T12:20:15+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.37</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نفوذ-به-وب-SQL-Injection">http://virus32.blog.ir/post/%D9%86%D9%81%D9%88%D8%B0-%D8%A8%D9%87-%D9%88%D8%A8-SQL-Injection</loc>
+		<lastmod blog:lastmod="۲۱ فروردين ۱۳۹۹، ۱۹:۴۹:۱۲">2020-04-09T15:19:12+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/مقدمه-وب-هکینگ">http://virus32.blog.ir/post/%D9%85%D9%82%D8%AF%D9%85%D9%87-%D9%88%D8%A8-%D9%87%DA%A9%DB%8C%D9%86%DA%AF</loc>
+		<lastmod blog:lastmod="۲۱ فروردين ۱۳۹۹، ۲۲:۵۵:۳۵">2020-04-09T18:25:35+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اولین-جلسه-آموزش-رابط-گرافیکی-در-پایتون">http://virus32.blog.ir/post/%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D8%AC%D9%84%D8%B3%D9%87-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B1%D8%A7%D8%A8%D8%B7-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۲۳ فروردين ۱۳۹۹، ۱۹:۳۰:۰۳">2020-04-11T15:00:03+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دیفیس-هک24">http://virus32.blog.ir/post/%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D9%87%DA%A924</loc>
+		<lastmod blog:lastmod="۱۷ فروردين ۱۳۹۹، ۱۶:۰۲:۱۱">2020-04-05T11:32:11+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تبدیل-کد-های-پایتون-2-به-پایتون-3">http://virus32.blog.ir/post/%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%DA%A9%D8%AF-%D9%87%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-2-%D8%A8%D9%87-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-3</loc>
+		<lastmod blog:lastmod="۱۷ فروردين ۱۳۹۹، ۱۸:۴۶:۲۵">2020-04-05T14:16:25+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دیفیس-هک23">http://virus32.blog.ir/post/%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D9%87%DA%A923</loc>
+		<lastmod blog:lastmod="۱۱ فروردين ۱۳۹۹، ۱۵:۰۷:۲۸">2020-03-30T10:37:28+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دیفیس-هک">http://virus32.blog.ir/post/%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D9%87%DA%A9</loc>
+		<lastmod blog:lastmod="۹ فروردين ۱۳۹۹، ۱۳:۰۷:۲۷">2020-03-28T08:37:27+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/Parity-check-با-سی-شارپ">http://virus32.blog.ir/post/Parity-check-%D8%A8%D8%A7-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۸ فروردين ۱۳۹۹، ۱۳:۳۱:۵۸">2020-03-27T09:01:58+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.31</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/درگ-کردن-فرم-در-سی-شارپ">http://virus32.blog.ir/post/%D8%AF%D8%B1%DA%AF-%DA%A9%D8%B1%D8%AF%D9%86-%D9%81%D8%B1%D9%85-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۸ فروردين ۱۳۹۹، ۲۰:۱۱:۳۱">2020-03-27T15:41:31+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/بارش-برف-در-سی-شارپ">http://virus32.blog.ir/post/%D8%A8%D8%A7%D8%B1%D8%B4-%D8%A8%D8%B1%D9%81-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۶ فروردين ۱۳۹۹، ۱۳:۳۷:۴۷">2020-03-25T09:07:47+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/معرفی-نرم-افزار-های-کاربردی">http://virus32.blog.ir/post/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D9%87%D8%A7%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C</loc>
+		<lastmod blog:lastmod="۲۴ فروردين ۱۳۹۹، ۲۲:۴۰:۰۸">2020-04-12T18:10:08+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/چند-کد-کاربردی-برای-پایتون">http://virus32.blog.ir/post/%DA%86%D9%86%D8%AF-%DA%A9%D8%AF-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۲۹ خرداد ۱۳۹۹، ۲۲:۳۰:۴۵">2020-06-18T18:00:45+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دیداس-با-پایتون-3">http://virus32.blog.ir/post/%D8%AF%DB%8C%D8%AF%D8%A7%D8%B3-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-3</loc>
+		<lastmod blog:lastmod="۵ فروردين ۱۳۹۹، ۲۳:۰۰:۳۴">2020-03-24T18:30:34+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.52</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ظاهرشدن-صفحه-سیاه-بعد-از-نصب-کالی-لینوکس">http://virus32.blog.ir/post/%D8%B8%D8%A7%D9%87%D8%B1%D8%B4%D8%AF%D9%86-%D8%B5%D9%81%D8%AD%D9%87-%D8%B3%DB%8C%D8%A7%D9%87-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%84%DB%8C-%D9%84%DB%8C%D9%86%D9%88%DA%A9%D8%B3</loc>
+		<lastmod blog:lastmod="۵ تیر ۱۴۰۰، ۲۰:۵۶:۳۸">2021-06-26T16:26:38+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.38</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نفوذ-به-سیستم-قربانی-از-طریق-پورت-445-SMB">http://virus32.blog.ir/post/%D9%86%D9%81%D9%88%D8%B0-%D8%A8%D9%87-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D8%B7%D8%B1%DB%8C%D9%82-%D9%BE%D9%88%D8%B1%D8%AA-445-SMB</loc>
+		<lastmod blog:lastmod="۹ بهمن ۱۳۹۸، ۰۲:۰۹:۴۸">2020-01-28T22:39:48+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.47</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اجرای-دستورات-cmd-در-سی-شارپ">http://virus32.blog.ir/post/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D8%AA-cmd-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۲۶ دی ۱۳۹۸، ۲۱:۵۴:۰۶">2020-01-16T18:24:06+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ساخت-ویروس-میکر">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B3%D8%A7%D8%AE%D8%AA-%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D9%85%DB%8C%DA%A9%D8%B1</loc>
+		<lastmod blog:lastmod="۲۲ دی ۱۳۹۸، ۲۱:۱۹:۰۴">2020-01-12T17:49:04+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.38</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دستورات-ساده-لینوکس">http://virus32.blog.ir/post/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D8%AA-%D8%B3%D8%A7%D8%AF%D9%87-%D9%84%DB%8C%D9%86%D9%88%DA%A9%D8%B3</loc>
+		<lastmod blog:lastmod="۲۲ دی ۱۳۹۸، ۱۶:۱۵:۰۷">2020-01-12T12:45:07+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اصطلاحات-لینوکس">http://virus32.blog.ir/post/%D8%A7%D8%B5%D8%B7%D9%84%D8%A7%D8%AD%D8%A7%D8%AA-%D9%84%DB%8C%D9%86%D9%88%DA%A9%D8%B3</loc>
+		<lastmod blog:lastmod="۶ دی ۱۳۹۸، ۱۶:۰۳:۱۰">2019-12-27T12:33:10+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نصب-سیستم-عامل-Linux-Ubuntu">http://virus32.blog.ir/post/%D9%86%D8%B5%D8%A8-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%B9%D8%A7%D9%85%D9%84-Linux-Ubuntu</loc>
+		<lastmod blog:lastmod="۶ دی ۱۳۹۸، ۱۴:۴۰:۰۶">2019-12-27T11:10:06+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نصب-سیستم-عامل-Kali-Linux">http://virus32.blog.ir/post/%D9%86%D8%B5%D8%A8-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%B9%D8%A7%D9%85%D9%84-Kali-Linux</loc>
+		<lastmod blog:lastmod="۶ دی ۱۳۹۸، ۱۴:۳۶:۱۲">2019-12-27T11:06:12+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/امنیت-و-نفوذ-به-تلگرام">http://virus32.blog.ir/post/%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D9%88-%D9%86%D9%81%D9%88%D8%B0-%D8%A8%D9%87-%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85</loc>
+		<lastmod blog:lastmod="۹ مهر ۱۳۹۹، ۱۹:۵۹:۵۷">2020-09-30T16:29:57+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.37</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/لینوکس-چیست">http://virus32.blog.ir/post/%D9%84%DB%8C%D9%86%D9%88%DA%A9%D8%B3-%DA%86%DB%8C%D8%B3%D8%AA</loc>
+		<lastmod blog:lastmod="۱۹ آذر ۱۳۹۸، ۱۹:۵۴:۳۰">2019-12-10T16:24:30+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/سه-رقم-جدا-کردن-اعداد-در-سی-شارپ">http://virus32.blog.ir/post/%D8%B3%D9%87-%D8%B1%D9%82%D9%85-%D8%AC%D8%AF%D8%A7-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۱۴ آذر ۱۳۹۸، ۱۸:۳۰:۱۹">2019-12-05T15:00:19+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/شبکه-داخلی">http://virus32.blog.ir/post/%D8%B4%D8%A8%DA%A9%D9%87-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C</loc>
+		<lastmod blog:lastmod="۱۷ آذر ۱۳۹۸، ۱۸:۱۵:۲۳">2019-12-08T14:45:23+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.36</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/محاسبات-ساده-در-C">http://virus32.blog.ir/post/%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA-%D8%B3%D8%A7%D8%AF%D9%87-%D8%AF%D8%B1-C</loc>
+		<lastmod blog:lastmod="۲۷ اسفند ۱۳۹۸، ۰۱:۴۲:۴۳">2020-03-16T22:12:43+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ساخت-شماره-مجازی">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C</loc>
+		<lastmod blog:lastmod="۶ اسفند ۱۳۹۹، ۰۰:۴۶:۴۲">2021-02-23T21:16:42+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تغییر-رنگ-هر-خط-در-خط-فرمان-cmd">http://virus32.blog.ir/post/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%B1%D9%86%DA%AF-%D9%87%D8%B1-%D8%AE%D8%B7-%D8%AF%D8%B1-%D8%AE%D8%B7-%D9%81%D8%B1%D9%85%D8%A7%D9%86-cmd</loc>
+		<lastmod blog:lastmod="۵ آذر ۱۳۹۸، ۰۱:۵۵:۲۵">2019-11-25T22:25:25+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/مخفی-کردن-اطلاعات-گوشی">http://virus32.blog.ir/post/%D9%85%D8%AE%D9%81%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%DA%AF%D9%88%D8%B4%DB%8C</loc>
+		<lastmod blog:lastmod="۲ آذر ۱۳۹۸، ۲۳:۵۶:۱۳">2019-11-23T20:26:13+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-استفاده-از-اسکریپت-miniProxy">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%A7%D8%B3%DA%A9%D8%B1%DB%8C%D9%BE%D8%AA-miniProxy</loc>
+		<lastmod blog:lastmod="۲ آذر ۱۳۹۸، ۱۴:۱۶:۵۱">2019-11-23T10:46:51+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.38</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/حل-مشکل-عدم-بروزرسانی">http://virus32.blog.ir/post/%D8%AD%D9%84-%D9%85%D8%B4%DA%A9%D9%84-%D8%B9%D8%AF%D9%85-%D8%A8%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۳۹۹، ۱۸:۵۰:۲۱">2020-06-28T14:20:21+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تکه-کدهای-مخرب-برای-ویروس-نویسی-و-نفوذ">http://virus32.blog.ir/post/%D8%AA%DA%A9%D9%87-%DA%A9%D8%AF%D9%87%D8%A7%DB%8C-%D9%85%D8%AE%D8%B1%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D9%88-%D9%86%D9%81%D9%88%D8%B0</loc>
+		<lastmod blog:lastmod="۵ آذر ۱۳۹۸، ۱۲:۰۷:۳۳">2019-11-26T08:37:33+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/بررسی-اولین-ورود-کاربر-به-سایت">http://virus32.blog.ir/post/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%88%D8%B1%D9%88%D8%AF-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1-%D8%A8%D9%87-%D8%B3%D8%A7%DB%8C%D8%AA</loc>
+		<lastmod blog:lastmod="۲۳ آبان ۱۳۹۸، ۰۹:۳۸:۱۴">2019-11-14T06:08:14+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ضبط-و-پخش-صدا-با-سی-شارپ">http://virus32.blog.ir/post/%D8%B6%D8%A8%D8%B7-%D9%88-%D9%BE%D8%AE%D8%B4-%D8%B5%D8%AF%D8%A7-%D8%A8%D8%A7-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۲۷ خرداد ۱۳۹۹، ۲۰:۰۰:۱۶">2020-06-16T15:30:16+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/با-گوشی-هک-شده-چه-کنیم">http://virus32.blog.ir/post/%D8%A8%D8%A7-%DA%AF%D9%88%D8%B4%DB%8C-%D9%87%DA%A9-%D8%B4%D8%AF%D9%87-%DA%86%D9%87-%DA%A9%D9%86%DB%8C%D9%85</loc>
+		<lastmod blog:lastmod="۵ آبان ۱۳۹۸، ۱۳:۳۴:۲۱">2019-10-27T10:04:21+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تخریب-اطلاعات-سیستم-قربانی">http://virus32.blog.ir/post/%D8%AA%D8%AE%D8%B1%DB%8C%D8%A8-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C</loc>
+		<lastmod blog:lastmod="۲ آذر ۱۳۹۸، ۱۲:۳۷:۴۸">2019-11-23T09:07:48+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.39</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/HTML-به-زبان-ساده-قسمت7-فرم-و-کار-با-عناصر-در-وب">http://virus32.blog.ir/post/HTML-%D8%A8%D9%87-%D8%B2%D8%A8%D8%A7%D9%86-%D8%B3%D8%A7%D8%AF%D9%87-%D9%82%D8%B3%D9%85%D8%AA7-%D9%81%D8%B1%D9%85-%D9%88-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D8%AF%D8%B1-%D9%88%D8%A8</loc>
+		<lastmod blog:lastmod="۱۹ مهر ۱۳۹۸، ۰۰:۳۸:۰۱">2019-10-10T21:08:01+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اینکد-و-دیکد-کردن-در-سی-شارپ">http://virus32.blog.ir/post/%D8%A7%DB%8C%D9%86%DA%A9%D8%AF-%D9%88-%D8%AF%DB%8C%DA%A9%D8%AF-%DA%A9%D8%B1%D8%AF%D9%86-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۱۵ خرداد ۱۳۹۹، ۱۴:۵۷:۱۱">2020-06-04T10:27:11+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ساخت-سایت-در-دارک-وب">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AF%D8%B1-%D8%AF%D8%A7%D8%B1%DA%A9-%D9%88%D8%A8</loc>
+		<lastmod blog:lastmod="۲۱ مرداد ۱۳۹۸، ۰۲:۱۵:۰۴">2019-08-11T21:45:04+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.54</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ورود-به-دارک-وب-و-فیلترشکن-رایگان-تور">http://virus32.blog.ir/post/%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D9%87-%D8%AF%D8%A7%D8%B1%DA%A9-%D9%88%D8%A8-%D9%88-%D9%81%DB%8C%D9%84%D8%AA%D8%B1%D8%B4%DA%A9%D9%86-%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86-%D8%AA%D9%88%D8%B1</loc>
+		<lastmod blog:lastmod="۲۱ مرداد ۱۳۹۸، ۰۱:۳۷:۰۲">2019-08-11T21:07:02+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.39</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ارسال-ایمیل-در-سی-شارپ">http://virus32.blog.ir/post/%D8%A7%D8%B1%D8%B3%D8%A7%D9%84-%D8%A7%DB%8C%D9%85%DB%8C%D9%84-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۱۵ مرداد ۱۳۹۸، ۰۰:۳۳:۵۷">2019-08-05T20:03:57+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کدهای-کاربردی-و-مخرب-پایتون">http://virus32.blog.ir/post/%DA%A9%D8%AF%D9%87%D8%A7%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C-%D9%88-%D9%85%D8%AE%D8%B1%D8%A8-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۱۴ مرداد ۱۳۹۸، ۱۴:۰۴:۴۹">2019-08-05T09:34:49+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.47</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/HTML-basic-part6">http://virus32.blog.ir/post/HTML-basic-part6</loc>
+		<lastmod blog:lastmod="۷ شهریور ۱۳۹۸، ۱۳:۳۳:۲۸">2019-08-29T09:03:28+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نمایش-اطلاعات-سیستم-در-C">http://virus32.blog.ir/post/%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%AF%D8%B1-C</loc>
+		<lastmod blog:lastmod="۱۳ تیر ۱۳۹۸، ۱۳:۱۷:۵۰">2019-07-04T08:47:50+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/HTML-basic-part5">http://virus32.blog.ir/post/HTML-basic-part5</loc>
+		<lastmod blog:lastmod="۱ خرداد ۱۳۹۹، ۲۱:۴۲:۳۱">2020-05-21T17:12:31+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ویروس-تغییر-پسورد-ویندوز-در-C">http://virus32.blog.ir/post/%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D9%BE%D8%B3%D9%88%D8%B1%D8%AF-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2-%D8%AF%D8%B1-C</loc>
+		<lastmod blog:lastmod="۳ ارديبهشت ۱۳۹۹، ۱۶:۰۸:۱۱">2020-04-22T11:38:11+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/HTML-basic-part4">http://virus32.blog.ir/post/HTML-basic-part4</loc>
+		<lastmod blog:lastmod="۲۷ مرداد ۱۳۹۸، ۱۸:۰۰:۲۰">2019-08-18T13:30:20+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/HTML-basic-part3">http://virus32.blog.ir/post/HTML-basic-part3</loc>
+		<lastmod blog:lastmod="۲۹ خرداد ۱۳۹۸، ۰۲:۴۹:۴۹">2019-06-18T22:19:49+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/HTML-basic-part2">http://virus32.blog.ir/post/HTML-basic-part2</loc>
+		<lastmod blog:lastmod="۲۹ خرداد ۱۳۹۸، ۰۲:۳۳:۳۸">2019-06-18T22:03:38+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/HTML-basic-part1">http://virus32.blog.ir/post/HTML-basic-part1</loc>
+		<lastmod blog:lastmod="۱۸ خرداد ۱۳۹۸، ۲۰:۴۵:۲۲">2019-06-08T16:15:22+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-ابزار-سرقت-اطلاعات-با-برنامه-نویسی-پایتون">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%B3%D8%B1%D9%82%D8%AA-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A8%D8%A7-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۱۰ خرداد ۱۳۹۸، ۰۸:۱۵:۵۴">2019-05-31T03:45:54+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/Csharp-WindowsPowerOption">http://virus32.blog.ir/post/Csharp-WindowsPowerOption</loc>
+		<lastmod blog:lastmod="۱۸ خرداد ۱۳۹۸، ۲۰:۳۹:۳۸">2019-06-08T16:09:38+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.32</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/Csharp-Pronouncer">http://virus32.blog.ir/post/Csharp-Pronouncer</loc>
+		<lastmod blog:lastmod="۱۵ خرداد ۱۳۹۹، ۱۴:۵۶:۱۹">2020-06-04T10:26:19+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/Csharp-Persian-Calendar">http://virus32.blog.ir/post/Csharp-Persian-Calendar</loc>
+		<lastmod blog:lastmod="۷ خرداد ۱۳۹۸، ۰۴:۳۷:۱۶">2019-05-28T00:07:16+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/Pronouncer-bat-and-vbs">http://virus32.blog.ir/post/Pronouncer-bat-and-vbs</loc>
+		<lastmod blog:lastmod="۶ خرداد ۱۳۹۹، ۰۸:۵۲:۰۵">2020-05-26T04:22:05+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/Windows_Reporter_bat">http://virus32.blog.ir/post/Windows_Reporter_bat</loc>
+		<lastmod blog:lastmod="۲۳ ارديبهشت ۱۳۹۸، ۱۶:۲۳:۰۰">2019-05-13T11:53:00+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.36</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/Windows-Hacking2">http://virus32.blog.ir/post/Windows-Hacking2</loc>
+		<lastmod blog:lastmod="۱۸ خرداد ۱۳۹۸، ۲۰:۳۸:۲۷">2019-06-08T16:08:27+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/رمزنگاری-اطلاعات-داخل-یک-فولدر">http://virus32.blog.ir/post/%D8%B1%D9%85%D8%B2%D9%86%DA%AF%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%D8%AF%D8%A7%D8%AE%D9%84-%DB%8C%DA%A9-%D9%81%D9%88%D9%84%D8%AF%D8%B1</loc>
+		<lastmod blog:lastmod="۱۳ ارديبهشت ۱۳۹۸، ۱۰:۳۳:۴۵">2019-05-03T06:03:45+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.36</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نکات-مهم-برای-شروع-برنامه-نویسی">http://virus32.blog.ir/post/%D9%86%DA%A9%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B4%D8%B1%D9%88%D8%B9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C</loc>
+		<lastmod blog:lastmod="۱۲ ارديبهشت ۱۳۹۸، ۱۲:۲۱:۲۴">2019-05-02T07:51:24+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-صفحات-جعلی-با-php">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D8%B5%D9%81%D8%AD%D8%A7%D8%AA-%D8%AC%D8%B9%D9%84%DB%8C-%D8%A8%D8%A7-php</loc>
+		<lastmod blog:lastmod="۳ ارديبهشت ۱۳۹۸، ۱۷:۱۲:۴۸">2019-04-23T12:42:48+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-تایپ-خودکار-در-cmd">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AA%D8%A7%DB%8C%D9%BE-%D8%AE%D9%88%D8%AF%DA%A9%D8%A7%D8%B1-%D8%AF%D8%B1-cmd</loc>
+		<lastmod blog:lastmod="۲۳ فروردين ۱۳۹۸، ۱۳:۳۴:۰۱">2019-04-12T09:04:01+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.45</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ارسال-ایمیل-با-پایتون">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A7%D8%B1%D8%B3%D8%A7%D9%84-%D8%A7%DB%8C%D9%85%DB%8C%D9%84-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۱۶ فروردين ۱۳۹۸، ۱۹:۳۴:۲۵">2019-04-05T15:04:25+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.38</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کار-با-فرم-ها-در-سی-شارپ">http://virus32.blog.ir/post/%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%81%D8%B1%D9%85-%D9%87%D8%A7-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۱۱ فروردين ۱۳۹۸، ۲۲:۲۵:۱۲">2019-03-31T17:55:12+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/برنامه-نویسی-بدون-کامپایلر">http://virus32.blog.ir/post/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1</loc>
+		<lastmod blog:lastmod="۲۲ اسفند ۱۳۹۷، ۲۳:۵۳:۳۵">2019-03-13T20:23:35+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.36</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ایجاد-صفحه-لاگین-با-سی-شارپ">http://virus32.blog.ir/post/%D8%A7%DB%8C%D8%AC%D8%A7%D8%AF-%D8%B5%D9%81%D8%AD%D9%87-%D9%84%D8%A7%DA%AF%DB%8C%D9%86-%D8%A8%D8%A7-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۲۱ اسفند ۱۳۹۷، ۲۱:۴۹:۴۳">2019-03-12T18:19:43+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-فتوشاپ">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%81%D8%AA%D9%88%D8%B4%D8%A7%D9%BE</loc>
+		<lastmod blog:lastmod="۱۷ اسفند ۱۳۹۷، ۰۴:۲۱:۲۴">2019-03-08T00:51:24+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-فتوشاپ-مقدماتی">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%81%D8%AA%D9%88%D8%B4%D8%A7%D9%BE-%D9%85%D9%82%D8%AF%D9%85%D8%A7%D8%AA%DB%8C</loc>
+		<lastmod blog:lastmod="۱۳ اسفند ۱۳۹۷، ۱۴:۵۰:۳۴">2019-03-04T11:20:34+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.33</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-بدست-آوردن-پروکسی">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A8%D8%AF%D8%B3%D8%AA-%D8%A2%D9%88%D8%B1%D8%AF%D9%86-%D9%BE%D8%B1%D9%88%DA%A9%D8%B3%DB%8C</loc>
+		<lastmod blog:lastmod="۶ بهمن ۱۳۹۷، ۲۲:۰۱:۳۹">2019-01-26T18:31:39+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.56</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-ویروس-بمب-ساعتی">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D8%A8%D9%85%D8%A8-%D8%B3%D8%A7%D8%B9%D8%AA%DB%8C</loc>
+		<lastmod blog:lastmod="۱۸ دی ۱۳۹۷، ۰۷:۲۵:۳۳">2019-01-08T03:55:33+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.46</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پنج-دستور-مرگبار-برای-ویندوز">http://virus32.blog.ir/post/%D9%BE%D9%86%D8%AC-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D9%85%D8%B1%DA%AF%D8%A8%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2</loc>
+		<lastmod blog:lastmod="۲۳ آذر ۱۳۹۷، ۱۳:۵۶:۴۲">2018-12-14T10:26:42+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اجرای-مخفی-کدهای-bat">http://virus32.blog.ir/post/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D9%85%D8%AE%D9%81%DB%8C-%DA%A9%D8%AF%D9%87%D8%A7%DB%8C-bat</loc>
+		<lastmod blog:lastmod="۲ آبان ۱۳۹۷، ۲۳:۵۵:۱۰">2018-10-24T20:25:10+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.42</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پخش-موزیک-با-html">http://virus32.blog.ir/post/%D9%BE%D8%AE%D8%B4-%D9%85%D9%88%D8%B2%DB%8C%DA%A9-%D8%A8%D8%A7-html</loc>
+		<lastmod blog:lastmod="۳ ارديبهشت ۱۳۹۸، ۲۱:۳۶:۴۵">2019-04-23T17:06:45+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دانلود-کردن-فایل-با-سی-پلاس-پلاس">http://virus32.blog.ir/post/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-%DA%A9%D8%B1%D8%AF%D9%86-%D9%81%D8%A7%DB%8C%D9%84-%D8%A8%D8%A7-%D8%B3%DB%8C-%D9%BE%D9%84%D8%A7%D8%B3-%D9%BE%D9%84%D8%A7%D8%B3</loc>
+		<lastmod blog:lastmod="۱۱ مهر ۱۳۹۷، ۲۲:۴۲:۴۱">2018-10-03T19:12:41+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.36</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/لیست-کردن-نام-فایل-ها-در-پایتون">http://virus32.blog.ir/post/%D9%84%DB%8C%D8%B3%D8%AA-%DA%A9%D8%B1%D8%AF%D9%86-%D9%86%D8%A7%D9%85-%D9%81%D8%A7%DB%8C%D9%84-%D9%87%D8%A7-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۹ مهر ۱۳۹۷، ۲۰:۴۹:۵۸">2018-10-01T17:19:58+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ماژول-ها-در-پایتون-قسمت-3">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%D8%A7%DA%98%D9%88%D9%84-%D9%87%D8%A7-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D9%82%D8%B3%D9%85%D8%AA-3</loc>
+		<lastmod blog:lastmod="۲ مهر ۱۳۹۷، ۲۱:۴۳:۱۰">2018-09-24T18:13:10+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.36</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ماژول-ها-در-پایتون-قسمت-2">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%D8%A7%DA%98%D9%88%D9%84-%D9%87%D8%A7-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D9%82%D8%B3%D9%85%D8%AA-2</loc>
+		<lastmod blog:lastmod="۲ مهر ۱۳۹۷، ۲۱:۴۱:۱۹">2018-09-24T18:11:19+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کپی-کردن-برنامه-در-استارت-آپ-با-پایتون">http://virus32.blog.ir/post/%DA%A9%D9%BE%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA-%D8%A2%D9%BE-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۲۶ شهریور ۱۳۹۷، ۱۷:۵۷:۳۸">2018-09-17T13:27:38+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/رمزنگاری-و-رمزگشایی-فایل-با-پایتون">http://virus32.blog.ir/post/%D8%B1%D9%85%D8%B2%D9%86%DA%AF%D8%A7%D8%B1%DB%8C-%D9%88-%D8%B1%D9%85%D8%B2%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%D9%81%D8%A7%DB%8C%D9%84-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۲۵ شهریور ۱۳۹۷، ۱۶:۳۱:۲۰">2018-09-16T12:01:20+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ماژول-ها-در-پایتون-قسمت-1">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%85%D8%A7%DA%98%D9%88%D9%84-%D9%87%D8%A7-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D9%82%D8%B3%D9%85%D8%AA-1</loc>
+		<lastmod blog:lastmod="۱ مهر ۱۳۹۷، ۲۲:۰۷:۴۶">2018-09-23T18:37:46+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/استخراج-سورس-برنامه-های-ویژوال-بیسیک-6">http://virus32.blog.ir/post/%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC-%D8%B3%D9%88%D8%B1%D8%B3-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7%DB%8C-%D9%88%DB%8C%DA%98%D9%88%D8%A7%D9%84-%D8%A8%DB%8C%D8%B3%DB%8C%DA%A9-6</loc>
+		<lastmod blog:lastmod="۱۹ شهریور ۱۳۹۷، ۰۰:۴۵:۵۰">2018-09-09T20:15:50+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.38</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نمونه-سوال-زبان-برنامه-نویسی-سی-پلاس-پلاس">http://virus32.blog.ir/post/%D9%86%D9%85%D9%88%D9%86%D9%87-%D8%B3%D9%88%D8%A7%D9%84-%D8%B2%D8%A8%D8%A7%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D8%B3%DB%8C-%D9%BE%D9%84%D8%A7%D8%B3-%D9%BE%D9%84%D8%A7%D8%B3</loc>
+		<lastmod blog:lastmod="۱۸ شهریور ۱۳۹۷، ۰۲:۳۶:۴۳">2018-09-08T22:06:43+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کتاب-حل-مسایل-سی-شارپ">http://virus32.blog.ir/post/%DA%A9%D8%AA%D8%A7%D8%A8-%D8%AD%D9%84-%D9%85%D8%B3%D8%A7%DB%8C%D9%84-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۱۸ شهریور ۱۳۹۷، ۰۲:۲۱:۴۹">2018-09-08T21:51:49+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تغییر-تصویر-زمینه-با-سی-پلاس-پلاس">http://virus32.blog.ir/post/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1-%D8%B2%D9%85%DB%8C%D9%86%D9%87-%D8%A8%D8%A7-%D8%B3%DB%8C-%D9%BE%D9%84%D8%A7%D8%B3-%D9%BE%D9%84%D8%A7%D8%B3</loc>
+		<lastmod blog:lastmod="۱۶ شهریور ۱۳۹۷، ۲۰:۲۶:۳۵">2018-09-07T15:56:35+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تغییر-رنگ-متن-در-سی-پلاس-پلاس">http://virus32.blog.ir/post/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%B1%D9%86%DA%AF-%D9%85%D8%AA%D9%86-%D8%AF%D8%B1-%D8%B3%DB%8C-%D9%BE%D9%84%D8%A7%D8%B3-%D9%BE%D9%84%D8%A7%D8%B3</loc>
+		<lastmod blog:lastmod="۱۶ شهریور ۱۳۹۷، ۲۰:۰۶:۰۲">2018-09-07T15:36:02+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.48</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کتاب-آموزش-ویروس-نویسی-با-ویژوال-بیسیک">http://virus32.blog.ir/post/%DA%A9%D8%AA%D8%A7%D8%A8-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D8%A8%D8%A7-%D9%88%DB%8C%DA%98%D9%88%D8%A7%D9%84-%D8%A8%DB%8C%D8%B3%DB%8C%DA%A9</loc>
+		<lastmod blog:lastmod="۱۶ شهریور ۱۳۹۷، ۱۲:۰۷:۳۵">2018-09-07T07:37:35+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/بدست-آوردن-اطلاعات-سیستم-با-پایتون">http://virus32.blog.ir/post/%D8%A8%D8%AF%D8%B3%D8%AA-%D8%A2%D9%88%D8%B1%D8%AF%D9%86-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۱۶ شهریور ۱۳۹۷، ۰۰:۳۹:۵۸">2018-09-06T20:09:58+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.38</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/مسدود-کردن-آدرس-سایت-با-سی-پلاس-پلاس">http://virus32.blog.ir/post/%D9%85%D8%B3%D8%AF%D9%88%D8%AF-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A2%D8%AF%D8%B1%D8%B3-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%A8%D8%A7-%D8%B3%DB%8C-%D9%BE%D9%84%D8%A7%D8%B3-%D9%BE%D9%84%D8%A7%D8%B3</loc>
+		<lastmod blog:lastmod="۱۵ شهریور ۱۳۹۷، ۲۳:۴۱:۲۸">2018-09-06T19:11:28+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اجرای-خودکار-برنامه-در-سی-پلاس-پلاس">http://virus32.blog.ir/post/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF%DA%A9%D8%A7%D8%B1-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D8%B1-%D8%B3%DB%8C-%D9%BE%D9%84%D8%A7%D8%B3-%D9%BE%D9%84%D8%A7%D8%B3</loc>
+		<lastmod blog:lastmod="۱۵ شهریور ۱۳۹۷، ۲۳:۰۵:۱۹">2018-09-06T18:35:19+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-کیلاگر-ساده-با-سی-پلاس-پلاس">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%DA%A9%DB%8C%D9%84%D8%A7%DA%AF%D8%B1-%D8%B3%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7-%D8%B3%DB%8C-%D9%BE%D9%84%D8%A7%D8%B3-%D9%BE%D9%84%D8%A7%D8%B3</loc>
+		<lastmod blog:lastmod="۱۵ شهریور ۱۳۹۷، ۰۱:۱۷:۰۹">2018-09-05T20:47:09+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.36</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کتابخونه-ی-pyautogui-در-پایتون">http://virus32.blog.ir/post/%DA%A9%D8%AA%D8%A7%D8%A8%D8%AE%D9%88%D9%86%D9%87-%DB%8C-pyautogui-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۷ شهریور ۱۳۹۷، ۱۱:۲۰:۴۵">2018-08-29T06:50:45+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.39</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/بدست-آوردن-اطلاعات-هدر-سایت-با-پایتون">http://virus32.blog.ir/post/%D8%A8%D8%AF%D8%B3%D8%AA-%D8%A2%D9%88%D8%B1%D8%AF%D9%86-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%D9%87%D8%AF%D8%B1-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۷ شهریور ۱۳۹۷، ۱۱:۱۹:۳۶">2018-08-29T06:49:36+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.35</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/مدیریت-پهنای-باند-اینترنت">http://virus32.blog.ir/post/%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D9%BE%D9%87%D9%86%D8%A7%DB%8C-%D8%A8%D8%A7%D9%86%D8%AF-%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA</loc>
+		<lastmod blog:lastmod="۲۷ مرداد ۱۳۹۷، ۲۳:۴۲:۲۳">2018-08-18T19:12:23+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.34</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ساخت-کرکر-با-سی-شارپ">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B3%D8%A7%D8%AE%D8%AA-%DA%A9%D8%B1%DA%A9%D8%B1-%D8%A8%D8%A7-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۲۷ مرداد ۱۳۹۷، ۱۷:۲۷:۵۹">2018-08-18T12:57:59+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کدهای-مخرب-برای-ویروس">http://virus32.blog.ir/post/%DA%A9%D8%AF%D9%87%D8%A7%DB%8C-%D9%85%D8%AE%D8%B1%D8%A8-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%88%DB%8C%D8%B1%D9%88%D8%B3</loc>
+		<lastmod blog:lastmod="۲۴ مرداد ۱۳۹۷، ۱۷:۰۸:۰۸">2018-08-15T12:38:08+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/شروع-ویروس-نویسی-با-سی-پلاس-پلاس">http://virus32.blog.ir/post/%D8%B4%D8%B1%D9%88%D8%B9-%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D8%A8%D8%A7-%D8%B3%DB%8C-%D9%BE%D9%84%D8%A7%D8%B3-%D9%BE%D9%84%D8%A7%D8%B3</loc>
+		<lastmod blog:lastmod="۱۵ مرداد ۱۳۹۷، ۱۹:۰۶:۱۴">2018-08-06T14:36:14+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ویروس-نویسی">http://virus32.blog.ir/post/%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D9%86%D9%88%DB%8C%D8%B3%DB%8C</loc>
+		<lastmod blog:lastmod="۱۵ مرداد ۱۳۹۷، ۱۹:۰۷:۱۷">2018-08-06T14:37:17+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تولید-پسوورد-تصادفی">http://virus32.blog.ir/post/%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D9%BE%D8%B3%D9%88%D9%88%D8%B1%D8%AF-%D8%AA%D8%B5%D8%A7%D8%AF%D9%81%DB%8C</loc>
+		<lastmod blog:lastmod="۱۲ مرداد ۱۳۹۷، ۰۵:۴۶:۲۷">2018-08-03T01:16:27+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.38</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/جلوگیری-از-بسته-شده-برنامه">http://virus32.blog.ir/post/%D8%AC%D9%84%D9%88%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B4%D8%AF%D9%87-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87</loc>
+		<lastmod blog:lastmod="۱۲ مرداد ۱۳۹۷، ۲۰:۳۰:۴۲">2018-08-03T16:00:42+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کرکر-جیمیل">http://virus32.blog.ir/post/%DA%A9%D8%B1%DA%A9%D8%B1-%D8%AC%DB%8C%D9%85%DB%8C%D9%84</loc>
+		<lastmod blog:lastmod="۲۸ تیر ۱۳۹۷، ۰۱:۵۶:۵۹">2018-07-18T21:26:59+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.48</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/افزایش-بازدید-سایت-با-پروکسی">http://virus32.blog.ir/post/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A8%D8%A7%D8%B2%D8%AF%DB%8C%D8%AF-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%A8%D8%A7-%D9%BE%D8%B1%D9%88%DA%A9%D8%B3%DB%8C</loc>
+		<lastmod blog:lastmod="۱۰ تیر ۱۳۹۷، ۰۰:۴۵:۰۲">2018-06-30T20:15:02+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.42</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ایجاد-صفحه-ماتریکس">http://virus32.blog.ir/post/%D8%A7%DB%8C%D8%AC%D8%A7%D8%AF-%D8%B5%D9%81%D8%AD%D9%87-%D9%85%D8%A7%D8%AA%D8%B1%DB%8C%DA%A9%D8%B3</loc>
+		<lastmod blog:lastmod="۲۰ مهر ۱۳۹۷، ۱۵:۳۴:۵۸">2018-10-12T12:04:58+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اسپمر-زمان-دار">http://virus32.blog.ir/post/%D8%A7%D8%B3%D9%BE%D9%85%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%AF%D8%A7%D8%B1</loc>
+		<lastmod blog:lastmod="۳۱ خرداد ۱۳۹۷، ۱۹:۵۵:۰۵">2018-06-21T15:25:05+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.39</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA</loc>
+		<lastmod blog:lastmod="۲۸ خرداد ۱۳۹۷، ۱۵:۳۶:۳۴">2018-06-18T11:06:34+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.39</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/درست-کردن-دانلود-منیجر-با-سی-شارپ">http://virus32.blog.ir/post/%D8%AF%D8%B1%D8%B3%D8%AA-%DA%A9%D8%B1%D8%AF%D9%86-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-%D9%85%D9%86%DB%8C%D8%AC%D8%B1-%D8%A8%D8%A7-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۱۷ خرداد ۱۳۹۷، ۱۳:۵۶:۴۴">2018-06-07T09:26:44+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.42</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پخش-موزیک-با-پایتون">http://virus32.blog.ir/post/%D9%BE%D8%AE%D8%B4-%D9%85%D9%88%D8%B2%DB%8C%DA%A9-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۱۶ خرداد ۱۳۹۷، ۰۸:۲۵:۰۱">2018-06-06T03:55:01+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.47</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/غیرفعال-کردن-ماوس-و-کیبورد-ریجستری">http://virus32.blog.ir/post/%D8%BA%DB%8C%D8%B1%D9%81%D8%B9%D8%A7%D9%84-%DA%A9%D8%B1%D8%AF%D9%86-%D9%85%D8%A7%D9%88%D8%B3-%D9%88-%DA%A9%DB%8C%D8%A8%D9%88%D8%B1%D8%AF-%D8%B1%DB%8C%D8%AC%D8%B3%D8%AA%D8%B1%DB%8C</loc>
+		<lastmod blog:lastmod="۲ خرداد ۱۳۹۷، ۱۸:۰۱:۵۱">2018-05-23T13:31:51+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.42</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/بدست-آوردن-آی-پی-پابلیک-با-پایتون">http://virus32.blog.ir/post/%D8%A8%D8%AF%D8%B3%D8%AA-%D8%A2%D9%88%D8%B1%D8%AF%D9%86-%D8%A2%DB%8C-%D9%BE%DB%8C-%D9%BE%D8%A7%D8%A8%D9%84%DB%8C%DA%A9-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۱۶ ارديبهشت ۱۳۹۷، ۲۳:۱۸:۲۶">2018-05-06T18:48:26+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.45</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تبدیل-کدهای-اسکی-به-کارکتر">http://virus32.blog.ir/post/%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%DA%A9%D8%AF%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%DA%A9%DB%8C-%D8%A8%D9%87-%DA%A9%D8%A7%D8%B1%DA%A9%D8%AA%D8%B1</loc>
+		<lastmod blog:lastmod="۱۶ ارديبهشت ۱۳۹۷، ۱۶:۰۲:۴۹">2018-05-06T11:32:49+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تغییر-تصویر-پس-زمینه-دسکتاپ-با-پایتون">http://virus32.blog.ir/post/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1-%D9%BE%D8%B3-%D8%B2%D9%85%DB%8C%D9%86%D9%87-%D8%AF%D8%B3%DA%A9%D8%AA%D8%A7%D9%BE-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۳۱ فروردين ۱۳۹۷، ۱۶:۳۳:۱۱">2018-04-20T12:03:11+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.55</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تبدیل-متن-به-صوت-با-پایتون">http://virus32.blog.ir/post/%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%85%D8%AA%D9%86-%D8%A8%D9%87-%D8%B5%D9%88%D8%AA-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۱۶ فروردين ۱۳۹۷، ۰۱:۰۵:۵۹">2018-04-04T20:35:59+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/گرفتن-اسکرین-شات-با-پایتون">http://virus32.blog.ir/post/%DA%AF%D8%B1%D9%81%D8%AA%D9%86-%D8%A7%D8%B3%DA%A9%D8%B1%DB%8C%D9%86-%D8%B4%D8%A7%D8%AA-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۹ فروردين ۱۳۹۷، ۱۵:۰۳:۱۴">2018-03-29T10:33:14+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.44</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/استفاده-از-وبکم-در-پایتون">http://virus32.blog.ir/post/%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%88%D8%A8%DA%A9%D9%85-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۲۴ اسفند ۱۳۹۶، ۲۱:۱۴:۳۸">2018-03-15T17:44:38+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-آنپک-برنامه-های-تحت-دات-نت">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A2%D9%86%D9%BE%DA%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7%DB%8C-%D8%AA%D8%AD%D8%AA-%D8%AF%D8%A7%D8%AA-%D9%86%D8%AA</loc>
+		<lastmod blog:lastmod="۱۹ اسفند ۱۳۹۶، ۰۹:۱۳:۲۶">2018-03-10T05:43:26+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.44</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تبدیل-فایل-های-پایتون-به-فایل-های-اجرایی">http://virus32.blog.ir/post/%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%81%D8%A7%DB%8C%D9%84-%D9%87%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D8%A8%D9%87-%D9%81%D8%A7%DB%8C%D9%84-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C</loc>
+		<lastmod blog:lastmod="۱۱ اسفند ۱۳۹۶، ۱۱:۱۵:۴۲">2018-03-02T07:45:42+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.53</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ارسال-پیام-کوتاه-sms-با-پایتون">http://virus32.blog.ir/post/%D8%A7%D8%B1%D8%B3%D8%A7%D9%84-%D9%BE%DB%8C%D8%A7%D9%85-%DA%A9%D9%88%D8%AA%D8%A7%D9%87-sms-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۴ اسفند ۱۳۹۶، ۰۰:۰۱:۰۶">2018-02-22T20:31:06+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.57</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ترجمه-متن-با-پایتون">http://virus32.blog.ir/post/%D8%AA%D8%B1%D8%AC%D9%85%D9%87-%D9%85%D8%AA%D9%86-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۲۸ بهمن ۱۳۹۶، ۲۲:۴۲:۵۷">2018-02-17T19:12:57+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.44</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ساخت-کی-لاگر-با-پایتون">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B3%D8%A7%D8%AE%D8%AA-%DA%A9%DB%8C-%D9%84%D8%A7%DA%AF%D8%B1-%D8%A8%D8%A7-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86</loc>
+		<lastmod blog:lastmod="۲۴ بهمن ۱۳۹۶، ۲۳:۱۲:۳۰">2018-02-13T19:42:30+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.52</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-فیک-پیج-با-قابلیت-ارسال-لاگ-به-تلگرام">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D9%81%DB%8C%DA%A9-%D9%BE%DB%8C%D8%AC-%D8%A8%D8%A7-%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA-%D8%A7%D8%B1%D8%B3%D8%A7%D9%84-%D9%84%D8%A7%DA%AF-%D8%A8%D9%87-%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85</loc>
+		<lastmod blog:lastmod="۱۶ بهمن ۱۳۹۶، ۱۹:۰۰:۴۲">2018-02-05T15:30:42+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.49</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کرک-اکانت-اینستاگرام">http://virus32.blog.ir/post/%DA%A9%D8%B1%DA%A9-%D8%A7%DA%A9%D8%A7%D9%86%D8%AA-%D8%A7%DB%8C%D9%86%D8%B3%D8%AA%D8%A7%DA%AF%D8%B1%D8%A7%D9%85</loc>
+		<lastmod blog:lastmod="۹ اسفند ۱۳۹۶، ۰۶:۵۸:۳۰">2018-02-28T03:28:30+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ایجاد-بکدور">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A7%DB%8C%D8%AC%D8%A7%D8%AF-%D8%A8%DA%A9%D8%AF%D9%88%D8%B1</loc>
+		<lastmod blog:lastmod="۲ بهمن ۱۳۹۶، ۲۰:۴۷:۳۹">2018-01-22T17:17:39+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.45</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کرک-سرور-مجازی-لینوکسی">http://virus32.blog.ir/post/%DA%A9%D8%B1%DA%A9-%D8%B3%D8%B1%D9%88%D8%B1-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D9%84%DB%8C%D9%86%D9%88%DA%A9%D8%B3%DB%8C</loc>
+		<lastmod blog:lastmod="۹ بهمن ۱۳۹۶، ۰۸:۵۱:۴۳">2018-01-29T05:21:43+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.46</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پروکسی-و-نحوه-بدست-آوردن-آن">http://virus32.blog.ir/post/%D9%BE%D8%B1%D9%88%DA%A9%D8%B3%DB%8C-%D9%88-%D9%86%D8%AD%D9%88%D9%87-%D8%A8%D8%AF%D8%B3%D8%AA-%D8%A2%D9%88%D8%B1%D8%AF%D9%86-%D8%A2%D9%86</loc>
+		<lastmod blog:lastmod="۲۶ دی ۱۳۹۶، ۲۳:۱۹:۳۷">2018-01-16T19:49:37+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-کرک-کردن-سرور-های-مجازی-ویندوزی">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%DA%A9%D8%B1%DA%A9-%DA%A9%D8%B1%D8%AF%D9%86-%D8%B3%D8%B1%D9%88%D8%B1-%D9%87%D8%A7%DB%8C-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2%DB%8C</loc>
+		<lastmod blog:lastmod="۱۵ دی ۱۳۹۶، ۱۷:۲۹:۰۰">2018-01-05T13:59:00+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.53</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اسکن-پورت-برای-کرک-vps-ویندوزی">http://virus32.blog.ir/post/%D8%A7%D8%B3%DA%A9%D9%86-%D9%BE%D9%88%D8%B1%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%B1%DA%A9-vps-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2%DB%8C</loc>
+		<lastmod blog:lastmod="۱۵ دی ۱۳۹۶، ۱۱:۲۷:۳۴">2018-01-05T07:57:34+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.42</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/مخفی-شدن-ویروس-پشت-عکس">http://virus32.blog.ir/post/%D9%85%D8%AE%D9%81%DB%8C-%D8%B4%D8%AF%D9%86-%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D9%BE%D8%B4%D8%AA-%D8%B9%DA%A9%D8%B3</loc>
+		<lastmod blog:lastmod="۱۴ مهر ۱۳۹۶، ۰۵:۱۸:۴۶">2017-10-06T01:48:46+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.46</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/افزودن-تایمر-به-فایل-bat">http://virus32.blog.ir/post/%D8%A7%D9%81%D8%B2%D9%88%D8%AF%D9%86-%D8%AA%D8%A7%DB%8C%D9%85%D8%B1-%D8%A8%D9%87-%D9%81%D8%A7%DB%8C%D9%84-bat</loc>
+		<lastmod blog:lastmod="۱۳ مهر ۱۳۹۶، ۰۲:۳۱:۵۸">2017-10-04T23:01:58+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-ماشین-حساب-ساده">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%B3%D8%A7%D8%AF%D9%87</loc>
+		<lastmod blog:lastmod="۲۷ فروردين ۱۳۹۶، ۰۴:۳۲:۰۰">2017-04-16T00:02:00+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.44</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/صفحه-دیفیس-تایپ-2">http://virus32.blog.ir/post/%D8%B5%D9%81%D8%AD%D9%87-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D8%AA%D8%A7%DB%8C%D9%BE-2</loc>
+		<lastmod blog:lastmod="۱۷ بهمن ۱۳۹۷، ۱۵:۱۲:۲۰">2019-02-06T11:42:20+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.47</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/معرفی-6-سایت-برتر-برای-چک-کردن-پورت-های-باز-یا-بسته">http://virus32.blog.ir/post/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-6-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%86%DA%A9-%DA%A9%D8%B1%D8%AF%D9%86-%D9%BE%D9%88%D8%B1%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2-%DB%8C%D8%A7-%D8%A8%D8%B3%D8%AA%D9%87</loc>
+		<lastmod blog:lastmod="۲۸ آذر ۱۳۹۶، ۱۲:۵۶:۰۳">2017-12-19T09:26:03+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-چتروم">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%DA%86%D8%AA%D8%B1%D9%88%D9%85</loc>
+		<lastmod blog:lastmod="۱۷ بهمن ۱۳۹۷، ۱۵:۰۹:۰۸">2019-02-06T11:39:08+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/CMD-برای-گوشی">http://virus32.blog.ir/post/CMD-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%AF%D9%88%D8%B4%DB%8C</loc>
+		<lastmod blog:lastmod="۹ بهمن ۱۳۹۵، ۲۰:۰۰:۵۴">2017-01-28T16:30:54+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-اسپمر-با-C">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D8%A7%D8%B3%D9%BE%D9%85%D8%B1-%D8%A8%D8%A7-C</loc>
+		<lastmod blog:lastmod="۱۷ بهمن ۱۳۹۷، ۱۵:۰۱:۲۹">2019-02-06T11:31:29+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-تصویری-ساخت-کیلاگر-3">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C-%D8%B3%D8%A7%D8%AE%D8%AA-%DA%A9%DB%8C%D9%84%D8%A7%DA%AF%D8%B1-3</loc>
+		<lastmod blog:lastmod="۱۷ بهمن ۱۳۹۷، ۱۵:۰۲:۱۰">2019-02-06T11:32:10+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.45</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کپی-کردن-یک-پوشه-با-تمام-محتویات-C">http://virus32.blog.ir/post/%DA%A9%D9%BE%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86-%DB%8C%DA%A9-%D9%BE%D9%88%D8%B4%D9%87-%D8%A8%D8%A7-%D8%AA%D9%85%D8%A7%D9%85-%D9%85%D8%AD%D8%AA%D9%88%DB%8C%D8%A7%D8%AA-C</loc>
+		<lastmod blog:lastmod="۱۸ فروردين ۱۳۹۸، ۱۳:۱۵:۵۹">2019-04-07T08:45:59+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.42</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/مشکلی-در-سی-ام-دی-CMD">http://virus32.blog.ir/post/%D9%85%D8%B4%DA%A9%D9%84%DB%8C-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%A7%D9%85-%D8%AF%DB%8C-CMD</loc>
+		<lastmod blog:lastmod="۲۸ خرداد ۱۳۹۵، ۱۲:۲۷:۰۴">2016-06-17T07:57:04+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/صفحه-دیفیس-چرخش">http://virus32.blog.ir/post/%D8%B5%D9%81%D8%AD%D9%87-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%DA%86%D8%B1%D8%AE%D8%B4</loc>
+		<lastmod blog:lastmod="۱۷ مرداد ۱۳۹۷، ۱۴:۵۱:۴۳">2018-08-08T10:21:43+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.51</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/باز-کردن-پورت-سی-شارپ-2">http://virus32.blog.ir/post/%D8%A8%D8%A7%D8%B2-%DA%A9%D8%B1%D8%AF%D9%86-%D9%BE%D9%88%D8%B1%D8%AA-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE-2</loc>
+		<lastmod blog:lastmod="۲۷ خرداد ۱۳۹۵، ۱۹:۱۰:۳۴">2016-06-16T14:40:34+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/مخفی-کردن-نوشته-در-عکس">http://virus32.blog.ir/post/%D9%85%D8%AE%D9%81%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86-%D9%86%D9%88%D8%B4%D8%AA%D9%87-%D8%AF%D8%B1-%D8%B9%DA%A9%D8%B3</loc>
+		<lastmod blog:lastmod="۱۳ تیر ۱۳۹۵، ۱۵:۳۲:۵۰">2016-07-03T11:02:50+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/صفر-و-یک-چیست">http://virus32.blog.ir/post/%D8%B5%D9%81%D8%B1-%D9%88-%DB%8C%DA%A9-%DA%86%DB%8C%D8%B3%D8%AA</loc>
+		<lastmod blog:lastmod="۱۲ ارديبهشت ۱۳۹۸، ۱۲:۳۰:۱۱">2019-05-02T08:00:11+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/مخفی-کردن-ویروس-درون-عکس">http://virus32.blog.ir/post/%D9%85%D8%AE%D9%81%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86-%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D8%AF%D8%B1%D9%88%D9%86-%D8%B9%DA%A9%D8%B3</loc>
+		<lastmod blog:lastmod="۲ ارديبهشت ۱۳۹۵، ۱۴:۰۷:۱۶">2016-04-21T09:37:16+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.44</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دستکاری-کردن-برنامه-ها">http://virus32.blog.ir/post/%D8%AF%D8%B3%D8%AA%DA%A9%D8%A7%D8%B1%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7</loc>
+		<lastmod blog:lastmod="۲۹ اسفند ۱۳۹۴، ۲۰:۲۵:۲۹">2016-03-19T16:55:29+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/باز-کردن-پورت-در-سی-شارپ">http://virus32.blog.ir/post/%D8%A8%D8%A7%D8%B2-%DA%A9%D8%B1%D8%AF%D9%86-%D9%BE%D9%88%D8%B1%D8%AA-%D8%AF%D8%B1-%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE</loc>
+		<lastmod blog:lastmod="۲۹ اسفند ۱۳۹۴، ۱۹:۳۸:۰۷">2016-03-19T16:08:07+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.47</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/no-se-ha-encotrado-JumpStar-en-laruta-speciificada">http://virus32.blog.ir/post/no-se-ha-encotrado-JumpStar-en-laruta-speciificada</loc>
+		<lastmod blog:lastmod="۲۹ اسفند ۱۳۹۴، ۱۴:۳۰:۰۷">2016-03-19T11:00:07+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-ساختن-دیداسر-C">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B3%D8%A7%D8%AE%D8%AA%D9%86-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B3%D8%B1-C</loc>
+		<lastmod blog:lastmod="۲۱ بهمن ۱۳۹۴، ۱۶:۴۲:۱۵">2016-02-10T13:12:15+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/صفحه-دیفیس-khoft">http://virus32.blog.ir/post/%D8%B5%D9%81%D8%AD%D9%87-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-khoft</loc>
+		<lastmod blog:lastmod="۱۷ مرداد ۱۳۹۷، ۱۴:۵۵:۲۹">2018-08-08T10:25:29+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.51</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-هک-وبلاگ-وورد-پرس-2">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%87%DA%A9-%D9%88%D8%A8%D9%84%D8%A7%DA%AF-%D9%88%D9%88%D8%B1%D8%AF-%D9%BE%D8%B1%D8%B3-2</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۳۹۹، ۱۸:۱۲:۱۱">2020-06-28T13:42:11+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تعریف-دورک-های-گوگل-هکینگ">http://virus32.blog.ir/post/%D8%AA%D8%B9%D8%B1%DB%8C%D9%81-%D8%AF%D9%88%D8%B1%DA%A9-%D9%87%D8%A7%DB%8C-%DA%AF%D9%88%DA%AF%D9%84-%D9%87%DA%A9%DB%8C%D9%86%DA%AF</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۳۹۹، ۱۸:۲۷:۲۲">2020-06-28T13:57:22+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.39</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ارسال-ایمیل-جعلی-با-telnet">http://virus32.blog.ir/post/%D8%A7%D8%B1%D8%B3%D8%A7%D9%84-%D8%A7%DB%8C%D9%85%DB%8C%D9%84-%D8%AC%D8%B9%D9%84%DB%8C-%D8%A8%D8%A7-telnet</loc>
+		<lastmod blog:lastmod="۲۰ خرداد ۱۳۹۹، ۱۳:۴۷:۲۳">2020-06-09T09:17:23+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.39</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پروژه-های-دوستان">http://virus32.blog.ir/post/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D9%87%D8%A7%DB%8C-%D8%AF%D9%88%D8%B3%D8%AA%D8%A7%D9%86</loc>
+		<lastmod blog:lastmod="۵ اسفند ۱۳۹۴، ۱۷:۴۶:۰۶">2016-02-24T14:16:06+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/برنامه-شناسایی-کد-ملی">http://virus32.blog.ir/post/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%B4%D9%86%D8%A7%D8%B3%D8%A7%DB%8C%DB%8C-%DA%A9%D8%AF-%D9%85%D9%84%DB%8C</loc>
+		<lastmod blog:lastmod="۲۲ آذر ۱۳۹۴، ۲۲:۳۶:۰۶">2015-12-13T19:06:06+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تایپ-سبز">http://virus32.blog.ir/post/%D8%AA%D8%A7%DB%8C%D9%BE-%D8%B3%D8%A8%D8%B2</loc>
+		<lastmod blog:lastmod="۱۷ مرداد ۱۳۹۷، ۱۴:۵۸:۰۶">2018-08-08T10:28:06+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.48</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/خلاص-شدن-از-شر-F1">http://virus32.blog.ir/post/%D8%AE%D9%84%D8%A7%D8%B5-%D8%B4%D8%AF%D9%86-%D8%A7%D8%B2-%D8%B4%D8%B1-F1</loc>
+		<lastmod blog:lastmod="۲۹ شهریور ۱۳۹۴، ۰۱:۱۸:۲۳">2015-09-19T20:48:23+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دانلود-نرم-افزار-wifi-kill">http://virus32.blog.ir/post/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-wifi-kill</loc>
+		<lastmod blog:lastmod="۲۵ شهریور ۱۳۹۴، ۰۳:۱۷:۳۸">2015-09-15T22:47:38+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-تصویری-استفاده-از-Wifi-Kill">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-Wifi-Kill</loc>
+		<lastmod blog:lastmod="۲۵ شهریور ۱۳۹۴، ۰۳:۱۹:۰۰">2015-09-15T22:49:00+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/The-application-failed-to-initialize-properly-0xc0000135-err">http://virus32.blog.ir/post/The-application-failed-to-initialize-properly-0xc0000135-err</loc>
+		<lastmod blog:lastmod="۲۴ شهریور ۱۳۹۴، ۰۳:۱۸:۴۵">2015-09-14T22:48:45+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ویروس-کلونر">http://virus32.blog.ir/post/%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%DA%A9%D9%84%D9%88%D9%86%D8%B1</loc>
+		<lastmod blog:lastmod="۲۲ شهریور ۱۳۹۴، ۱۸:۰۳:۰۵">2015-09-13T13:33:05+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.56</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/هک-سایت-به-کمک-SQL-قسمت1">http://virus32.blog.ir/post/%D9%87%DA%A9-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%A8%D9%87-%DA%A9%D9%85%DA%A9-SQL-%D9%82%D8%B3%D9%85%D8%AA1</loc>
+		<lastmod blog:lastmod="۱۸ فروردين ۱۳۹۸، ۱۳:۴۳:۵۴">2019-04-07T09:13:54+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.39</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آشنایی-با-sql">http://virus32.blog.ir/post/%D8%A2%D8%B4%D9%86%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7-sql</loc>
+		<lastmod blog:lastmod="۱۵ دی ۱۳۹۵، ۱۰:۰۴:۱۵">2017-01-04T06:34:15+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دور-زدن-قفل-گوشی">http://virus32.blog.ir/post/%D8%AF%D9%88%D8%B1-%D8%B2%D8%AF%D9%86-%D9%82%D9%81%D9%84-%DA%AF%D9%88%D8%B4%DB%8C</loc>
+		<lastmod blog:lastmod="۱۱ فروردين ۱۳۹۸، ۱۶:۳۷:۴۳">2019-03-31T12:07:43+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.47</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/app-apk-hak">http://virus32.blog.ir/post/app-apk-hak</loc>
+		<lastmod blog:lastmod="۷ فروردين ۱۳۹۶، ۰۳:۱۶:۲۶">2017-03-26T22:46:26+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/phone-hahaha">http://virus32.blog.ir/post/phone-hahaha</loc>
+		<lastmod blog:lastmod="۱۱ فروردين ۱۳۹۸، ۱۶:۳۸:۰۳">2019-03-31T12:08:03+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ویروس-های-دیفیسر">http://virus32.blog.ir/post/%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D9%87%D8%A7%DB%8C-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3%D8%B1</loc>
+		<lastmod blog:lastmod="۲۲ اسفند ۱۳۹۵، ۲۲:۵۶:۴۸">2017-03-12T19:26:48+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.46</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/هک-سکه-های-بازی-های-اندرویدی">http://virus32.blog.ir/post/%D9%87%DA%A9-%D8%B3%DA%A9%D9%87-%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%D8%AF%D8%B1%D9%88%DB%8C%D8%AF%DB%8C</loc>
+		<lastmod blog:lastmod="۱۱ فروردين ۱۳۹۸، ۱۶:۳۹:۵۹">2019-03-31T12:09:59+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.54</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/هک-برنامه-های-درون-پرداختی-در-اندروید">http://virus32.blog.ir/post/%D9%87%DA%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1%D9%88%D9%86-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%DB%8C-%D8%AF%D8%B1-%D8%A7%D9%86%D8%AF%D8%B1%D9%88%DB%8C%D8%AF</loc>
+		<lastmod blog:lastmod="۱۱ فروردين ۱۳۹۸، ۱۶:۴۱:۰۰">2019-03-31T12:11:00+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-روت-گوشی-های-اندروید">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B1%D9%88%D8%AA-%DA%AF%D9%88%D8%B4%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%D8%AF%D8%B1%D9%88%DB%8C%D8%AF</loc>
+		<lastmod blog:lastmod="۱۱ فروردين ۱۳۹۸، ۱۶:۳۲:۴۸">2019-03-31T12:02:48+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساختن-حافظه-جاسوسی">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA%D9%86-%D8%AD%D8%A7%D9%81%D8%B8%D9%87-%D8%AC%D8%A7%D8%B3%D9%88%D8%B3%DB%8C</loc>
+		<lastmod blog:lastmod="۲۵ دی ۱۳۹۸، ۰۵:۴۷:۰۶">2020-01-15T02:17:06+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.57</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پخش-شدن-موزیک-در-C">http://virus32.blog.ir/post/%D9%BE%D8%AE%D8%B4-%D8%B4%D8%AF%D9%86-%D9%85%D9%88%D8%B2%DB%8C%DA%A9-%D8%AF%D8%B1-C</loc>
+		<lastmod blog:lastmod="۷ مهر ۱۳۹۶، ۰۰:۳۰:۱۱">2017-09-28T21:00:11+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.42</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اجرا-شدن-خودکار-ویروس-C">http://virus32.blog.ir/post/%D8%A7%D8%AC%D8%B1%D8%A7-%D8%B4%D8%AF%D9%86-%D8%AE%D9%88%D8%AF%DA%A9%D8%A7%D8%B1-%D9%88%DB%8C%D8%B1%D9%88%D8%B3-C</loc>
+		<lastmod blog:lastmod="۲۳ تیر ۱۳۹۴، ۰۳:۲۰:۱۳">2015-07-13T22:50:13+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.48</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/غیر-فعال-کردن-موس-و-کیبورد-C">http://virus32.blog.ir/post/%D8%BA%DB%8C%D8%B1-%D9%81%D8%B9%D8%A7%D9%84-%DA%A9%D8%B1%D8%AF%D9%86-%D9%85%D9%88%D8%B3-%D9%88-%DA%A9%DB%8C%D8%A8%D9%88%D8%B1%D8%AF-C</loc>
+		<lastmod blog:lastmod="۲۰ تیر ۱۳۹۴، ۱۷:۲۵:۰۶">2015-07-11T12:55:06+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.44</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-ویروس-با-زبان-MMB">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D8%A8%D8%A7-%D8%B2%D8%A8%D8%A7%D9%86-MMB</loc>
+		<lastmod blog:lastmod="۱۹ تیر ۱۳۹۴، ۱۷:۵۳:۴۱">2015-07-10T13:23:41+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.45</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/غیر-فعال-کردن-موس-و-کیبورد">http://virus32.blog.ir/post/%D8%BA%DB%8C%D8%B1-%D9%81%D8%B9%D8%A7%D9%84-%DA%A9%D8%B1%D8%AF%D9%86-%D9%85%D9%88%D8%B3-%D9%88-%DA%A9%DB%8C%D8%A8%D9%88%D8%B1%D8%AF</loc>
+		<lastmod blog:lastmod="۲۰ تیر ۱۳۹۴، ۱۷:۱۲:۴۷">2015-07-11T12:42:47+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/باز-کردن-انواع-قفل-بدون-کلید">http://virus32.blog.ir/post/%D8%A8%D8%A7%D8%B2-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D9%82%D9%81%D9%84-%D8%A8%D8%AF%D9%88%D9%86-%DA%A9%D9%84%DB%8C%D8%AF</loc>
+		<lastmod blog:lastmod="۱۴ تیر ۱۳۹۴، ۱۹:۲۴:۱۹">2015-07-05T14:54:19+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-دیفیس-به-زبان-ویژوآل-بیسیک">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D8%A8%D9%87-%D8%B2%D8%A8%D8%A7%D9%86-%D9%88%DB%8C%DA%98%D9%88%D8%A2%D9%84-%D8%A8%DB%8C%D8%B3%DB%8C%DA%A9</loc>
+		<lastmod blog:lastmod="۲۷ تیر ۱۳۹۴، ۰۲:۱۵:۱۹">2015-07-17T21:45:19+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دیفیس-سیستم">http://virus32.blog.ir/post/%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85</loc>
+		<lastmod blog:lastmod="۱۹ تیر ۱۳۹۴، ۰۵:۱۵:۵۷">2015-07-10T00:45:57+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.55</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/صفحه-دیفیس-های-وورد-پرس">http://virus32.blog.ir/post/%D8%B5%D9%81%D8%AD%D9%87-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D9%87%D8%A7%DB%8C-%D9%88%D9%88%D8%B1%D8%AF-%D9%BE%D8%B1%D8%B3</loc>
+		<lastmod blog:lastmod="۴ فروردين ۱۳۹۴، ۲۰:۲۸:۲۸">2015-03-24T15:58:28+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/فرق-مک-آدرس-و-آی-پی-آدرس">http://virus32.blog.ir/post/%D9%81%D8%B1%D9%82-%D9%85%DA%A9-%D8%A2%D8%AF%D8%B1%D8%B3-%D9%88-%D8%A2%DB%8C-%D9%BE%DB%8C-%D8%A2%D8%AF%D8%B1%D8%B3</loc>
+		<lastmod blog:lastmod="۴ فروردين ۱۳۹۴، ۰۱:۵۴:۴۹">2015-03-23T21:24:49+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.48</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-هک-وبلاگ-وورد-پرس">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%87%DA%A9-%D9%88%D8%A8%D9%84%D8%A7%DA%AF-%D9%88%D9%88%D8%B1%D8%AF-%D9%BE%D8%B1%D8%B3</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۳۹۹، ۱۸:۳۱:۵۱">2020-06-28T14:01:51+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.44</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/request2">http://virus32.blog.ir/post/request2</loc>
+		<lastmod blog:lastmod="۹ خرداد ۱۳۹۹، ۱۷:۰۱:۳۹">2020-05-29T12:31:39+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دیدن-افراد-مخفی">http://virus32.blog.ir/post/%D8%AF%DB%8C%D8%AF%D9%86-%D8%A7%D9%81%D8%B1%D8%A7%D8%AF-%D9%85%D8%AE%D9%81%DB%8C</loc>
+		<lastmod blog:lastmod="۲۸ اسفند ۱۳۹۳، ۱۸:۳۱:۵۸">2015-03-19T15:01:58+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.42</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/حملات-XSS">http://virus32.blog.ir/post/%D8%AD%D9%85%D9%84%D8%A7%D8%AA-XSS</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۳۹۹، ۱۸:۲۸:۰۵">2020-06-28T13:58:05+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/متحرک-کردن-متن-در-html">http://virus32.blog.ir/post/%D9%85%D8%AA%D8%AD%D8%B1%DA%A9-%DA%A9%D8%B1%D8%AF%D9%86-%D9%85%D8%AA%D9%86-%D8%AF%D8%B1-html</loc>
+		<lastmod blog:lastmod="۱۳ اسفند ۱۳۹۳، ۱۲:۱۱:۰۳">2015-03-04T08:41:03+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/حرفایی-از-جنس-ما">http://virus32.blog.ir/post/%D8%AD%D8%B1%D9%81%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%D8%AC%D9%86%D8%B3-%D9%85%D8%A7</loc>
+		<lastmod blog:lastmod="۲۰ بهمن ۱۳۹۵، ۰۸:۳۳:۰۸">2017-02-08T05:03:08+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.39</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/برخی-از-دستورات-Run">http://virus32.blog.ir/post/%D8%A8%D8%B1%D8%AE%DB%8C-%D8%A7%D8%B2-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D8%AA-Run</loc>
+		<lastmod blog:lastmod="۳ فروردين ۱۳۹۵، ۱۹:۳۳:۴۵">2016-03-22T15:03:45+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-یک-فایل-بت">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%DB%8C%DA%A9-%D9%81%D8%A7%DB%8C%D9%84-%D8%A8%D8%AA</loc>
+		<lastmod blog:lastmod="۹ اسفند ۱۳۹۳، ۰۶:۰۵:۲۵">2015-02-28T02:35:25+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.53</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دستورات-سی-ام-دی-bat">http://virus32.blog.ir/post/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D8%AA-%D8%B3%DB%8C-%D8%A7%D9%85-%D8%AF%DB%8C-bat</loc>
+		<lastmod blog:lastmod="۲۰ مهر ۱۳۹۷، ۱۵:۳۶:۱۱">2018-10-12T12:06:11+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/مشکل-فیلتر-شکن-ها-در-موزیلا">http://virus32.blog.ir/post/%D9%85%D8%B4%DA%A9%D9%84-%D9%81%DB%8C%D9%84%D8%AA%D8%B1-%D8%B4%DA%A9%D9%86-%D9%87%D8%A7-%D8%AF%D8%B1-%D9%85%D9%88%D8%B2%DB%8C%D9%84%D8%A7</loc>
+		<lastmod blog:lastmod="۲ اسفند ۱۳۹۳، ۰۰:۲۹:۴۰">2015-02-20T20:59:40+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.54</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/یک-جفت-ویروس-ساده">http://virus32.blog.ir/post/%DB%8C%DA%A9-%D8%AC%D9%81%D8%AA-%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D8%B3%D8%A7%D8%AF%D9%87</loc>
+		<lastmod blog:lastmod="۲۸ بهمن ۱۳۹۳، ۰۴:۲۴:۴۷">2015-02-17T00:54:47+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/بدست-آوردن-تمام-اطلاعات-آی-پی">http://virus32.blog.ir/post/%D8%A8%D8%AF%D8%B3%D8%AA-%D8%A2%D9%88%D8%B1%D8%AF%D9%86-%D8%AA%D9%85%D8%A7%D9%85-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A2%DB%8C-%D9%BE%DB%8C</loc>
+		<lastmod blog:lastmod="۱۶ اسفند ۱۳۹۳، ۱۲:۴۵:۳۵">2015-03-07T09:15:35+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.49</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-تصویری-ساخت-کیلاگر-2">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C-%D8%B3%D8%A7%D8%AE%D8%AA-%DA%A9%DB%8C%D9%84%D8%A7%DA%AF%D8%B1-2</loc>
+		<lastmod blog:lastmod="۱۸ فروردين ۱۳۹۸، ۱۳:۴۱:۰۹">2019-04-07T09:11:09+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.59</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/گذاشتن-رمز-برای-سیستم">http://virus32.blog.ir/post/%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA%D9%86-%D8%B1%D9%85%D8%B2-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85</loc>
+		<lastmod blog:lastmod="۷ بهمن ۱۳۹۳، ۱۷:۲۸:۳۸">2015-01-27T13:58:38+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.44</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/غیر-فعال-کردن-موس">http://virus32.blog.ir/post/%D8%BA%DB%8C%D8%B1-%D9%81%D8%B9%D8%A7%D9%84-%DA%A9%D8%B1%D8%AF%D9%86-%D9%85%D9%88%D8%B3</loc>
+		<lastmod blog:lastmod="۱ بهمن ۱۳۹۳، ۱۸:۰۲:۲۷">2015-01-21T14:32:27+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.54</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/افزونه-آی-پی-فاک">http://virus32.blog.ir/post/%D8%A7%D9%81%D8%B2%D9%88%D9%86%D9%87-%D8%A2%DB%8C-%D9%BE%DB%8C-%D9%81%D8%A7%DA%A9</loc>
+		<lastmod blog:lastmod="۲۹ دی ۱۳۹۳، ۰۱:۳۵:۴۹">2015-01-18T22:05:49+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.39</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ویروس-باز-وبسته-شدن-سی-دی-رام">http://virus32.blog.ir/post/%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D8%A8%D8%A7%D8%B2-%D9%88%D8%A8%D8%B3%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%D8%B3%DB%8C-%D8%AF%DB%8C-%D8%B1%D8%A7%D9%85</loc>
+		<lastmod blog:lastmod="۱۷ بهمن ۱۳۹۷، ۱۴:۴۲:۲۵">2019-02-06T11:12:25+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-یک-ویروس">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%DB%8C%DA%A9-%D9%88%DB%8C%D8%B1%D9%88%D8%B3</loc>
+		<lastmod blog:lastmod="۱۷ بهمن ۱۳۹۷، ۱۴:۴۳:۰۸">2019-02-06T11:13:08+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-تصویری-ساخت-کیلاگر-1">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C-%D8%B3%D8%A7%D8%AE%D8%AA-%DA%A9%DB%8C%D9%84%D8%A7%DA%AF%D8%B1-1</loc>
+		<lastmod blog:lastmod="۱۸ فروردين ۱۳۹۸، ۱۳:۳۹:۴۴">2019-04-07T09:09:44+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/شل-دادن-چت-روم">http://virus32.blog.ir/post/%D8%B4%D9%84-%D8%AF%D8%A7%D8%AF%D9%86-%DA%86%D8%AA-%D8%B1%D9%88%D9%85</loc>
+		<lastmod blog:lastmod="۱۷ بهمن ۱۳۹۷، ۱۴:۴۲:۴۶">2019-02-06T11:12:46+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/فیک-پیج">http://virus32.blog.ir/post/%D9%81%DB%8C%DA%A9-%D9%BE%DB%8C%D8%AC</loc>
+		<lastmod blog:lastmod="۱۵ ارديبهشت ۱۳۹۹، ۱۸:۵۴:۱۰">2020-05-04T14:24:10+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.47</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/صفحه-دیفیس-بلاگفا">http://virus32.blog.ir/post/%D8%B5%D9%81%D8%AD%D9%87-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D8%A8%D9%84%D8%A7%DA%AF%D9%81%D8%A7</loc>
+		<lastmod blog:lastmod="۱ بهمن ۱۳۹۳، ۲۰:۳۳:۳۷">2015-01-21T17:03:37+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.45</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/افزونه-web-developer">http://virus32.blog.ir/post/%D8%A7%D9%81%D8%B2%D9%88%D9%86%D9%87-web-developer</loc>
+		<lastmod blog:lastmod="۱۱ دی ۱۳۹۳، ۰۱:۴۱:۴۸">2014-12-31T22:11:48+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/جلوگیری-از-نفوذ-هکر-به-مودم-2">http://virus32.blog.ir/post/%D8%AC%D9%84%D9%88%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%86%D9%81%D9%88%D8%B0-%D9%87%DA%A9%D8%B1-%D8%A8%D9%87-%D9%85%D9%88%D8%AF%D9%85-2</loc>
+		<lastmod blog:lastmod="۲۶ دی ۱۳۹۳، ۱۶:۱۵:۵۷">2015-01-16T12:45:57+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کتاب-مودم-های-آسیب-پذیر">http://virus32.blog.ir/post/%DA%A9%D8%AA%D8%A7%D8%A8-%D9%85%D9%88%D8%AF%D9%85-%D9%87%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A8-%D9%BE%D8%B0%DB%8C%D8%B1</loc>
+		<lastmod blog:lastmod="۹ دی ۱۳۹۳، ۲۲:۰۹:۳۹">2014-12-30T18:39:39+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نرم-افزار-هک-مودم-وای-فای">http://virus32.blog.ir/post/%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D9%87%DA%A9-%D9%85%D9%88%D8%AF%D9%85-%D9%88%D8%A7%DB%8C-%D9%81%D8%A7%DB%8C</loc>
+		<lastmod blog:lastmod="۹ دی ۱۳۹۳، ۲۱:۵۳:۲۶">2014-12-30T18:23:26+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.56</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/هک-مودم-وای-فای-2">http://virus32.blog.ir/post/%D9%87%DA%A9-%D9%85%D9%88%D8%AF%D9%85-%D9%88%D8%A7%DB%8C-%D9%81%D8%A7%DB%8C-2</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۳۹۹، ۱۸:۳۲:۰۵">2020-06-28T14:02:05+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آشنایی-با-اصطلاحات-هک-و-امنیت">http://virus32.blog.ir/post/%D8%A2%D8%B4%D9%86%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B5%D8%B7%D9%84%D8%A7%D8%AD%D8%A7%D8%AA-%D9%87%DA%A9-%D9%88-%D8%A7%D9%85%D9%86%DB%8C%D8%AA</loc>
+		<lastmod blog:lastmod="۷ ارديبهشت ۱۳۹۷، ۱۴:۳۶:۳۶">2018-04-27T10:06:36+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/هک-ویندوز-اکس-پی-و-هفت-و-هشت">http://virus32.blog.ir/post/%D9%87%DA%A9-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2-%D8%A7%DA%A9%D8%B3-%D9%BE%DB%8C-%D9%88-%D9%87%D9%81%D8%AA-%D9%88-%D9%87%D8%B4%D8%AA</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۳۹۹، ۱۸:۲۰:۴۱">2020-06-28T13:50:41+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.45</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/بستن-یا-باز-کردن-پورت-در-ویندوز">http://virus32.blog.ir/post/%D8%A8%D8%B3%D8%AA%D9%86-%DB%8C%D8%A7-%D8%A8%D8%A7%D8%B2-%DA%A9%D8%B1%D8%AF%D9%86-%D9%BE%D9%88%D8%B1%D8%AA-%D8%AF%D8%B1-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2</loc>
+		<lastmod blog:lastmod="۲۸ شهریور ۱۳۹۴، ۱۲:۲۶:۴۷">2015-09-19T07:56:47+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.51</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ترجمه-کدها-به-فارسی">http://virus32.blog.ir/post/%D8%AA%D8%B1%D8%AC%D9%85%D9%87-%DA%A9%D8%AF%D9%87%D8%A7-%D8%A8%D9%87-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C</loc>
+		<lastmod blog:lastmod="۲۰ آذر ۱۳۹۳، ۰۱:۰۷:۱۳">2014-12-10T21:37:13+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.42</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/صفحه-دیفیس-متن-متحرک">http://virus32.blog.ir/post/%D8%B5%D9%81%D8%AD%D9%87-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D9%85%D8%AA%D9%86-%D9%85%D8%AA%D8%AD%D8%B1%DA%A9</loc>
+		<lastmod blog:lastmod="۱۷ مرداد ۱۳۹۷، ۱۵:۰۲:۱۶">2018-08-08T10:32:16+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.48</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/صفحه-دیفیس-نور">http://virus32.blog.ir/post/%D8%B5%D9%81%D8%AD%D9%87-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D9%86%D9%88%D8%B1</loc>
+		<lastmod blog:lastmod="۱۷ مرداد ۱۳۹۷، ۱۵:۰۶:۲۲">2018-08-08T10:36:22+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.47</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/request">http://virus32.blog.ir/post/request</loc>
+		<lastmod blog:lastmod="۳ مرداد ۱۳۹۹، ۱۵:۱۳:۴۹">2020-07-24T10:43:49+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/هک-مودم-ای-دی-اس-ال-2">http://virus32.blog.ir/post/%D9%87%DA%A9-%D9%85%D9%88%D8%AF%D9%85-%D8%A7%DB%8C-%D8%AF%DB%8C-%D8%A7%D8%B3-%D8%A7%D9%84-2</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۳۹۹، ۱۸:۳۰:۰۱">2020-06-28T14:00:01+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-کار-با-برنامه-هویج-2">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%87%D9%88%DB%8C%D8%AC-2</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۳۹۹، ۱۸:۳۲:۱۷">2020-06-28T14:02:17+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/صفحه-دیفیس-خون-آشام">http://virus32.blog.ir/post/%D8%B5%D9%81%D8%AD%D9%87-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D8%AE%D9%88%D9%86-%D8%A2%D8%B4%D8%A7%D9%85</loc>
+		<lastmod blog:lastmod="۱۷ مرداد ۱۳۹۷، ۱۷:۱۰:۵۳">2018-08-08T12:40:53+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.42</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/صفحه-دیفیس-تایپ">http://virus32.blog.ir/post/%D8%B5%D9%81%D8%AD%D9%87-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D8%AA%D8%A7%DB%8C%D9%BE</loc>
+		<lastmod blog:lastmod="۱۷ مرداد ۱۳۹۷، ۱۴:۳۹:۲۰">2018-08-08T10:09:20+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.42</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آموزش-تغییر-دادن-فرمت">http://virus32.blog.ir/post/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%AF%D8%A7%D8%AF%D9%86-%D9%81%D8%B1%D9%85%D8%AA</loc>
+		<lastmod blog:lastmod="۱ بهمن ۱۳۹۳، ۲۲:۵۱:۰۵">2015-01-21T19:21:05+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساختن-ماشین-حساب">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA%D9%86-%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%D8%AD%D8%B3%D8%A7%D8%A8</loc>
+		<lastmod blog:lastmod="۱۵ آذر ۱۳۹۳، ۱۵:۱۳:۲۳">2014-12-06T11:43:23+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.51</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/بدست-آوردن-صفحه-لاگین">http://virus32.blog.ir/post/%D8%A8%D8%AF%D8%B3%D8%AA-%D8%A2%D9%88%D8%B1%D8%AF%D9%86-%D8%B5%D9%81%D8%AD%D9%87-%D9%84%D8%A7%DA%AF%DB%8C%D9%86</loc>
+		<lastmod blog:lastmod="۹ اسفند ۱۳۹۵، ۲۰:۰۹:۴۷">2017-02-27T16:39:47+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/هک-ساده-و-سریع-در-کافی-نت-ها">http://virus32.blog.ir/post/%D9%87%DA%A9-%D8%B3%D8%A7%D8%AF%D9%87-%D9%88-%D8%B3%D8%B1%DB%8C%D8%B9-%D8%AF%D8%B1-%DA%A9%D8%A7%D9%81%DB%8C-%D9%86%D8%AA-%D9%87%D8%A7</loc>
+		<lastmod blog:lastmod="۲۲ آذر ۱۳۹۸، ۱۴:۰۵:۳۴">2019-12-13T10:35:34+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.42</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پسری-هست-هنوز">http://virus32.blog.ir/post/%D9%BE%D8%B3%D8%B1%DB%8C-%D9%87%D8%B3%D8%AA-%D9%87%D9%86%D9%88%D8%B2</loc>
+		<lastmod blog:lastmod="۱۷ دی ۱۳۹۵، ۰۵:۵۶:۴۹">2017-01-06T02:26:49+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.58</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ویروس-فلیکر">http://virus32.blog.ir/post/%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D9%81%D9%84%DB%8C%DA%A9%D8%B1</loc>
+		<lastmod blog:lastmod="۶ اسفند ۱۳۹۳، ۱۱:۲۴:۲۱">2015-02-25T07:54:21+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.46</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/مسدود-کردن-آی-پی-دیگران">http://virus32.blog.ir/post/%D9%85%D8%B3%D8%AF%D9%88%D8%AF-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A2%DB%8C-%D9%BE%DB%8C-%D8%AF%DB%8C%DA%AF%D8%B1%D8%A7%D9%86</loc>
+		<lastmod blog:lastmod="۱۰ اسفند ۱۳۹۳، ۱۴:۴۱:۰۱">2015-03-01T11:11:01+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کی-لاگر-وب">http://virus32.blog.ir/post/%DA%A9%DB%8C-%D9%84%D8%A7%DA%AF%D8%B1-%D9%88%D8%A8</loc>
+		<lastmod blog:lastmod="۱ آذر ۱۳۹۳، ۲۳:۱۰:۴۷">2014-11-22T19:40:47+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/برنامه-Angry-IP-Scanner-برای-بدست-آوردن-آی-پی">http://virus32.blog.ir/post/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-Angry-IP-Scanner-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%AF%D8%B3%D8%AA-%D8%A2%D9%88%D8%B1%D8%AF%D9%86-%D8%A2%DB%8C-%D9%BE%DB%8C</loc>
+		<lastmod blog:lastmod="۱۵ آذر ۱۳۹۳، ۱۵:۱۷:۳۴">2014-12-06T11:47:34+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.45</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/جدید-ترین-دورک-های-گوگل-هکینگ">http://virus32.blog.ir/post/%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AA%D8%B1%DB%8C%D9%86-%D8%AF%D9%88%D8%B1%DA%A9-%D9%87%D8%A7%DB%8C-%DA%AF%D9%88%DA%AF%D9%84-%D9%87%DA%A9%DB%8C%D9%86%DA%AF</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۳۹۹، ۱۸:۱۹:۰۷">2020-06-28T13:49:07+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پنج-میلیون-ایمیل-هک-شده">http://virus32.blog.ir/post/%D9%BE%D9%86%D8%AC-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%A7%DB%8C%D9%85%DB%8C%D9%84-%D9%87%DA%A9-%D8%B4%D8%AF%D9%87</loc>
+		<lastmod blog:lastmod="۱۵ آذر ۱۳۹۳، ۱۴:۴۱:۱۶">2014-12-06T11:11:16+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/صفحه-دیفیس-دست-نویس">http://virus32.blog.ir/post/%D8%B5%D9%81%D8%AD%D9%87-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D8%AF%D8%B3%D8%AA-%D9%86%D9%88%DB%8C%D8%B3</loc>
+		<lastmod blog:lastmod="۸ آذر ۱۳۹۳، ۱۳:۱۹:۴۱">2014-11-29T09:49:41+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.39</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/صفحه-دیفیس-جدید">http://virus32.blog.ir/post/%D8%B5%D9%81%D8%AD%D9%87-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3-%D8%AC%D8%AF%DB%8C%D8%AF</loc>
+		<lastmod blog:lastmod="۹ آذر ۱۳۹۳، ۰۲:۳۸:۲۰">2014-11-29T23:08:20+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.39</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/سلاطین-دنیای-مجازی">http://virus32.blog.ir/post/%D8%B3%D9%84%D8%A7%D8%B7%DB%8C%D9%86-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C</loc>
+		<lastmod blog:lastmod="۱۵ آذر ۱۳۹۳، ۱۵:۲۱:۲۷">2014-12-06T11:51:27+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.42</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دستورات-سی-ام-دی-ipconfig">http://virus32.blog.ir/post/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D8%AA-%D8%B3%DB%8C-%D8%A7%D9%85-%D8%AF%DB%8C-ipconfig</loc>
+		<lastmod blog:lastmod="۱۳ مهر ۱۳۹۳، ۰۰:۱۵:۴۴">2014-10-04T20:45:44+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تمام-دستورات-سی-ام-دی-شبکه">http://virus32.blog.ir/post/%D8%AA%D9%85%D8%A7%D9%85-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D8%AA-%D8%B3%DB%8C-%D8%A7%D9%85-%D8%AF%DB%8C-%D8%B4%D8%A8%DA%A9%D9%87</loc>
+		<lastmod blog:lastmod="۱۳ مهر ۱۳۹۳، ۰۰:۱۳:۲۶">2014-10-04T20:43:26+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.51</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نرم-افزار-حمله-دی-داس-به-سایت">http://virus32.blog.ir/post/%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D8%AD%D9%85%D9%84%D9%87-%D8%AF%DB%8C-%D8%AF%D8%A7%D8%B3-%D8%A8%D9%87-%D8%B3%D8%A7%DB%8C%D8%AA</loc>
+		<lastmod blog:lastmod="۱۶ تیر ۱۳۹۴، ۱۴:۵۱:۵۴">2015-07-07T10:21:54+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.45</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کدهای-Vbs">http://virus32.blog.ir/post/%DA%A9%D8%AF%D9%87%D8%A7%DB%8C-Vbs</loc>
+		<lastmod blog:lastmod="۶ اسفند ۱۳۹۳، ۱۱:۲۶:۰۶">2015-02-25T07:56:06+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/کدهای-bat">http://virus32.blog.ir/post/%DA%A9%D8%AF%D9%87%D8%A7%DB%8C-bat</loc>
+		<lastmod blog:lastmod="۱ مهر ۱۳۹۴، ۱۸:۳۳:۳۷">2015-09-23T15:03:37+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.56</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/عوض-کردن-رمز-سیستم">http://virus32.blog.ir/post/%D8%B9%D9%88%D8%B6-%DA%A9%D8%B1%D8%AF%D9%86-%D8%B1%D9%85%D8%B2-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85</loc>
+		<lastmod blog:lastmod="۲۰ شهریور ۱۳۹۳، ۱۳:۰۸:۲۳">2014-09-11T08:38:23+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.49</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/آزاد-راه">http://virus32.blog.ir/post/%D8%A2%D8%B2%D8%A7%D8%AF-%D8%B1%D8%A7%D9%87</loc>
+		<lastmod blog:lastmod="۲۹ فروردين ۱۳۹۸، ۱۳:۲۴:۳۹">2019-04-18T08:54:39+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ایجاد-پوشه-مخفی-و-رمز-دار">http://virus32.blog.ir/post/%D8%A7%DB%8C%D8%AC%D8%A7%D8%AF-%D9%BE%D9%88%D8%B4%D9%87-%D9%85%D8%AE%D9%81%DB%8C-%D9%88-%D8%B1%D9%85%D8%B2-%D8%AF%D8%A7%D8%B1</loc>
+		<lastmod blog:lastmod="۶ اسفند ۱۳۹۳، ۱۱:۳۴:۲۰">2015-02-25T08:04:20+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.46</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/عوض-کردن-آی-پی-بدون-برنامه-خاص">http://virus32.blog.ir/post/%D8%B9%D9%88%D8%B6-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A2%DB%8C-%D9%BE%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%AE%D8%A7%D8%B5</loc>
+		<lastmod blog:lastmod="۱ دی ۱۳۹۳، ۰۲:۱۰:۳۸">2014-12-21T22:40:38+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/مخفی-کردن-متن-درون-فایل-تصویر">http://virus32.blog.ir/post/%D9%85%D8%AE%D9%81%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86-%D9%85%D8%AA%D9%86-%D8%AF%D8%B1%D9%88%D9%86-%D9%81%D8%A7%DB%8C%D9%84-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1</loc>
+		<lastmod blog:lastmod="۱۵ آذر ۱۳۹۳، ۱۵:۴۲:۴۲">2014-12-06T12:12:42+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.45</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/ساخت-ویروس-صفر-کیلومتر">http://virus32.blog.ir/post/%D8%B3%D8%A7%D8%AE%D8%AA-%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D8%B5%D9%81%D8%B1-%DA%A9%DB%8C%D9%84%D9%88%D9%85%D8%AA%D8%B1</loc>
+		<lastmod blog:lastmod="۱۳ اسفند ۱۳۹۳، ۲۲:۱۳:۳۳">2015-03-04T18:43:33+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/بدست-آوردن-رمز-فایل-های-فشرده-شده-RAR">http://virus32.blog.ir/post/%D8%A8%D8%AF%D8%B3%D8%AA-%D8%A2%D9%88%D8%B1%D8%AF%D9%86-%D8%B1%D9%85%D8%B2-%D9%81%D8%A7%DB%8C%D9%84-%D9%87%D8%A7%DB%8C-%D9%81%D8%B4%D8%B1%D8%AF%D9%87-%D8%B4%D8%AF%D9%87-RAR</loc>
+		<lastmod blog:lastmod="۱۴ دی ۱۳۹۳، ۲۳:۴۲:۲۴">2015-01-04T20:12:24+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/مخفی-ماندن-در-مجازی">http://virus32.blog.ir/post/%D9%85%D8%AE%D9%81%DB%8C-%D9%85%D8%A7%D9%86%D8%AF%D9%86-%D8%AF%D8%B1-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C</loc>
+		<lastmod blog:lastmod="۸ مهر ۱۳۹۳، ۱۲:۵۰:۵۷">2014-09-30T09:20:57+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.42</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/شماره-سریال-برنامه-ها">http://virus32.blog.ir/post/%D8%B4%D9%85%D8%A7%D8%B1%D9%87-%D8%B3%D8%B1%DB%8C%D8%A7%D9%84-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7</loc>
+		<lastmod blog:lastmod="۳۰ ارديبهشت ۱۳۹۹، ۲۳:۵۱:۰۹">2020-05-19T19:21:09+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/جلوگیری-از-ورود-هکر-به-مودم">http://virus32.blog.ir/post/%D8%AC%D9%84%D9%88%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%88%D8%B1%D9%88%D8%AF-%D9%87%DA%A9%D8%B1-%D8%A8%D9%87-%D9%85%D9%88%D8%AF%D9%85</loc>
+		<lastmod blog:lastmod="۱۴ دی ۱۳۹۳، ۲۰:۴۳:۲۰">2015-01-04T17:13:20+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.4</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/جلوگیری-از-نفوذ-هکر-ها">http://virus32.blog.ir/post/%D8%AC%D9%84%D9%88%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%86%D9%81%D9%88%D8%B0-%D9%87%DA%A9%D8%B1-%D9%87%D8%A7</loc>
+		<lastmod blog:lastmod="۱۴ دی ۱۳۹۳، ۲۰:۳۸:۰۳">2015-01-04T17:08:03+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نرم-افزار-هویـج">http://virus32.blog.ir/post/%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D9%87%D9%88%DB%8C%D9%80%D8%AC</loc>
+		<lastmod blog:lastmod="۱۵ آذر ۱۳۹۳، ۱۵:۵۱:۰۳">2014-12-06T12:21:03+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اموزش-هک-به-زبان-ساده">http://virus32.blog.ir/post/%D8%A7%D9%85%D9%88%D8%B2%D8%B4-%D9%87%DA%A9-%D8%A8%D9%87-%D8%B2%D8%A8%D8%A7%D9%86-%D8%B3%D8%A7%D8%AF%D9%87</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۳۹۹، ۱۸:۱۸:۳۹">2020-06-28T13:48:39+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.46</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اموزش-کار-با-برنامه-هویج">http://virus32.blog.ir/post/%D8%A7%D9%85%D9%88%D8%B2%D8%B4-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%87%D9%88%DB%8C%D8%AC</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۳۹۹، ۱۸:۳۱:۰۸">2020-06-28T14:01:08+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/وقتی-هک-شدیم-چه-کنیم">http://virus32.blog.ir/post/%D9%88%D9%82%D8%AA%DB%8C-%D9%87%DA%A9-%D8%B4%D8%AF%DB%8C%D9%85-%DA%86%D9%87-%DA%A9%D9%86%DB%8C%D9%85</loc>
+		<lastmod blog:lastmod="۱۵ ارديبهشت ۱۳۹۸، ۱۲:۴۲:۰۹">2019-05-05T08:12:09+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/جهان-سوم">http://virus32.blog.ir/post/%D8%AC%D9%87%D8%A7%D9%86-%D8%B3%D9%88%D9%85</loc>
+		<lastmod blog:lastmod="۴ مرداد ۱۳۹۳، ۰۶:۰۵:۰۷">2014-07-26T01:35:07+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/فرار-از-بن">http://virus32.blog.ir/post/%D9%81%D8%B1%D8%A7%D8%B1-%D8%A7%D8%B2-%D8%A8%D9%86</loc>
+		<lastmod blog:lastmod="۱ تیر ۱۳۹۳، ۱۶:۳۵:۴۶">2014-06-22T12:05:46+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.52</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/hash-killer">http://virus32.blog.ir/post/hash-killer</loc>
+		<lastmod blog:lastmod="۸ مهر ۱۳۹۳، ۱۲:۱۵:۵۳">2014-09-30T08:45:53+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.48</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/حمله-دی-داس-به-سیستم">http://virus32.blog.ir/post/%D8%AD%D9%85%D9%84%D9%87-%D8%AF%DB%8C-%D8%AF%D8%A7%D8%B3-%D8%A8%D9%87-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85</loc>
+		<lastmod blog:lastmod="۲۹ آبان ۱۳۹۳، ۰۰:۵۵:۱۱">2014-11-19T21:25:11+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.39</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/هک-سایت-به-کمک-اسنیفر-ها">http://virus32.blog.ir/post/%D9%87%DA%A9-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%A8%D9%87-%DA%A9%D9%85%DA%A9-%D8%A7%D8%B3%D9%86%DB%8C%D9%81%D8%B1-%D9%87%D8%A7</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۳۹۹، ۱۸:۱۶:۴۱">2020-06-28T13:46:41+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.46</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/تغییر-ای-پی-و-رنج-بصورت-دستی">http://virus32.blog.ir/post/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%A7%DB%8C-%D9%BE%DB%8C-%D9%88-%D8%B1%D9%86%D8%AC-%D8%A8%D8%B5%D9%88%D8%B1%D8%AA-%D8%AF%D8%B3%D8%AA%DB%8C</loc>
+		<lastmod blog:lastmod="۲۳ مهر ۱۳۹۳، ۰۱:۲۶:۱۲">2014-10-14T21:56:12+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/Best-Port-list">http://virus32.blog.ir/post/Best-Port-list</loc>
+		<lastmod blog:lastmod="۹ آذر ۱۳۹۳، ۱۹:۴۰:۵۹">2014-11-30T16:10:59+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.43</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/جلوگیری-از-تروجان">http://virus32.blog.ir/post/%D8%AC%D9%84%D9%88%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%AA%D8%B1%D9%88%D8%AC%D8%A7%D9%86</loc>
+		<lastmod blog:lastmod="۸ مهر ۱۳۹۳، ۱۲:۲۰:۲۲">2014-09-30T08:50:22+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.44</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/مخفی-کردن-ای-پی-بدون-برنامه">http://virus32.blog.ir/post/%D9%85%D8%AE%D9%81%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A7%DB%8C-%D9%BE%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87</loc>
+		<lastmod blog:lastmod="۱ تیر ۱۳۹۳، ۱۶:۳۸:۴۲">2014-06-22T12:08:42+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.55</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/پیش-شماره-شهرها-و-کشورها">http://virus32.blog.ir/post/%D9%BE%DB%8C%D8%B4-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-%D8%B4%D9%87%D8%B1%D9%87%D8%A7-%D9%88-%DA%A9%D8%B4%D9%88%D8%B1%D9%87%D8%A7</loc>
+		<lastmod blog:lastmod="۲۷ خرداد ۱۳۹۵، ۱۷:۱۳:۳۹">2016-06-16T12:43:39+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.41</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/حمله-دی-داس-به-سایت">http://virus32.blog.ir/post/%D8%AD%D9%85%D9%84%D9%87-%D8%AF%DB%8C-%D8%AF%D8%A7%D8%B3-%D8%A8%D9%87-%D8%B3%D8%A7%DB%8C%D8%AA</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۳۹۹، ۱۸:۰۷:۲۰">2020-06-28T13:37:20+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.44</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/سیستم-شما-مرد-است-یا-زن">http://virus32.blog.ir/post/%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%B4%D9%85%D8%A7-%D9%85%D8%B1%D8%AF-%D8%A7%D8%B3%D8%AA-%DB%8C%D8%A7-%D8%B2%D9%86</loc>
+		<lastmod blog:lastmod="۷ مهر ۱۳۹۳، ۱۳:۱۱:۵۳">2014-09-29T09:41:53+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.56</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/هک-مودم-ای-دی-اس-ال-1">http://virus32.blog.ir/post/%D9%87%DA%A9-%D9%85%D9%88%D8%AF%D9%85-%D8%A7%DB%8C-%D8%AF%DB%8C-%D8%A7%D8%B3-%D8%A7%D9%84-1</loc>
+		<lastmod blog:lastmod="۸ تیر ۱۳۹۹، ۱۸:۰۶:۰۹">2020-06-28T13:36:09+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.52</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/نفوذ-به-سیستم-دیگران">http://virus32.blog.ir/post/%D9%86%D9%81%D9%88%D8%B0-%D8%A8%D9%87-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%AF%DB%8C%DA%AF%D8%B1%D8%A7%D9%86</loc>
+		<lastmod blog:lastmod="۱۷ اسفند ۱۳۹۳، ۱۷:۰۱:۴۸">2015-03-08T13:31:48+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.46</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/اموزش-ساخت-صفحه-دیفیس">http://virus32.blog.ir/post/%D8%A7%D9%85%D9%88%D8%B2%D8%B4-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%B5%D9%81%D8%AD%D9%87-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3</loc>
+		<lastmod blog:lastmod="۱ مهر ۱۳۹۸، ۲۰:۰۹:۲۵">2019-09-23T16:39:25+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/دانلود-فایل-بدون-ثبت-نام">http://virus32.blog.ir/post/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-%D9%81%D8%A7%DB%8C%D9%84-%D8%A8%D8%AF%D9%88%D9%86-%D8%AB%D8%A8%D8%AA-%D9%86%D8%A7%D9%85</loc>
+		<lastmod blog:lastmod="۳ فروردين ۱۳۹۸، ۱۳:۱۷:۵۴">2019-03-23T08:47:54+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/افزایش-سرعت-اینترنت-تا-دو-برابر">http://virus32.blog.ir/post/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%B3%D8%B1%D8%B9%D8%AA-%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D8%AA%D8%A7-%D8%AF%D9%88-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1</loc>
+		<lastmod blog:lastmod="۸ مهر ۱۳۹۳، ۱۲:۵۳:۵۶">2014-09-30T09:23:56+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.57</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/post/DOS-commands">http://virus32.blog.ir/post/DOS-commands</loc>
+		<lastmod blog:lastmod="۳ فروردين ۱۳۹۸، ۱۳:۳۳:۱۳">2019-03-23T09:03:13+00:00</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.39</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/page/Virus32">http://virus32.blog.ir/page/Virus32</loc>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/page/contact">http://virus32.blog.ir/page/contact</loc>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/page/password">http://virus32.blog.ir/page/password</loc>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/ترفند/سیستم/">http://virus32.blog.ir/category/%D8%AA%D8%B1%D9%81%D9%86%D8%AF/%D8%B3%DB%8C%D8%B3%D8%AA%D9%85/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/برنامه-نویسی/سی-شارپ/">http://virus32.blog.ir/category/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C/%D8%B3%DB%8C-%D8%B4%D8%A7%D8%B1%D9%BE/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/ترفند/">http://virus32.blog.ir/category/%D8%AA%D8%B1%D9%81%D9%86%D8%AF/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/طراحی/فتوشاپ/">http://virus32.blog.ir/category/%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C/%D9%81%D8%AA%D9%88%D8%B4%D8%A7%D9%BE/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/تکه-کدهای-ساده/کاربردی/">http://virus32.blog.ir/category/%D8%AA%DA%A9%D9%87-%DA%A9%D8%AF%D9%87%D8%A7%DB%8C-%D8%B3%D8%A7%D8%AF%D9%87/%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/نرم-افزار/نرم-افزارهای-هک/">http://virus32.blog.ir/category/%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1/%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%87%DA%A9/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/هک/لینوکس/">http://virus32.blog.ir/category/%D9%87%DA%A9/%D9%84%DB%8C%D9%86%D9%88%DA%A9%D8%B3/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/نرم-افزار/نرم-افزارهای-کار-بردی/">http://virus32.blog.ir/category/%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1/%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%B1%D8%AF%DB%8C/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/ترفند/اینترنت/">http://virus32.blog.ir/category/%D8%AA%D8%B1%D9%81%D9%86%D8%AF/%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/طراحی/اکسل/">http://virus32.blog.ir/category/%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C/%D8%A7%DA%A9%D8%B3%D9%84/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/هک/">http://virus32.blog.ir/category/%D9%87%DA%A9/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/تکه-کدهای-ساده/مخرب/">http://virus32.blog.ir/category/%D8%AA%DA%A9%D9%87-%DA%A9%D8%AF%D9%87%D8%A7%DB%8C-%D8%B3%D8%A7%D8%AF%D9%87/%D9%85%D8%AE%D8%B1%D8%A8/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/هک/ویندوز/">http://virus32.blog.ir/category/%D9%87%DA%A9/%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/برنامه-نویسی/پایتون/">http://virus32.blog.ir/category/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C/%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/برنامه-نویسی/">http://virus32.blog.ir/category/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/نرم-افزار/افزونه-های-فایرفاکس/">http://virus32.blog.ir/category/%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1/%D8%A7%D9%81%D8%B2%D9%88%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D8%A7%DB%8C%D8%B1%D9%81%D8%A7%DA%A9%D8%B3/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/برنامه-نویسی/ویژوآل-بیسیک/">http://virus32.blog.ir/category/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C/%D9%88%DB%8C%DA%98%D9%88%D8%A2%D9%84-%D8%A8%DB%8C%D8%B3%DB%8C%DA%A9/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/ترفند/گوشی/">http://virus32.blog.ir/category/%D8%AA%D8%B1%D9%81%D9%86%D8%AF/%DA%AF%D9%88%D8%B4%DB%8C/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/هک/سایت/">http://virus32.blog.ir/category/%D9%87%DA%A9/%D8%B3%D8%A7%DB%8C%D8%AA/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/هک/شبکه/">http://virus32.blog.ir/category/%D9%87%DA%A9/%D8%B4%D8%A8%DA%A9%D9%87/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/طراحی/">http://virus32.blog.ir/category/%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/ترفند/چت-روم/">http://virus32.blog.ir/category/%D8%AA%D8%B1%D9%81%D9%86%D8%AF/%DA%86%D8%AA-%D8%B1%D9%88%D9%85/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/برنامه-نویسی/سی/">http://virus32.blog.ir/category/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C/%D8%B3%DB%8C/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/نرم-افزار/ویروس/">http://virus32.blog.ir/category/%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1/%D9%88%DB%8C%D8%B1%D9%88%D8%B3/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/برنامه-نویسی/html/">http://virus32.blog.ir/category/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C/html/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/نرم-افزار/کاربردی-های-من/">http://virus32.blog.ir/category/%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1/%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C-%D9%87%D8%A7%DB%8C-%D9%85%D9%86/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/ترفند/رفع-خطاها/">http://virus32.blog.ir/category/%D8%AA%D8%B1%D9%81%D9%86%D8%AF/%D8%B1%D9%81%D8%B9-%D8%AE%D8%B7%D8%A7%D9%87%D8%A7/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/تکه-کدهای-ساده/">http://virus32.blog.ir/category/%D8%AA%DA%A9%D9%87-%DA%A9%D8%AF%D9%87%D8%A7%DB%8C-%D8%B3%D8%A7%D8%AF%D9%87/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/هک/کرک/">http://virus32.blog.ir/category/%D9%87%DA%A9/%DA%A9%D8%B1%DA%A9/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/ترفند/یاهو/">http://virus32.blog.ir/category/%D8%AA%D8%B1%D9%81%D9%86%D8%AF/%DB%8C%D8%A7%D9%87%D9%88/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/برنامه-نویسی/جاوا-اسکریپت/">http://virus32.blog.ir/category/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C/%D8%AC%D8%A7%D9%88%D8%A7-%D8%A7%D8%B3%DA%A9%D8%B1%DB%8C%D9%BE%D8%AA/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/نرم-افزار/">http://virus32.blog.ir/category/%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/نرم-افزار/اندروید/">http://virus32.blog.ir/category/%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1/%D8%A7%D9%86%D8%AF%D8%B1%D9%88%DB%8C%D8%AF/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/ترفند/متفرقه/">http://virus32.blog.ir/category/%D8%AA%D8%B1%D9%81%D9%86%D8%AF/%D9%85%D8%AA%D9%81%D8%B1%D9%82%D9%87/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/برنامه-نویسی/php/">http://virus32.blog.ir/category/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C/php/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/نرم-افزار/صفحات-دیفیس/">http://virus32.blog.ir/category/%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1/%D8%B5%D9%81%D8%AD%D8%A7%D8%AA-%D8%AF%DB%8C%D9%81%DB%8C%D8%B3/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/امینت/">http://virus32.blog.ir/category/%D8%A7%D9%85%DB%8C%D9%86%D8%AA/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/هک/گوشی/">http://virus32.blog.ir/category/%D9%87%DA%A9/%DA%AF%D9%88%D8%B4%DB%8C/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/برنامه-نویسی/CSS/">http://virus32.blog.ir/category/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C/CSS/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/کتاب/">http://virus32.blog.ir/category/%DA%A9%D8%AA%D8%A7%D8%A8/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/برنامه-نویسی/مولتی-مدیا/">http://virus32.blog.ir/category/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C/%D9%85%D9%88%D9%84%D8%AA%DB%8C-%D9%85%D8%AF%DB%8C%D8%A7/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/هک/SQL/">http://virus32.blog.ir/category/%D9%87%DA%A9/SQL/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/دیگر/">http://virus32.blog.ir/category/%D8%AF%DB%8C%DA%AF%D8%B1/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/هک/اصطلاحات/">http://virus32.blog.ir/category/%D9%87%DA%A9/%D8%A7%D8%B5%D8%B7%D9%84%D8%A7%D8%AD%D8%A7%D8%AA/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/برنامه-نویسی/اسمبلی/">http://virus32.blog.ir/category/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C/%D8%A7%D8%B3%D9%85%D8%A8%D9%84%DB%8C/</loc>
+		<priority>0.3</priority>
+	</url>
+	<url>
+		<loc blog:dloc="http://virus32.blog.ir/category/برنامه-نویسی/اصطلاحات/">http://virus32.blog.ir/category/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C/%D8%A7%D8%B5%D8%B7%D9%84%D8%A7%D8%AD%D8%A7%D8%AA/</loc>
+		<priority>0.3</priority>
+	</url>
+</urlset>

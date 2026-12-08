@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /process/
+
+Sitemap: https://virus32.blog.ir/sitemap.xml

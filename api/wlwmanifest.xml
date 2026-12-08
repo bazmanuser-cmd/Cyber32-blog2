@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest xmlns="http://schemas.microsoft.com/wlw/manifest/weblog">
+  <options>
+    <clientType>Atom Publishing Protocol</clientType>
+    <categoryScheme>http://blog.ir/blogs/zdOk7ojtd5I</categoryScheme>
+    <supportsSlug>Yes</supportsSlug>
+    <supportsEmptyTitles>No</supportsEmptyTitles>
+    <supportsScripts>No</supportsScripts>
+    <supportsEmbeds>Yes</supportsEmbeds>
+    <maxCategoryNameLength>100</maxCategoryNameLength>
+    <supportsFileUpload>No</supportsFileUpload>
+    <templateIsRTL>Yes</templateIsRTL>
+    <maxPostTitleLength>200</maxPostTitleLength>
+    <adminUrl>https://blog.ir/panel/virus32</adminUrl>
+    <adminLinkText>مرکز مدیریت</adminLinkText>
+    <homepageLinkText>نمایش سایت</homepageLinkText>
+    <postEditingUrl>{post-id}?edit_online</postEditingUrl>
+    <supportsExtendedEntries>Yes</supportsExtendedEntries>
+    <supportsExcerpt>No</supportsExcerpt>
+  </options>
+</manifest>

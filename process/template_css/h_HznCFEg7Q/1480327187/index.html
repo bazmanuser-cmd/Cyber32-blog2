@@ -1,0 +1,903 @@
+@charset "utf-8";
+/* CSS Document - v3.1.0 */
+
+/**
+ * Menu overview.
+ */
+
+
+
+
+
+
+
+
+
+@media print {
+	.bx_left{ display:none;}
+	.bx_right{ display:none;}
+	.footer_contain_bg{ display:none;}
+	.footer_contain{ display:none;}
+	.footer{ display:none;}
+	.content_bg{ display:none;}
+	.main_menu{ display:none;}
+	.header{ display:none;}
+	.post_detail{ display:none;}
+	.messages{ display:none;}
+	.post_comments{ display:none;}
+	.cmt_reply{ display:none;}
+	.commentForm{ display:none;}
+	.pagination{ display:none;}
+	.page_cls{display:none;}
+	.post_cls{display:none;}
+	#body{
+		display:block;
+		width:650px;
+		margin:auto;
+		margin-top:5px;
+		border:2px solid #bbb;
+		outline:1px solid #333;
+		padding:5px;
+		direction:rtl;
+		font-family:Tahoma, arial,"Times New Roman", Times;
+		cursor:default;
+		font-size:12px;
+	}
+	.date_title{
+		font-size:10px;
+		padding-bottom:10px;
+		color:#444;
+	}
+	h2 a{
+		font-family:"Times New Roman", Times, arial;
+		font-size:18px;
+		color:#333;
+		text-decoration:none;
+		padding-bottom:0px;
+	}
+	.cnt{
+		font-size:12px;
+		color:#000;
+		text-decoration:none;
+		line-height:18px;
+	}
+	#print .title h2{
+		font-family:"Times New Roman", Times, arial;
+		margin-bottom:0px;
+		display:block;
+		text-align:center;
+		text-decoration:none;
+		font-size:12px;
+		color:#333;
+		text-decoration:none;
+	}
+	#print .title span{
+		font-family:Tahoma, arial,"Times New Roman", Times;
+		display:block;
+		text-align:center;
+		padding-top:5px;
+		padding-bottom:10px;
+		margin-bottom:20px;
+		text-decoration:none;
+		border-bottom:1px solid #333;
+		font-size:11px;
+		color:#333;
+		text-decoration:none;
+	}
+	a{
+		text-decoration:none;
+		padding:5px;
+	}
+}
+@media screen {
+	#print{ display:none;}
+	/*h1, h2, h3, ul {margin:0;}*/
+	html { direction:ltr; }
+	@font-face {
+		font-family: 'b traffic';
+		src: url('//cdn.bayan.ir/blog/templates/shared/fonts/BTraffic.eot?view'),
+		src: url('//cdn.bayan.ir/blog/templates/shared/fonts/BTraffic.eot?view#iefix') format('embedded-opentype'),
+			url('//cdn.bayan.ir/blog/templates/shared/fonts/BTraffic.woff?view') format('woff'),
+			url('//cdn.bayan.ir/blog/templates/shared/fonts/BTraffic.ttf?view') format('truetype');
+	}
+	@font-face {
+		font-family: 'b nazanin';
+		src: url('//cdn.bayan.ir/blog/templates/shared/fonts/BNazanin.eot?view'),
+		src: url('//cdn.bayan.ir/blog/templates/shared/fonts/BNazanin.eot?view#iefix') format('embedded-opentype'),
+			url('//cdn.bayan.ir/blog/templates/shared/fonts/BNazanin.woff?view') format('woff'),
+			url('//cdn.bayan.ir/blog/templates/shared/fonts/BNazanin.ttf?view') format('truetype');
+	}
+	body{
+		font-family: Tahoma, Verdana, "Times New Roman";
+		font-size: 14px;
+		color: #000;
+		margin:0px;
+		padding:0px;
+		line-height:1.9em; /*new*/
+		background:#000 ;
+	}
+	p { margin-bottom: 0.5em; }
+	pre {
+		direction:ltr;
+		background-color:#FAFAEE;
+		border:1px solid #DADADA;
+		margin:1em;
+		overflow-x:auto;
+		overflow-y:hidden;
+		padding:2px;
+	}
+	.btn_submit{direction:ltr;}
+	.clear{clear:both;}
+	::-webkit-scrollbar { background:#ddd; width:15px;height:15px; } ::-webkit-scrollbar-thumb { background:#999; border-radius:0px; box-shadow:inset 0 0 10px #333; } ::-webkit-scrollbar-corner { background:#fff;} ::-webkit-scrollbar-track{ background:#eee; border-radius:0px; box-shadow:inset 0 0 10px #aaa;}::-webkit-scrollbar-thumb:hover{ background:#888;}::-webkit-scrollbar-thumb:active{ background:#777;}
+	/*-- Link & Button --*/
+	h1, h2 ,h3{
+		font-family:"b traffic","Times New Roman", Times,Arial,serif;
+	}
+	img{ border:none; border-width:0px;}
+	
+	a{
+		color:#ccc;
+		cursor:pointer;
+		text-decoration:none;
+		-moz-transition-duration:.3s;-webkit-transition-duration:.3s;-o-transition-duration:.3s;-khtml-transition-duration:.3s;
+	}
+	a:hover{
+		color:#00c2ff;
+		text-decoration:none;
+		cursor:pointer;
+	}
+	a:active{
+		color:#00c2ff;
+		text-decoration:none;
+		cursor:pointer;
+	}
+	/*-- Wrapper --*/
+	#wrp{
+		width:980px;
+		height:auto;
+		margin:auto;
+		direction:rtl;
+	}
+	/*-- Header --*/
+	.header{
+		height:190px;
+	}
+	/*-- Title & Description --*/
+	.header .title{
+		text-align:center;
+		padding-top:35px;
+	}
+	.header .title h1{
+		font-family:"b traffic","Times New Roman",Arial,Helvetica;
+		font-size:50px;
+		font-weight:bold;
+		color:#000;
+		margin-bottom:30px;
+		text-shadow: 2px 2px 1px hsl(190, 98%, 30%);
+	}
+	.header .title h1 a{
+		color:#17171e;
+	}
+	.header .title h1 a:hover{
+		color:#000;
+		text-shadow: 1px 1px 2px hsl(1, 98%, 40%);
+	}
+	.header .title .desc h2{
+		font-family:"b nazanin","Times New Roman",Arial,Helvetica ;
+		text-align:center;
+		text-indent:12cm;
+		 text-shadow: 100px 20px 1px hsl(190, 98%, 40%);
+		font-weight:bold;
+		cursor:default;
+		
+	}
+	
+	/*-- Main Menu --*/
+	.main_menu{
+		height:51px;
+		border-bottom:1px solid #202020;
+	}
+	.main_menu .cnt{
+		direction:rtl;
+	}
+	.main_menu .cnt ul{
+		position:relative;
+		text-align:center;
+		list-style:none;
+		margin:0px;padding:0px;
+	}
+	.main_menu .cnt li{
+		display:inline-block;
+		cursor:default;
+		margin-left:3px;
+	}
+	.main_menu .cnt li.selected{
+		background:url(//cdn.bayan.ir/blog/templates/394/light_mnu.png) no-repeat bottom;
+	}
+	.main_menu .cnt li.selected a{
+		color:#fff;
+		text-shadow: 1px -18px 1px hsl(100, 98%, 40%);
+	}
+	.main_menu .cnt a{
+		display:block;
+		font-family:"b nazanin","Times New Roman",Arial,Helvetica;
+		font-weight:bold;
+		font-size:15px;
+		color:#999999;
+		padding:15px 10px 0px 10px;
+		height:65px;
+		min-width:124px;
+	}
+	.main_menu .cnt a:hover{
+		color:#01BFFC;
+		text-shadow: 1px -18px 1px hsl(1, 98%, 40%);
+	}
+	.main_menu .cnt .selected{
+		color:#fff;
+	}
+	/*-- wrp -> Box1 (Content) --*/
+	#wrp .box1{
+		margin-top:30px;
+	}
+	/*-- wrp -> Boxs-Left --*/
+	#wrp .box1 .bx_left{
+		width:330px;
+		float:left;
+	}
+	* html #wrp .box1 .bx_left{margin-left:-10px;}
+	/*-- Module-Left --*/
+	#wrp .box1 .bx_left .mod_left{
+		margin-bottom:30px;
+		background:url(//cdn.bayan.ir/blog/templates/394/light_bx.png)no-repeat center 5px;
+	}
+	#wrp .box1 .bx_left .mod_left .title{
+		padding:3px 0px 15px 0px;
+		font-family:"b traffic","arial","Times New Roman",Helvetica ;
+		color:#ddd;
+		text-align:center;
+		cursor:default;
+		font-weight:normal;
+		font-size:18px;
+		margin:0px;
+		 text-shadow: -2px -2px 7px hsl(190, 99%, 52%);
+	}
+	#wrp .box1 .bx_left .mod_left .cnt{
+		border-top:none;
+		padding:5px 6px 5px 5px;
+	}
+	/*-- mod_left BLANK --*/
+	#wrp .box1 .bx_left .mod_left_blank{
+		margin-bottom:30px;
+		background:url(//cdn.bayan.ir/blog/templates/394/light_bx.png) center top no-repeat;
+	}
+	#wrp .box1 .bx_left .mod_left_blank .cnt{
+		padding:40px 5px 5px 5px;
+	}
+	#wrp .box1 .bx_left .mod_left_blank .cnt .blogImage{
+		text-align:center;
+	}
+	#wrp .box1 .bx_left .mod_left_blank .cnt img{
+		text-align:center;
+		max-width:95%;
+		height:auto;
+		margin-top:5px;
+		margin-bottom:5px;
+	}
+	* html #wrp .box1 .bx_left .mod_left_blank .cnt img{
+		width:220px;
+		height:auto;
+	}
+	#wrp .box1 .bx_left .mod_left_blank .cnt .blog_description h4{
+		padding:5px;
+		color:#ccc;
+		font-size:14px;
+		margin:0px;
+		font-weight:normal;
+		font-family:Tahoma, Geneva, sans-serif;
+		text-align: center;
+	}
+	/*-- LI & UL --*/
+	#wrp .box1 .bx_left .mod_left ul{
+		padding:0px;
+		margin:0px;
+	}
+	#wrp .box1 .bx_left .mod_left li{
+		margin:0px;
+		list-style:none;
+	}
+	/* Categories ----- */
+	#wrp .box1 .bx_left .mod_left ul li ul.subcats a{
+		padding-right:50px;
+		padding-top:10px;
+		display:inline-block;
+		background: right no-repeat;
+		color: #00f7fa;
+	}
+	#wrp .box1 .bx_left .mod_left .cats li a{
+		padding-bottom:0px;
+		padding-right:23px;
+		display:table-cell;
+		*display:inline-block;
+		color: red;
+		background:url() right no-repeat;
+	}
+	#wrp .box1 .bx_left .mod_left .cats li h3{
+		margin:0px;
+		font:11px "tahoma","Times New Roman", Times,Arial,serif;
+	}
+	#wrp .box1 .bx_left .mod_left .cats li.selected{background:none;}
+	#wrp .box1 .bx_left .mod_left .subcats li.selected{
+		background-color: rgba(10, 10, 10, 0.6);
+	}
+	#wrp .box1 .bx_left .mod_left .subcats{
+		margin-right: 14px;
+		margin-top: -3px;
+	}
+	#wrp .box1 .bx_left .mod_left .cats .count{
+		cursor:default;
+		display:table-cell;
+		color:Red;
+	}
+	#wrp .box1 .bx_left .mod_left .subcats .count{
+		cursor:default;
+		display:inline-block;
+		color:#00f7fa;
+	}
+	#wrp .box1 .bx_left .mod_left .category_selected{
+		padding:2px 5px 2px 5px;
+		display:none;
+		height:21px;
+		max-height:auto;
+		*height:auto;
+	}
+	#wrp .box1 .bx_left .mod_left .category_selected a{
+		cursor:default;
+		color:#00c2ff;
+	}
+	/*-LINKs-*/
+	#wrp .box1 .bx_left .mod_left ul.links li{
+		padding:2px 5px 3px 5px;
+		-moz-transition-duration:.3s;-webkit-transition-duration:.3s;-o-transition-duration:.3s;-khtml-transition-duration:.3s;
+		/*white-space:nowrap;
+		overflow:hidden;*/
+	}
+	#wrp .box1 .bx_left .mod_left .links li a{
+		padding-bottom:3px;
+		padding-right:10px;
+	}
+	#wrp .box1 .bx_left .mod_left .links .count{
+		cursor:default;
+		color:red;
+	}
+	#wrp .box1 .bx_left .mod_left ul.links li:last-child {
+		border-bottom:0px;
+		background:none;
+	}
+	#wrp .box1 .bx_left .mod_left ul.links li:last-child:hover {}
+	#wrp .box1 .bx_left .mod_left ul.links li.selected:last-child {
+		background:#E5E5E5;
+	}
+	/* Advertising ---- */
+	#wrp .box1 .bx_left .mod_left .cnt.ads{
+		text-align: center;
+		padding-top: 11px;
+		padding-right: 5px;
+		padding-bottom: 2px;
+	}
+	#wrp .box1 .bx_left .mod_left .cnt.ads .view_ads{
+		margin-bottom:10px;
+		display:block;
+	}
+	/*-- STAT Graph --*/
+	#wrp .box1 .bx_left .mod_left #stat_summary_div {
+		clear:both;
+		padding:2px 6px;
+	}
+	#wrp .box1 .bx_left .mod_left .cnt.stat .row{
+		clear:both;
+		padding:0px 15px 23px 15px;
+	}
+	#wrp .box1 .bx_left .mod_left .cnt.stat .row:last-child{
+		background:none;
+	}
+	#wrp .box1 .bx_left .mod_left .cnt.stat .StatTitle{
+		cursor:default;
+		color:#bbb;
+		font-size:11px;
+		border:none;
+		font-weight:normal;
+		float:right;
+		text-align:right;
+	}
+	#wrp .box1 .bx_left .mod_left .cnt.stat .Value{
+		color:#eee;
+		cursor:default;
+		float:left;
+		padding-left:10px;
+		text-align:left;
+	}
+	/* TAG Cloud ---- */
+	#wrp .box1 .bx_left .mod_left .cnt .tagcloud h3{
+		margin:0px 0px 0px 0px;
+		font-size:11px;
+		font-family:"tahoma","Times New Roman", Times,Arial,serif;
+		font-weight:normal;
+		display:inline-block;
+		*display:inline;
+		*margin:2px;
+	}
+	#wrp .box1 .bx_left .mod_left .cnt .tagcloud span{
+		display:inline-block;
+		margin:1px 0px 1px 0px;
+	}
+	#wrp .box1 .bx_left .mod_left .cnt .tagcloud a{
+		padding:2px 5px 2px 5px;
+		color:#7a7a7a;
+		background:#101010;
+		border:1px solid #2a2a2a;
+		display:table-cell;
+		*display:inline-block;
+		margin:2px 0px 2px 0px;
+	}
+	#wrp .box1 .bx_left .mod_left .cnt .tagcloud a:hover{
+		color:#fff;
+		background:#122e37;
+		border:1px solid #0088b3;
+	}
+	#wrp .box1 .bx_left .mod_left .cnt .tagcloud a.selected{
+		color:#fff;
+		background:#122e37;
+		border:1px solid #0088b3;
+	}
+	/* Recent Posts ---- */
+	#wrp .box1 .bx_left .mod_left .cnt .list_view li a{
+		padding-bottom:3px;
+		padding-right:10px;
+	}
+	/*- Mobile -*/
+	#wrp .box1 .bx_left .mod_left .cnt .list_view.mobile li a{
+		padding-bottom:3px;
+		padding-right:10px;
+		display:table-cell;*display:inline-block;
+	}
+	#wrp .box1 .bx_left .mod_left .cnt .list_view .cnt.selected a{
+		color:#00c2ff;
+	}
+	#wrp .box1 .bx_left .mod_left .cnt .list_view .date{
+		cursor:default;
+		font-size:9px;
+		color:#888;
+		display:none;
+	}
+	#wrp .box1 .bx_left .mod_left .cnt .list_view.mobile .date{
+		display:inherit;
+	}
+	.cnt.max {
+		overflow:hidden;
+		white-space:nowrap;
+	}
+	/* wrp -> Content -> BX_Center --------------------------------------------- */
+	.align{padding-right:0px;padding-left:0px;}
+	.post_break{ padding-top:0px;}
+	#wrp .box1 .bx_center{
+		margin-left:380px;
+		padding-top:25px;
+	}
+	#wrp .box1 .bx_center .mod_center{float: right;width: 100%;}
+	/* POST CENTER / CONTENT -> ------*/
+	#wrp .box1 .bx_center .messages .cnt h2{
+		color:#aaa;
+		font-family:"b nazanin","Times New Roman",Arial,Helvetica ;
+		font-size: 24px;
+		font-weight:bold;
+		text-align:center;
+		cursor:default;
+		margin:5px;
+	}
+	#wrp .box1 .bx_center .messages .cnt h2 a.comment_count{ color:#ccc;}
+	#wrp .box1 .bx_center .messages .cnt h2 a.comment_count:hover{ color:#eee;}
+	#wrp .box1 .bx_center .post{
+		margin-bottom:15px;
+		background:url(//cdn.bayan.ir/blog/templates/394/post_title.png) no-repeat center top;
+	}
+	#wrp .box1 .bx_center .post_info ul{
+		margin:0px;
+		padding:0px;
+		list-style:none;
+		cursor:default;
+	}
+	#wrp .box1 .bx_center .post_info ul li{
+		float:right;
+		color:#2779D6;
+		font-size:11px;
+		padding:0px 10px 0px 10px;
+	}
+	#wrp .box1 .bx_center .post_info ul li:first-child{
+		padding-right:0px;
+	}
+	#wrp .box1 .bx_center .post_info ul li:last-child{
+		background:none;
+		padding:0px 10px 0px 10px;
+	}
+	#wrp .box1 .bx_center .post .title .date_title{
+		color:#696969;
+		cursor:default;
+		padding:0px 0px 5px 5px;
+	}
+	#wrp .box1 .bx_center .post .title h2{
+		line-height:1.4em;
+		font-size:19px;
+		color:#00B7CB;
+		padding-bottom:3px;
+		font-weight:bold;
+		margin:0px;
+		padding:35px 0px 5px 15px;
+	}
+	#wrp .box1 .bx_center .post .title h2 a{
+		color:#eee;
+	}
+	#wrp .box1 .bx_center .post .title h2 a:hover{
+		color:#fff;
+	}
+	#wrp .box1 .bx_center .post .body{
+		color:#000;
+		font-size:12px;
+		overflow:hidden;
+		height:auto;
+		line-height:3em; /*new*/
+		margin:17px 0px 0px 14px;
+	}
+	#wrp .box1 .bx_center .post .body .cnt a{
+		color:#00c2ff;
+	}
+	#wrp .box1 .bx_center .post .body .cnt a:hover{
+		color:#FF4200;
+	}
+	#wrp .box1 .bx_center .post .body .cnt{
+		background: none repeat scroll 0 0 #fff;
+		border: 4px solid #045968;
+		padding-bottom:15px;
+	}
+	#wrp .box1 .bx_center .post .body .cnt ul{
+		margin-top:-4px;
+	}
+	#wrp .box1 .bx_center .post .body .cnt ul li{
+		margin-right:5px;
+		line-height:1.9em; /*new*/
+	}
+	#wrp .box1 .bx_center .post .body .cnt img{
+		max-width:98%;
+		height:auto;
+		margin-right:1px;
+		border:0px solid #CCC;
+		padding:2px;
+	}
+	#wrp .box1 .bx_center .post .body .post_list img{
+		max-width:98%;
+		height:auto;
+		margin-right:1px;
+		border:0px solid #CCC;
+		padding:2px;
+	}
+	#wrp .box1 .bx_center .post .body .readmore{
+		margin-top:10px;
+		margin-bottom:10px;
+	}
+	#wrp .box1 .bx_center .post .body .readmore a{
+		margin:1px;
+		margin-left:3px;
+		padding:8px 22px 11px 22px;
+		color:#bbb;
+		background:url(//cdn.bayan.ir/blog/templates/394/btn_2.png) no-repeat center;
+	}
+	#wrp .box1 .bx_center .post .body .readmore a:hover{
+		color:#37cfff;
+		background:url(//cdn.bayan.ir/blog/templates/394/btn.png) no-repeat center;
+	}
+	/*--- Post Detail ---*/
+	#wrp .box1 .bx_center .post .post_detail{
+		padding-bottom:5px;
+		background:url(//cdn.bayan.ir/blog/templates/394/light_line.png) no-repeat center top;
+	}
+	#wrp .box1 .bx_center .post .post_detail .cnt{
+		padding:5px;
+		color:#ababab;
+		background:url(//cdn.bayan.ir/blog/templates/394/light_line.png) no-repeat center bottom;
+	}
+	#wrp .box1 .bx_center .post .post_detail .cnt .det_left{
+		float:left;
+		margin-left:5px;
+	}
+	#wrp .box1 .bx_center .post .post_detail a{
+		color:#ababab;
+		cursor:pointer;
+	}
+	#wrp .box1 .bx_center .post .post_detail a:hover{
+		color:#eee;
+	}
+	#wrp .box1 .bx_center .post .post_detail .cnt ul{
+		margin:0px;padding:0px;
+		list-style:none;
+	}
+	#wrp .box1 .bx_center .post .post_detail .rating{
+		padding-right:0px;
+	}
+	#wrp .box1 .bx_center .post .post_detail .cnt .rating{
+		display:block;
+	}
+	#wrp .box1 .bx_center .post .post_detail .rating a{
+		color:#ababab;
+	}
+	#wrp .box1 .bx_center .post .post_detail .rating a:hover{
+		color:#eee;
+	}
+	/* rating */
+	.post.home .rate-button-box.rated{font-weight:bold;}
+	
+	.post.home .rate-up a{
+		display:inline-block;
+	}
+	.post.home .rate-down a{
+		display:inline-block;
+	}
+	/* rating */
+	}
+	.rate-down img.rateimg, img.ratedn{ background-position: -3px -25px;}
+	.rate-up img.rateimg, img.rateup { background-position: -3px -5px; }
+	
+	.rate-up a{
+		color:#049010;
+		font-size: 12;
+	}
+	.rate-down a{
+		color:#e11a1a;
+	}
+	.rate-up a:hover,.rate-down a:hover{
+		color:#fff;
+	}
+	/*COMMENT  --------------------------------------------- */
+	#wrp .box1 .bx_center .cmt_break{
+		margin-bottom:30px;
+	}
+	#wrp .box1 .bx_center .post_comments .title_cmt{
+		height:20px;
+		width:100%;
+	}
+	#wrp .box1 .bx_center .post_comments .body_cmt{
+		height:auto;
+		line-height:1.9em; /*new*/
+		padding-top:10px;
+		padding-bottom:10px;
+		background:#121212;
+	}
+	#wrp .box1 .bx_center .post_comments .body_cmt .cnt{
+		color:#e2e2e2;
+	}
+	#wrp .box1 .bx_center .post_comments .body_cmt .cnt .cnt_l{
+		display:inline-block;
+		margin-right:-70px;
+		vertical-align:top;
+	}
+	#wrp .box1 .bx_center .post_comments .body_cmt .cnt .cnt_r{
+		display:inline-block;
+		margin-right:-70px;
+		min-width:50px;
+		height:auto;
+		float:right;
+	}
+	#wrp .box1 .bx_center .post_comments .body_cmt .cnt .cnt_r img{
+		width:30px;
+		height:auto;
+	}
+	#wrp .box1 .bx_center .post_comments .body_cmt .cnt a{
+		color:#999911;
+	}
+	#wrp .box1 .bx_center .post_comments .body_cmt .cnt a:hover{
+		color:#E4FF00;
+	}
+	#wrp .box1 .bx_center .post_comments .body_cmt .cnt{
+		padding:0 80px 0 20px;
+	}
+	#wrp .box1 .bx_center .post_comments .body_cmt .cnt ul{
+		margin-top:-4px;
+	}
+	#wrp .box1 .bx_center .post_comments .body_cmt .cnt ul li{
+		margin-right:5px;
+		line-height:1.9em; /*new*/
+	}
+	/*-- Comment Details --*/
+	#wrp .box1 .bx_center .post_comments .cmt_details{
+		height:31px;
+		background:#2d2d2d;
+		padding:4px 0px 0px 0px;
+		margin-right:0px;
+		color:#ccc;
+		cursor:default;
+	}
+	#wrp .box1 .bx_center .post_comments .cmt_details ul{
+		margin:0px; padding:0px;
+	}
+	#wrp .box1 .bx_center .post_comments .cmt_details .dets_right li{
+		list-style:none;
+		float:right;
+		margin-left:7px;
+		padding-top:2px;
+	}
+	#wrp .box1 .bx_center .post_comments .cmt_details .dets_left li{
+		list-style:none;
+		float:left;
+		margin-left:7px;
+	}
+	#wrp .box1 .bx_center .post_comments .cmt_details:hover{
+		color:#eee;
+	}
+	#wrp .box1 .bx_center .post_comments .cmt_details .dets_right{
+		float:right;
+		margin-right:5px;
+	}
+	#wrp .box1 .bx_center .post_comments .cmt_details .dets_left{
+		float:left;
+		padding-top:2px;
+		margin-left:5px;
+	}
+	#wrp .box1 .bx_center .post_comments .cmt_details li a{
+		-moz-transition-duration:.0s;
+		-webkit-transition-duration:.0s;
+		-o-transition-duration:.0s;
+		-khtml-transition-duration:.0s;
+	}
+	#wrp .box1 .bx_center .cmt_details .avatar img{
+		width:24px;
+		height:auto;
+	}
+	#wrp .box1 .bx_center .post_comments .cmt_details .author{
+		/*background:url(//cdn.bayan.ir/blog/templates/394/details_ico_cmt.png) center -38px no-repeat;
+		width:18px;
+		height:18px;*/
+		display:block;
+	}
+	#wrp .box1 .bx_center .post_comments .cmt_details .website{
+		background:url(//cdn.bayan.ir/blog/templates/394/details_ico_cmt.png) center -102px no-repeat;
+		width:18px;
+		height:18px;
+		display:block;
+	}
+	#wrp .box1 .bx_center .post_comments .cmt_details .website:hover{
+		background-position: center -125px;cursor:pointer;
+	}
+	#wrp .box1 .bx_center .post_comments .cmt_details .email{
+		background:url(//cdn.bayan.ir/blog/templates/394/details_ico_cmt.png) center -60px no-repeat;
+		width:18px;
+		height:18px;
+		display:block;
+	}
+	#wrp .box1 .bx_center .post_comments .cmt_details .email:hover{
+		background-position: center -79px;cursor:pointer;
+	}
+	#wrp .box1 .bx_center .post_comments .cmt_details .cmt_date{
+		/*background:url(//cdn.bayan.ir/blog/templates/394/details_ico_cmt.png) right 3px no-repeat;
+		padding-right:25px;*/
+		display:block;
+	}
+	#wrp .box1 .bx_center .post_comments .cmt_details a{
+		color:#ccc;
+		cursor:pointer;
+	}
+	#wrp .box1 .bx_center .post_comments .cmt_details a:hover{
+		color:#eee;
+	}
+	/*Reply COMMENT  -------- */
+	#wrp .box1 .bx_center .cmt_reply{
+		background:#01141b;
+		border:1px solid #0a5d6b;
+		margin-top:5px;
+		margin-bottom:20px;
+		padding:5px 10px 5px 10px;
+		color:#54bada;
+	}
+	.comment_add_form{
+		color:#ccc;
+	}
+	div.commentForm input.sendbutton{
+		padding:5px 15px 6px 15px;
+		color:#7a7a7a;
+		background:#101010;
+		border:1px solid #2a2a2a;
+		margin:1px;
+		cursor:pointer;
+	}
+	div.commentForm input.sendbutton:hover{
+		color:#fff;
+		background:#122e37;
+		border:1px solid #0088b3;
+	}
+	.comment_add_form{
+		background:url(//cdn.bayan.ir/blog/templates/394/light_line.png) no-repeat center bottom;
+		margin-bottom:15px;
+		padding:10px 10px 10px 11px;
+	}
+	div.commentForm iframe {background:#FFF;}
+	/* KEYWORDS POST TAG ----------------- */
+	#wrp .box1 .bx_center .post .post_detail .cnt .keywords_post{
+		margin-top:7px;
+		margin-right:8px;
+		padding-right:25;
+		cursor:default;
+		background:url(//cdn.bayan.ir/blog/templates/394/pd_ico_key.png) no-repeat right 2px;
+		display:block;
+	}
+	#wrp .box1 .bx_center .post .post_detail .cnt .keywords_post span{
+		display:inline-block;
+		margin-left:1px;
+	}
+	#wrp .box1 .bx_center .post .post_detail .cnt .keywords_post span a{
+		background:url(//cdn.bayan.ir/blog/templates/394/pipe-1.png) center right no-repeat;
+		padding:0px 5px 0px 5px;
+		display:table-cell;
+		margin-bottom:5px;
+		color:#7a7a7a;
+		background:#101010;
+		border:1px solid #2a2a2a;
+	}
+	#wrp .box1 .bx_center .post .post_detail .cnt .keywords_post span a:hover{
+		color:#fff;
+		background:#122e37;
+		border:1px solid #0088b3;
+	}
+	#wrp .box1 .bx_center .post .post_detail .cnt .keywords_post span h3{
+		margin:0px;
+		font-size:11px;
+		font-family:"tahoma","Times New Roman", Times,Arial,serif;
+		font-weight:normal;
+	}
+	#wrp .box1 .bx_center .post .post_detail .cnt .author{
+		padding-right:5px;
+		/*background:url(//cdn.bayan.ir/blog/templates/394/pd_ico_author.png) right 0px no-repeat;*/
+		border-left:0px solid #e8e8e8;
+		padding-left:10px;
+		cursor:default;
+		display:block;
+	}
+	#wrp .box1 .bx_center .post .post_detail .cnt .post_rating{
+		padding-right:10px;
+	}
+	/*-- ReNew Button  ------*/
+	img.renew{
+		background: url(//cdn.bayan.ir/blog/templates/394/pd_ico_renew.png) no-repeat center;
+		width:20px;
+		height:20px;
+		vertical-align:middle;
+	}
+	/*Pagination  --------------------------------------------- */
+	#wrp .box1 .bx_center .pagination{
+		cursor:default;
+		display:block;
+		text-align:center;
+		margin:0px 0px 10px 0px;
+		padding-top:10px;
+		background:url(//cdn.bayan.ir/blog/templates/394/light_line.png) no-repeat center top;
+	}
+	#wrp .box1 .bx_center .pagination .left{
+		margin-left:-3px;
+	}
+	#wrp .box1 .bx_center .pagination a {
+		padding:3px 7px 3px 7px;
+		margin-left:3px;
+		cursor:pointer;
+		padding:5px 22px 8px 22px;
+		color:#bbb;
+		background:url(//cdn.bayan.ir/blog/templates/394/btn_2.png) no-repeat center;
+	}
+	#wrp .box1 .bx_center .pagination a:hover {
+		color:#37cfff;
+		background:url(//cdn.bayan.ir/blog/templates/394/btn.png) no-repeat center;
+	}
+	.pagination {
+		padding-top:0px;
+	}
+	/* Footer --------------------------------------------- */
+	 .post.home > .title.align > h3 > a {
+  font-family: b nazanin !important;
+  font-size: 17px;
+}
+}
